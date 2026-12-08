@@ -115,7 +115,7 @@ ns.forEach(function(n){alloc[n]=Math.min(SS[n].test.length,base);used+=alloc[n]}
 var o=sh(ns.slice()),i=0,g=0;while(used<N&&g<5000){var n=o[i%o.length];if(alloc[n]<SS[n].test.length){alloc[n]++;used++}i++;g++}
 var r=[];ns.forEach(function(n){r=r.concat(sh(SS[n].test).slice(0,alloc[n]).map(function(q){q=Object.assign({},q);q.s=n;return q}))});return sh(r)}
 function sim(){var ns=pub(),tot=ns.reduce(function(a,n){return a+SS[n].test.length},0);
-M.innerHTML='<div class="pad ps"><h1>Simulacre d’examen</h1><p>Format de l’examen: 40 preguntes de quatre opcions. Aquest simulacre extreu '+Math.min(40,tot)+' preguntes sense repeticions, repartides de manera equilibrada entre les sessions publicades ('+ns.length+' sessions, '+tot+' preguntes al banc). Les preguntes són originals de pràctica, no les de l’examen real.</p><div id="qz"></div></div>';
+M.innerHTML='<div class="pad ps"><h1>Simulacre d’examen</h1><p>Format de l’examen: 40 preguntes de quatre opcions. Les preguntes són originals de pràctica, no les de l’examen real.</p><div id="qz"></div></div>';
 var root=document.getElementById("qz");function go(){quiz(root,simPool(),{again:go})}go()}
 /* ---------- Progrés ---------- */
 function prog(){
