@@ -57,7 +57,7 @@ return '<div class="cw" id="w-'+c.id+'" data-cat="'+c.cat+'"><button class="cd" 
 function conceptes(){
 var cats=Object.keys(D.cats);
 var f='<fieldset class="fl"><legend>Filtra per àmbit</legend><label><input type="radio" name="cf" value="tot"'+(cf==="tot"?' checked':'')+'>Tots</label>'+cats.map(function(k){return '<label><input type="radio" name="cf" value="'+k+'"'+(cf===k?' checked':'')+'>'+esc(D.cats[k])+'</label>'}).join("")+'</fieldset>';
-return shell("conceptes",'<p>Activa una targeta per veure’n la definició, un exemple i el que no s’ha de confondre. L’estat de domini surt dels teus resultats a Avalua’t; la teva valoració és independent.</p>'+f+'<div class="cards" id="cds">'+D.concepts.map(cardHtml).join("")+'</div>')}
+return shell("conceptes",'<p>Activa una targeta per veure’n la definició, un exemple i el que no s’ha de confondre. L’estat de domini surt dels teus resultats a Avalua’t; la teva valoració és independent.</p>'+f+'<div class="cards" id="cds">'+D.concepts.map(function(c){return cardHtml(c)}).join("")+'</div>')}
 function openCard(id){var b=document.getElementById("c-"+id);if(!b)return;var w=b.parentNode;if(w.hidden){cf="tot";[].forEach.call(document.querySelectorAll(".cw"),function(x){x.hidden=false})}
 b.setAttribute("aria-expanded","true");document.getElementById("d-"+id).hidden=false;b.scrollIntoView({block:"center"});b.focus()}
 /* ---------- Avalua't i simulacre (motor de test) ---------- */
