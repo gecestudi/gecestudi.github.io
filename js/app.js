@@ -48,12 +48,12 @@ return shell("estudia",'<p class="mono">Consultar no és dominar: el domini s’
 '<p class="nx"><a class="go" href="#/s'+D.n+'/conceptes">Passa als conceptes clau</a></p>')}
 /* ---------- Conceptes ---------- */
 var cf="tot";
-function cardHtml(c){if(c.ref){var d0=dom(D.n,c.id);return '<div class="cw" id="w-'+c.id+'" data-cat="'+c.cat+'"><button class="cd" id="c-'+c.id+'" aria-expanded="false" aria-controls="d-'+c.id+'"><strong>'+esc(c.t)+'</strong><span class="mono st st-'+d0.s+'">'+d0.t+'</span></button><div class="cdt" id="d-'+c.id+'" hidden><p>Aquest concepte es defineix i es treballa a fons a la <a class="cl" href="#/s'+c.ref+'/conceptes/c-'+c.id+'">sessió '+c.ref+'</a>.</p><p><a href="#/s'+D.n+'/estudia/sec-'+c.sec+'">Torna a l’apartat d’estudi</a></p></div></div>'}
-var d=dom(D.n,c.id),a=P().a[D.n+":"+c.id]||"",rel=(c.r||[]).map(function(r){var k=conc(D.n,r);return k?'<a class="cl" href="#/s'+D.n+'/conceptes/c-'+r+'">'+esc(k.t)+'</a>':""}).join(", ");
+function cardHtml(c,gn){var N=gn||N;if(c.ref){var d0=dom(N,c.id);return '<div class="cw" id="w-'+c.id+'" data-cat="'+c.cat+'"><button class="cd" id="c-'+c.id+'" aria-expanded="false" aria-controls="d-'+c.id+'"><strong>'+esc(c.t)+'</strong><span class="mono st st-'+d0.s+'">'+d0.t+'</span></button><div class="cdt" id="d-'+c.id+'" hidden><p>Aquest concepte es defineix i es treballa a fons a la <a class="cl" href="#/s'+c.ref+'/conceptes/c-'+c.id+'">sessió '+c.ref+'</a>.</p><p><a href="#/s'+N+'/estudia/sec-'+c.sec+'">Torna a l’apartat d’estudi</a></p></div></div>'}
+var d=dom(N,c.id),a=P().a[N+":"+c.id]||"",rel=(c.r||[]).map(function(r){var k=conc(N,r);return k?'<a class="cl" href="#/s'+N+'/conceptes/c-'+r+'">'+esc(k.t)+'</a>':""}).join(", ");
 return '<div class="cw" id="w-'+c.id+'" data-cat="'+c.cat+'"><button class="cd" id="c-'+c.id+'" aria-expanded="false" aria-controls="d-'+c.id+'"><strong>'+esc(c.t)+'</strong><span class="mono st st-'+d.s+'">'+d.t+'</span></button>'+
 '<div class="cdt" id="d-'+c.id+'" hidden><p><b>Definició.</b> '+esc(c.d)+'</p><p><b>Exemple.</b> '+esc(c.ex)+'</p><p><b>No s’ha de confondre amb.</b> '+esc(c.no)+'</p>'+(rel?'<p><b>Relacionats.</b> '+rel+'</p>':'')+
-'<p><a href="#/s'+D.n+'/estudia/sec-'+c.sec+'">Torna a l’apartat d’estudi</a></p>'+
-'<fieldset class="ar"><legend>Com ho veus?</legend>'+[["sap","Ho domino"],["dubte","Tinc dubtes"],["no","No ho sé"]].map(function(o){return '<label><input type="radio" name="ar-'+c.id+'" value="'+o[0]+'"'+(a===o[0]?' checked':'')+'>'+o[1]+'</label>'}).join("")+'</fieldset></div></div>'}
+(gn?'<p><b>Sessió.</b> '+N+', '+esc(SS[N].title)+'</p>':'')+'<p><a href="#/s'+N+'/estudia/sec-'+c.sec+'">Torna a l’apartat d’estudi</a></p>'+
+'<fieldset class="ar"><legend>Com ho veus?</legend>'+[["sap","Ho domino"],["dubte","Tinc dubtes"],["no","No ho sé"]].map(function(o){return '<label><input type="radio" name="ar-'+c.id+'" data-n="'+N+'" value="'+o[0]+'"'+(a===o[0]?' checked':'')+'>'+o[1]+'</label>'}).join("")+'</fieldset></div></div>'}
 function conceptes(){
 var cats=Object.keys(D.cats);
 var f='<fieldset class="fl"><legend>Filtra per àmbit</legend><label><input type="radio" name="cf" value="tot"'+(cf==="tot"?' checked':'')+'>Tots</label>'+cats.map(function(k){return '<label><input type="radio" name="cf" value="'+k+'"'+(cf===k?' checked':'')+'>'+esc(D.cats[k])+'</label>'}).join("")+'</fieldset>';
@@ -95,13 +95,13 @@ var b=document.getElementById("prc");if(b)b.onclick=function(){var ids=D.concept
 function glos(){
 var all=[];pub().forEach(function(n){SS[n].concepts.forEach(function(c){if(!c.ref)all.push({n:n,c:c})})});
 all.sort(function(x,y){return x.c.t.localeCompare(y.c.t,"ca")});
-M.innerHTML='<div class="pad pg"><h1>Glossari general</h1><p>'+all.length+' conceptes de les sessions publicades.</p><div class="gf"><div><label for="f">Cerca un terme</label><input id="f" type="search"></div><div><label for="gs">Sessió</label><select id="gs"><option value="">Totes</option>'+pub().map(function(n){return '<option value="'+n+'">Sessió '+n+'</option>'}).join("")+'</select></div></div><p class="mono" id="gc" role="status"></p><nav id="gl" aria-label="Ordre alfabètic" class="mono"></nav><div id="g"></div></div>';
-function r(){var v=document.getElementById("f").value.toLowerCase(),s=document.getElementById("gs").value;
-var a=all.filter(function(x){return (!s||String(x.n)===s)&&(x.c.t+" "+x.c.d).toLowerCase().indexOf(v)>-1}),L={};
-a.forEach(function(x){var l=x.c.t.charAt(0).toUpperCase();L[l]=(L[l]||[]).concat(x)});
+M.innerHTML='<div class="pad pg"><h1>Glossari general</h1><p>'+all.length+' conceptes de les sessions publicades. Activa una targeta per veure’n la definició, un exemple i el que no s’ha de confondre.</p><div class="gf"><div><label for="f">Cerca un terme</label><input id="f" type="search"></div><div><label for="gs">Sessió</label><select id="gs"><option value="">Totes</option>'+pub().map(function(n){return '<option value="'+n+'">Sessió '+n+'</option>'}).join("")+'</select></div></div><p class="mono" id="gc" role="status"></p><nav id="gl" aria-label="Ordre alfabètic" class="mono"></nav><div id="g"></div></div>';
+function r(){var nm=function(t){return t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"")},v=nm(document.getElementById("f").value),s=document.getElementById("gs").value;
+var a=all.filter(function(x){return (!s||String(x.n)===s)&&nm(x.c.t+" "+x.c.d).indexOf(v)>-1}),L={};
+a.forEach(function(x){var l=x.c.t.charAt(0).normalize("NFD").charAt(0).toUpperCase();L[l]=(L[l]||[]).concat(x)});
 document.getElementById("gc").textContent=a.length+" resultats";
 document.getElementById("gl").innerHTML=Object.keys(L).map(function(l){return '<a href="#/glossari/g-'+l+'">'+l+'</a>'}).join(" ");
-document.getElementById("g").innerHTML=Object.keys(L).map(function(l){return '<section aria-labelledby="g-'+l+'"><h2 class="gh" id="g-'+l+'" tabindex="-1">'+l+'</h2><dl>'+L[l].map(function(x){return '<dt>'+esc(x.c.t)+'</dt><dd>'+esc(x.c.d)+' <a class="cl" href="#/s'+x.n+'/conceptes/c-'+x.c.id+'">Sessió '+x.n+'</a></dd>'}).join("")+'</dl></section>'}).join("")}
+document.getElementById("g").innerHTML=Object.keys(L).map(function(l){return '<section aria-labelledby="g-'+l+'"><h2 class="gh" id="g-'+l+'" tabindex="-1">'+l+'</h2><div class="cards">'+L[l].map(function(x){return cardHtml(x.c,x.n)}).join("")+'</div></section>'}).join("")}
 r();document.getElementById("f").oninput=r;document.getElementById("gs").onchange=r}
 /* ---------- Simulacre ---------- */
 function simPool(){var ns=pub(),tot=ns.reduce(function(a,n){return a+SS[n].test.length},0),N=Math.min(40,tot),alloc={},used=0,base=Math.floor(N/ns.length);
@@ -145,7 +145,7 @@ else if(h[0]==="glossari"&&h[1]){var g=document.getElementById(h[1]);if(g){g.scr
 else M.focus()}
 M.addEventListener("click",function(e){var b=e.target.closest(".cd");if(!b)return;var x=b.getAttribute("aria-expanded")==="true";b.setAttribute("aria-expanded",String(!x));document.getElementById(b.getAttribute("aria-controls")).hidden=x});
 M.addEventListener("change",function(e){var t=e.target;
-if(t.name&&t.name.indexOf("ar-")===0){var p=P();p.a[D.n+":"+t.name.slice(3)]=t.value;W(p)}
+if(t.name&&t.name.indexOf("ar-")===0){var p=P();p.a[(t.dataset.n||D.n)+":"+t.name.slice(3)]=t.value;W(p)}
 if(t.name==="cf"){cf=t.value;[].forEach.call(document.querySelectorAll(".cw"),function(w){w.hidden=cf!=="tot"&&w.dataset.cat!==cf})}});
 M.addEventListener("click",function(e){var a=e.target.closest("a.cl");if(a&&location.hash===a.getAttribute("href")){e.preventDefault();route()}});
 window.addEventListener("hashchange",route);route();
