@@ -33,9 +33,15 @@ M.innerHTML='<section class="hero"><b class="giant" aria-hidden="true">GEC</b><d
 /* ---------- Estudia ---------- */
 function tbl(n,id){var t=null;D.taules.forEach(function(x){if(x.id===id)t=x});
 return '<div class="tw" tabindex="0" role="region" aria-label="'+esc(t.h)+'"><table><caption>'+esc(t.h)+'</caption><thead><tr>'+t.cols.map(function(c){return '<th scope="col">'+esc(c)+'</th>'}).join("")+'</tr></thead><tbody>'+t.rows.map(function(r){return '<tr>'+r.map(function(c,i){return i===0?'<th scope="row">'+rt(c,n)+'</th>':'<td>'+rt(c,n)+'</td>'}).join("")+'</tr>'}).join("")+'</tbody></table></div>'}
+function gantt(g){var cols=g.setm,h='<th scope="col">Tasca</th><th scope="col">Responsable</th>';for(var i=1;i<=cols;i++)h+='<th scope="col" class="gw">S'+i+'</th>';
+var rows=g.rows.map(function(r){if(r.length===1)return '<tr class="gg"><th scope="colgroup" colspan="'+(cols+2)+'">'+esc(r[0])+'</th></tr>';
+var c='';for(var i=1;i<=cols;i++){var on=i>=r[2]&&i<=r[3];c+=on?'<td class="gb"><span class="vh">Activa</span></td>':'<td></td>'}
+return '<tr><th scope="row">'+esc(r[0])+'<span class="vh"> (de la setmana '+r[2]+' a la '+r[3]+')</span></th><td>'+esc(r[1])+'</td>'+c+'</tr>'}).join("");
+return '<div class="tw" tabindex="0" role="region" aria-label="'+esc(g.h)+'"><table class="gantt"><caption>'+esc(g.h)+'</caption><thead><tr>'+h+'</tr></thead><tbody>'+rows+'</tbody></table></div>'}
 function blk(n,b){
 if(b.p)return '<p>'+rt(b.p,n)+'</p>';
 if(b.t)return tbl(n,b.t);
+if(b.g){var gg=null;D.gantts.forEach(function(x){if(x.id===b.g)gg=x});return gantt(gg)}
 if(b.cad)return '<figure class="cad"><figcaption>'+esc(b.cad.h)+'</figcaption><ol>'+b.cad.passos.map(function(s){return '<li><b>'+rt(s[0],n)+'</b><span>'+rt(s[1],n)+'</span></li>'}).join("")+'</ol></figure>';
 if(b.ex)return '<aside class="box ex" aria-label="'+esc(b.ex.h)+'"><h4>'+esc(b.ex.h)+'</h4><p>'+rt(b.ex.p,n)+'</p></aside>';
 if(b.cas)return '<aside class="box cs" aria-label="'+esc(b.cas.h)+'"><h4>'+esc(b.cas.h)+'</h4><p>'+rt(b.cas.p,n)+'</p></aside>';
@@ -50,7 +56,7 @@ return shell("estudia",'<p class="mono">Consultar no és dominar: el domini s’
 var cf="tot";
 function cardHtml(c,gn){var N=gn||D.n;if(c.ref){var d0=dom(N,c.id);return '<div class="cw" id="w-'+c.id+'" data-cat="'+c.cat+'"><button class="cd" id="c-'+c.id+'" aria-expanded="false" aria-controls="d-'+c.id+'"><strong>'+esc(c.t)+'</strong><span class="mono st st-'+d0.s+'">'+d0.t+'</span></button><div class="cdt" id="d-'+c.id+'" hidden><p>Aquest concepte es defineix i es treballa a fons a la <a class="cl" href="#/s'+c.ref+'/conceptes/c-'+c.id+'">sessió '+c.ref+'</a>.</p><p><a href="#/s'+N+'/estudia/sec-'+c.sec+'">Torna a l’apartat d’estudi</a></p></div></div>'}
 var d=dom(N,c.id),a=P().a[N+":"+c.id]||"",rel=(c.r||[]).map(function(r){var k=conc(N,r);return k?'<a class="cl" href="#/s'+N+'/conceptes/c-'+r+'">'+esc(k.t)+'</a>':""}).join(", ");
-return '<div class="cw" id="w-'+c.id+'" data-cat="'+c.cat+'"><button class="cd" id="c-'+c.id+'" aria-expanded="false" aria-controls="d-'+c.id+'"><strong>'+esc(c.t)+'</strong><span class="mono st st-'+d.s+'">'+d.t+'</span></button>'+
+return '<div class="cw" id="w-'+c.id+'" data-cat="'+c.cat+'"><button class="cd" id="c-'+c.id+'" aria-expanded="false" aria-controls="d-'+c.id+'"><strong>'+esc(c.t)+'</strong>'+(gn?'':'<span class="mono st st-'+d.s+'">'+d.t+'</span>')+'</button>'+
 '<div class="cdt" id="d-'+c.id+'" hidden><p><b>Definició.</b> '+esc(c.d)+'</p><p><b>Exemple.</b> '+esc(c.ex)+'</p><p><b>No s’ha de confondre amb.</b> '+esc(c.no)+'</p>'+(rel?'<p><b>Relacionats.</b> '+rel+'</p>':'')+
 (gn?'<p><b>Sessió.</b> '+N+', '+esc(SS[N].title)+'</p>':'')+'<p><a href="#/s'+N+'/estudia/sec-'+c.sec+'">Torna a l’apartat d’estudi</a></p>'+
 (gn?'':'<fieldset class="ar"><legend>Com ho veus?</legend>'+[["sap","Ho domino"],["dubte","Tinc dubtes"],["no","No ho sé"]].map(function(o){return '<label><input type="radio" name="ar-'+c.id+'" data-n="'+N+'" value="'+o[0]+'"'+(a===o[0]?' checked':'')+'>'+o[1]+'</label>'}).join("")+'</fieldset>')+'</div></div>'}
