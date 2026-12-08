@@ -150,51 +150,6 @@ concepts:[
 {id:"persona",t:"Persona",cat:"dis",sec:"informacio",d:"Perfil representatiu que sintetitza un segment per facilitar decisions de disseny. No és una persona real.",ex:"La Laia, 21 anys, estudiant de Comunicació Audiovisual.",no:"Una persona concreta.",r:["segmentacio","fonts-informacio"]}
 ],
 
-act:[
-{id:"a1",k:"class",h:"Quin rol té cada actor?",t:"Assigna cada situació al rol que li correspon.",o:["Destinatari","Públic o usuari","Participant","Beneficiari","Client o comprador"],r:[
-["Un projecte dissenyat especialment per a estudiants de 18 a 25 anys.",0,"El destinatari és aquell per al qual es dissenya prioritàriament la proposta.","destinatari"],
-["Una estudiant que assisteix a una activitat del projecte.",1,"Accedeix o consumeix la proposta.","public-usuari"],
-["Una estudiant que participa en un taller, un cinefòrum o un jurat jove.",2,"Intervé activament en una activitat o procés.","participant"],
-["L’estudiant que, gràcies al projecte, adquireix experiència o dona visibilitat a la seva obra.",3,"Rep un benefici o efecte positiu del projecte.","beneficiari"],
-["Una empresa que contracta el servei i en paga el preu.",4,"Compra, contracta o paga pel producte o servei.","client"]]},
-{id:"a3",k:"class",h:"Quina variable de segmentació és?",t:"Classifica cada exemple segons el tipus de variable.",o:["Sociodemogràfica","Geogràfica","Psicogràfica","Comportamental"],r:[
-["Famílies amb infants de 6 a 12 anys.",0,"Situació familiar i edat: variables sociodemogràfiques.","var-sociodemografica"],
-["Públic de comarques que s’ha de desplaçar i té condicionants de transport.",1,"Territori, procedència i mobilitat: geogràfiques.","var-geografica"],
-["Joves interessats en el cinema independent.",2,"Interessos i motivacions: psicogràfiques.","var-psicografica"],
-["Consumeix audiovisual diàriament a les plataformes, però gairebé no va al cinema.",3,"Hàbits de consum i participació: comportamentals.","var-comportamental"],
-["Persones jubilades majors de 65 anys.",0,"Edat i etapa vital: sociodemogràfiques.","var-sociodemografica"],
-["Estudiants que viuen al nucli urbà.",1,"Territori i proximitat: geogràfiques.","var-geografica"],
-["Famílies que valoren activitats culturals i educatives per als seus fills.",2,"Valors i sensibilitats: psicogràfiques.","var-psicografica"],
-["Descobreix activitats culturals a Instagram.",3,"Canals de descoberta: comportamentals.","var-comportamental"]]},
-{id:"a4",k:"class",h:"Quina barrera hi ha?",t:"Identifica el tipus de barrera que descriu cada situació.",o:["Econòmica","Territorial","Temporal","Física o sensorial","Cognitiva o informativa","Simbòlica"],r:[
-["«M’interessa la proposta, però l’entrada és massa cara per al meu pressupost mensual.»",0,"El preu exclou determinats perfils socioeconòmics.","tipus-barreres"],
-["«Visc en un poble i no tinc transport públic per arribar-hi a temps.»",1,"La distància i la manca de transport dificulten l’accés.","tipus-barreres"],
-["«La proposta és a les 18 h i tinc feina o classe fins a les 20 h.»",2,"L’horari és incompatible amb feina o estudis.","tipus-barreres"],
-["La pel·lícula no té subtitulació i la sala no és accessible per a cadira de rodes.",3,"Manca d’accessibilitat física o sensorial.","tipus-barreres"],
-["«M’he assabentat que existeix, però no entenc de què va ni com funciona.»",4,"La proposta és desconeguda o poc llegible.","tipus-barreres"],
-["«Conec l’activitat i tinc temps per anar-hi, però penso que no és per a gent com jo.»",5,"Percepció de no-pertinença: barrera simbòlica.","barrera-simbolica"]]},
-{id:"a5",k:"class",h:"Detecta l’error conceptual",t:"Indica si cada afirmació és correcta o conté un error.",o:["Correcta","Conté un error"],r:[
-["Cal dissenyar el projecte per a tothom perquè prioritzar exclou persones.",1,"Cal prioritzar; prioritzar no significa excloure, sinó dissenyar amb focus.","dest-principal"],
-["Destinatari, públic i client són rols intercanviables.",1,"Descriuen relacions molt diferents amb el projecte.","destinatari"],
-["Una segmentació és útil quan explica diferències que poden modificar decisions de disseny.",0,"Aquest és el criteri d’utilitat de la segmentació.","segmentacio"],
-["La no-participació s’explica gairebé sempre per manca d’interès.",1,"Rarament s’explica per manca d’interès; sovint respon a barreres.","barrera"],
-["Un segment és una certesa que no cal contrastar.",1,"És una hipòtesi de treball i s’ha de contrastar.","segment-hipotesi"],
-["Una persona és la descripció d’un individu real.",1,"És un perfil representatiu que sintetitza un segment.","persona"],
-["L’accessibilitat és un afegit que es pot resoldre al final del disseny.",1,"És una decisió de disseny central.","accessibilitat-disseny"],
-["La diagnosi orienta qui són els destinataris prioritaris.",0,"La decisió s’ha de fonamentar en la diagnosi.","destinatari"]]},
-{id:"a6",k:"cas",h:"Cas: quina definició de segment és útil?",t:"Un equip vol definir el segment prioritari d’un projecte cultural adreçat a joves. Quina definició permet prendre més decisions de disseny?",c:"segmentacio",o:[
-["Joves de 18 a 25 anys d’un territori concret, estudiants o creadors emergents, amb interès en l’audiovisual, consum digital intens i baixa participació presencial.","Combina variables que permeten decidir format, horari, canal i contingut."],
-["Joves interessats en audiovisual.","No permet saber quines barreres tenen, com es comporten ni on trobar-los."],
-["Tothom a qui li pugui interessar el cinema.","No es pot dissenyar per a tothom: cal prioritzar."]],k0:0},
-{id:"a7",k:"cas",h:"Cas: la barrera simbòlica",t:"Una estudiant de 21 anys de Comunicació Audiovisual participa poc en activitats presencials perquè no les percep com a properes. Quina resposta de disseny és més coherent?",c:"barrera-simbolica",o:[
-["Tallers, trobades i jurats joves, amb comunicació als seus canals i codis, perquè percebi que el projecte és per a ella.","Aborda l’experiència participativa i el sentit de pertinença."],
-["Una programació genèrica per a tots els públics, amb una campanya de difusió massiva.","No aborda la barrera simbòlica ni els seus interessos concrets."],
-["Limitar-la al rol d’espectadora amb projeccions i cap altra activitat.","El paper assignat determina el grau d’agència; limitar-la a espectadora no aborda la barrera."]],k0:0},
-{id:"a9",k:"obert",h:"L’absència a una activitat",ctx:"Una persona no assisteix a una activitat cultural gratuïta. Un equip proposa concloure que «no hi està interessada».",pre:["Es pot afirmar que no hi està interessada? Què cal analitzar?","Quines barreres podrien explicar la seva absència?","Quines decisions de disseny podrien canviar la situació?"],mod:"Orientació: no tota absència és desinterès. Cal analitzar si hi ha barreres (econòmiques, territorials, temporals, físiques, cognitives o simbòliques) o una manca estructural de rellevància, i valorar si hi ha potencial de vinculació. Una resposta ben argumentada lliga la barrera amb una decisió de disseny, per exemple de comunicació, espais o activitats.",cri:["No atribueix l’absència només a manca d’interès.","Identifica almenys una barrera concreta.","Proposa una decisió de disseny coherent."],c:"barrera"},
-{id:"a11",k:"obert",h:"Quin paper assignem al destinatari?",ctx:"Dos projectes audiovisuals s’adrecen a adolescents. En el primer, els adolescents assisteixen a projeccions. En el segon, participen en el guió, el rodatge i la presentació pública.",pre:["Quin paper té el destinatari en cada projecte?","Quin grau d’agència se li reconeix?","Què canvia en el disseny?"],mod:"Orientació: en el primer, el destinatari és sobretot receptor o espectador, un rol passiu i unidireccional. En el segon, és cocreador, amb el màxim grau d’agència i participació, com a  El paper assignat no és neutral i determina la relació del projecte amb el destinatari.",cri:["Distingeix receptor i cocreador.","Relaciona el paper amb l’agència.","Explica un canvi de disseny."],c:"paper-destinatari"},
-{id:"a12",k:"obert",h:"Amb quines evidències definim el destinatari?",ctx:"Un equip vol definir el destinatari principal d’un projecte de cinema escolar, però no té dades.",pre:["Quines fonts d’informació podria utilitzar?","Quines són pròpies i quines externes?","Com connectaria la decisió amb la diagnosi?"],mod:"Orientació: pot utilitzar dades pròpies de propostes anteriors comparables, enquestes i entrevistes, observació i experiència prèvia, estudis de públics, entitats i experts i benchmarking. La decisió s’ha de justificar amb evidències i connectar amb la diagnosi, no basar-se en suposicions.",cri:["Esmenta almenys tres fonts diferents.","Diferencia fonts pròpies i externes.","Connecta amb la diagnosi."],c:"fonts-informacio"}
-],
-
 test:[
 {id:"s4q01",c:"destinatari",niv:1,q:"Què és el destinatari d’un projecte?",o:["La persona o col·lectiu per al qual es dissenya prioritàriament la proposta","Qualsevol persona que accedeix a la proposta durant una edició","La persona o organització que compra, contracta o paga pel producte","El conjunt d’agents amb interessos en el projecte"],k:0,e:"El destinatari és el grup per al qual es prenen decisions de disseny: horari, preu, format i llenguatge."},
 {id:"s4q02",c:"client",niv:1,q:"Qui és el client o comprador en un projecte audiovisual?",o:["La persona o organització que compra, contracta o paga pel producte o servei","La persona que consumeix el producte final i en gaudeix","La persona que rep un benefici o efecte positiu del projecte","La persona que intervé activament en una activitat del projecte"],k:0,e:"El client és qui compra, contracta o paga; pot no coincidir amb el destinatari."},
