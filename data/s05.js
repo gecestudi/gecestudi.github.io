@@ -159,55 +159,6 @@ concepts:[
 {id:"font-instrument",t:"Font o instrument",cat:"ava",sec:"previsio",d:"Lloc o mitjà d’on s’obté la informació per comprovar un indicador.",ex:"Dades d’inscripció o venda d’entrades.",no:"L’indicador mateix.",r:["indicador","previsio-avaluacio"]}
 ],
 
-act:[
-{id:"a1",k:"class",h:"Finalitat, objectiu o activitat?",t:"Classifica cada formulació.",o:["Finalitat","Objectiu","Activitat"],r:[
-["Afavorir l’accés a la cultura audiovisual contemporània.",0,"És àmplia i expressa el per a què del projecte.","finalitat"],
-["Ampliar la participació de centres educatius en les sessions escolars.",1,"Concreta un canvi en un termini determinat.","objectiu"],
-["Organitzar 10 tallers d’animació.",2,"Descriu allò que es fa.","activitat"],
-["Publicar vídeos a Instagram.",2,"És una acció, no un canvi que es vol aconseguir.","activitat"],
-["Millorar el reconeixement del projecte entre un segment destinatari.",1,"Expressa el que es vol aconseguir gràcies a les accions.","objectiu"],
-["Organitzar una masterclass amb una creadora internacional.",2,"Descriu una acció concreta.","activitat"],
-["Crear un dossier pedagògic.",2,"És un producte o una acció, no un canvi.","activitat"],
-["Augmentar la participació d’estudiants d’animació en activitats professionals.",1,"Expressa un canvi observable en un destinatari.","objectiu"]]},
-{id:"a3",k:"class",h:"Quina peça de la previsió d’avaluació és?",t:"Classifica cada element.",o:["Objectiu","Resultat esperat","Indicador","Meta","Font o instrument"],r:[
-["Augmentar la participació de públic jove.",0,"Expressa el que es vol aconseguir.","objectiu"],
-["Major presència de públic jove.",1,"Descriu una situació observable.","resultat-esperat"],
-["Percentatge de públic jove assistent.",2,"És la variable que s’observa.","indicador"],
-["Dades d’inscripció o venda d’entrades.",4,"És d’on s’obté la informació.","font-instrument"],
-["Arribar a 20 centres participants.",3,"És el valor concret que s’espera assolir.","meta"],
-["Valoració mitjana del dossier.",2,"És la variable que s’observa, sense valor fixat.","indicador"],
-["Obtenir una valoració igual o superior a 8/10.",3,"Fixa el valor esperat en un indicador.","meta"]]},
-{id:"a4",k:"class",h:"Quantitatiu o qualitatiu?",t:"Classifica cada indicador.",o:["Quantitatiu","Qualitatiu"],r:[
-["Nombre d’assistents o inscripcions.",0,"S’expressa amb números.","ind-quantitatiu"],
-["Aprenentatge percebut.",1,"Recull una percepció.","ind-qualitatiu"],
-["Taxa de repetició o d’abandonament.",0,"S’expressa amb una proporció.","ind-quantitatiu"],
-["Relats dels destinataris.",1,"Recull experiències explicades.","ind-qualitatiu"],
-["Percentatge de nous públics.",0,"S’expressa amb un percentatge.","ind-quantitatiu"],
-["Observació de processos o dinàmiques.",1,"Descriu qualitats d’un procés.","ind-qualitatiu"],
-["Visites al web o perfils digitals.",0,"S’expressa amb números.","ind-quantitatiu"],
-["Qualitat de la participació.",1,"Recull una qualitat, no una xifra.","ind-qualitatiu"]]},
-{id:"a5",k:"class",h:"Detecta l’error conceptual",t:"Indica si cada afirmació és correcta o conté un error.",o:["Correcta","Conté un error"],r:[
-["«Organitzar 10 tallers» és un bon objectiu general.",1,"És una activitat; l’objectiu és el que es vol aconseguir gràcies a ella.","errors-objectius"],
-["L’avaluació comença quan el projecte s’acaba.",1,"Comença quan es formulen els objectius.","previsio-avaluacio"],
-["La finalitat és àmplia i estable.",0,"No canvia a cada edició o fase.","finalitat"],
-["Un objectiu sense destinatari és una declaració de principis.",0,"Cal identificar destinatari i context.","errors-objectius"],
-["Cada objectiu específic desenvolupa una dimensió de l’objectiu general.",0,"Cada OE apunta a un aspecte diferent del canvi global.","objectiu-especific"],
-["Sempre cal fixar una meta per a cada indicador.",1,"No sempre hi ha base per fixar una meta.","meta"],
-["Comptar assistents és suficient per mesurar l’impacte.",1,"Comptar caps no mesura l’impacte real.","errors-objectius"]]},
-{id:"a6",k:"cas",h:"Cas: quin és un bon objectiu general?",t:"Un equip vol impulsar un projecte cultural itinerant. Quina formulació és un objectiu general ben formulat?",c:"objectiu-general",o:[
-["Ampliar l’accés a l’oferta cultural de les poblacions rurals en municipis amb poca oferta estable.","Té infinitiu, canvi, destinatari i context."],
-["Organitzar activitats en deu municipis durant l’any.","Descriu una activitat, no el canvi que es vol produir."],
-["Promoure la cultura.","És massa ampli: no té destinatari ni context i no es pot observar."]],k0:0},
-{id:"a8",k:"cas",h:"Cas: el resultat esperat",t:"L’objectiu és «augmentar la participació de públic jove». Quin és el resultat esperat adequat?",c:"resultat-esperat",o:[
-["Major presència de públic jove.","Descriu la situació observable si l’objectiu s’assoleix."],
-["Fer una campanya a xarxes socials.","És una activitat."],
-["Percentatge de públic jove assistent.","És un indicador, no la situació esperada."]],k0:0},
-{id:"a9",k:"obert",h:"Formular un objectiu general i dos específics",ctx:"Una associació vol impulsar un projecte cultural adreçat a joves d’una comarca amb poca oferta cultural.",pre:["Quin objectiu general formularies amb la fórmula de la sessió?","Quins dos objectius específics en derivarien i quina dimensió desenvolupa cadascun?","Comproves que cap dels tres és una activitat?"],mod:"Orientació: l’OG ha de tenir infinitiu, canvi global, destinatari i context, per exemple ampliar l’accés dels joves de la comarca a continguts culturals mitjançant un projecte cultural. Els OE concreten dimensions diferents, per exemple incrementar la participació recurrent dels joves i ampliar la diversitat de propostes. Cap no ha de descriure accions com «organitzar vint activitats».",cri:["Utilitza infinitiu, canvi, destinatari i context.","Els OE desenvolupen dimensions diferents de l’OG.","No confon objectius amb activitats."],c:"objectiu-general"},
-{id:"a10",k:"obert",h:"Corregir una llista d’objectius",ctx:"Un equip presenta aquests objectius: «Organitzar 10 tallers», «Millorar la cultura» i «Fer 5.000 visites al web».",pre:["Quin error comet cada formulació?","Com es podria reformular cadascuna?","Quin d’aquests objectius és potser un indicador o una meta?"],mod:"Orientació: el primer és una activitat; el segon és massa ampli i no té destinatari ni context; el tercer és més una meta o un indicador que un objectiu. Una resposta ben argumentada identifica l’error amb el criteri de la sessió i reformula en forma d’objectiu amb destinatari.",cri:["Identifica l’error de cada formulació.","Reformula almenys una com a objectiu.","Distingeix objectiu, indicador i meta."],c:"errors-objectius"},
-{id:"a11",k:"obert",h:"De l’objectiu a l’evidència",ctx:"Un objectiu específic d’un projecte diu: «Augmentar la participació de públic jove en les activitats del projecte».",pre:["Quin resultat esperat descriuries?","Quins indicadors quantitatius i qualitatius proposes?","D’on obtindries la informació?"],mod:"Orientació: un resultat esperat pot ser una major presència de públic jove. Indicadors possibles: percentatge de públic jove assistent i valoració de l’experiència. Les fonts poden ser dades d’inscripció o venda d’entrades i enquestes.",cri:["El resultat és una situació observable.","Combina indicadors quantitatius i qualitatius.","Indica fonts o instruments per a cada indicador."],c:"previsio-avaluacio"},
-{id:"a12",k:"obert",h:"Només comptar assistents?",ctx:"Un equip proposa avaluar el projecte només amb el nombre d’assistents.",pre:["Què mesura aquest indicador i què deixa fora?","Quin resultat esperat de canvi caldria observar?","Quins indicadors afegiries?"],mod:"Orientació: el nombre d’assistents és un indicador quantitatiu útil, però comptar caps no mesura l’impacte real. Caldria traduir l’objectiu en un resultat observable i afegir indicadors de resultat i qualitatius, com la valoració dels participants o l’aprenentatge percebut.",cri:["Reconeix la limitació de l’assistència.","Relaciona l’indicador amb el resultat esperat.","Proposa indicadors complementaris."],c:"ind-quantitatiu"}
-],
-
 test:[
 {id:"s5q01",c:"finalitat",niv:1,q:"Què expressa la finalitat d’un projecte?",o:["El per a què existeix el projecte, amb sentit general i estable","El canvi concret que s’espera assolir en un termini determinat","El conjunt d’accions que s’executaran durant cada edició","El valor que s’espera assolir en cada indicador definit"],k:0,e:"La finalitat és el per a què existeix el projecte; és àmplia, estable i orientadora."},
 {id:"s5q02",c:"objectiu",niv:1,q:"Què és un objectiu?",o:["Allò que el projecte vol aconseguir en un període determinat","Allò que el projecte fa per arribar fins als destinataris","El motiu general pel qual existeix el projecte a llarg termini","El valor concret que s’espera obtenir en una variable"],k:0,e:"L’objectiu declara el canvi que es vol produir, coherent amb la diagnosi, la finalitat i els destinataris."},

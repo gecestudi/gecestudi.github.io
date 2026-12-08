@@ -247,68 +247,6 @@ concepts:[
 {id:"fundacio",t:"Fundació",cat:"jur",sec:"cooperativa-entitats",d:"Entitat amb personalitat pròpia que neix d’un patrimoni afectat a una finalitat d’interès general. Dotació mínima general de 30.000 €. No té socis; òrgan de govern: patronat.",ex:"Una fundació amb patronat i dotació inicial.",no:"Una associació, que neix de persones.",r:["associacio"]}
 ],
 
-act:[
-{id:"a1",k:"class",h:"Gestió, negoci o forma jurídica?",t:"Classifica cada pregunta o afirmació segons el concepte al qual correspon.",o:["Model de gestió","Model de negoci","Forma jurídica"],r:[
-["Qui impulsa, governa i assumeix la responsabilitat del projecte?",0,"És la pregunta del model de gestió.","model-gestio"],
-["Com crea valor i obté els recursos per sostenir-se?",1,"És la pregunta del model de negoci.","model-negoci"],
-["Quina estructura legal adopta per operar?",2,"És la pregunta de la forma jurídica.","forma-juridica"],
-["El projecte obté ingressos venent entrades i amb patrocinadors.",1,"Descriu fonts d’ingressos.","model-negoci"],
-["El projecte és de gestió privada.",0,"Parla de qui l’impulsa i governa.","gestio-privada"],
-["Jurídicament, l’organització és una SL.",2,"Descriu l’estructura legal.","sl"]]},
-{id:"a2",k:"class",h:"Quin model de gestió és?",t:"Classifica cada situació.",o:["Públic","Privat","Tercer sector","Mixt o col·laboratiu"],r:[
-["Un ajuntament organitza una activitat amb el seu personal i els seus recursos.",0,"L’Administració actua amb mitjans propis.","gestio-publica"],
-["Una productora SL rep una subvenció per produir una pel·lícula.",1,"La subvenció no canvia la gestió: continua sent privada.","gestio-privada"],
-["Una associació cultural cobra entrades i contracta una persona.",2,"Entitat privada amb finalitat no lucrativa i activitat econòmica.","tercer-sector"],
-["Un ajuntament i una entitat cultural creen un projecte amb una comissió conjunta que reparteix decisions i riscos.",3,"Governança compartida de manera estructural.","mixt"],
-["Una empresa audiovisual té una administració com a client.",1,"Que l’Administració sigui client no fa pública l’empresa.","gestio-privada"]]},
-{id:"a3",k:"class",h:"Quin tipus de contracte és?",t:"Classifica cada prestació.",o:["Subministrament","Serveis"],r:[
-["Lloguer d’escenaris.",0,"Compra o lloguer de productes o béns.","tipus-contractes"],
-["Direcció artística.",1,"Prestació d’una activitat o resultat.","tipus-contractes"],
-["Lloguer d’equips de so i llum.",0,"Lloguer de béns.","tipus-contractes"],
-["Coordinació tècnica.",1,"Prestació d’una activitat.","tipus-contractes"],
-["Lloguer de projectors.",0,"Lloguer de béns.","tipus-contractes"],
-["Producció.",1,"Prestació d’una activitat o resultat.","tipus-contractes"]]},
-{id:"a4",k:"class",h:"Quina font de finançament és?",t:"Classifica cada font.",o:["Ingressos de mercat","Finançament públic","Finançament privat"],r:[
-["Entrades i inscripcions.",0,"El mercat paga directament pel producte o servei.","ingressos-mercat"],
-["Una subvenció d’una administració.",1,"Aportació subjecta a normativa i condicions.","financament-public"],
-["Un patrocini d’una marca amb visibilitat a canvi.",2,"Aportació a canvi de contraprestació de comunicació.","financament-privat"],
-["Un ajuntament que contracta una productora per fer un vídeo.",1,"Contracte públic: l’Administració paga una prestació.","financament-public"],
-["Una empresa que deixa gratuïtament dos vehicles per a la producció.",2,"Col·laboració empresarial en espècie.","financament-privat"],
-["Lloguer o cessió d’ús d’un espai.",0,"Ingrés de mercat.","ingressos-mercat"],
-["Quotes dels socis de la mateixa organització.",2,"Aportacions de socis.","financament-privat"]]},
-{id:"a5",k:"class",h:"Quina forma jurídica és?",t:"Associa cada descripció amb la forma jurídica.",o:["Autònom","SL","SA","Cooperativa","Associació","Fundació"],r:[
-["Capital dividit en participacions, amb socis amb responsabilitat limitada.",1,"És la SL.","sl"],
-["Capital dividit en accions, amb junta general i òrgan d’administració.",2,"És la SA.","sa"],
-["Assemblea general i consell rector; gestió democràtica per part dels socis.",3,"És la cooperativa.","cooperativa"],
-["Neix de persones; sense ànim de lucre; assemblea i junta.",4,"És l’associació.","associacio"],
-["Neix d’un patrimoni; no té socis; patronat.",5,"És la fundació.","fundacio"],
-["Persona física sense societat separada ni mínim de capital.",0,"És l’autònom.","autonom"]]},
-{id:"a6",k:"class",h:"Detecta l’error conceptual",t:"Indica si cada afirmació és correcta o conté un error.",o:["Correcta","Conté un error"],r:[
-["Una productora SL que rep una subvenció passa a ser de gestió pública.",1,"La font de finançament no determina per si sola el model de gestió.","gestio-privada"],
-["Una associació cultural no pot cobrar entrades.",1,"Pot cobrar entrades, facturar, contractar i rebre subvencions.","tercer-sector"],
-["Una associació pot repartir els resultats entre els associats com a propietaris.",1,"No pot repartir-los com si fossin propietaris.","associacio"],
-["Un festival gratuït no té model de negoci.",1,"Pot sostenir-se amb subvencions, patrocinis, bar i altres ingressos.","model-negoci"],
-["Dependre d’una única font incrementa la vulnerabilitat.",0,"Per això es parla de model híbrid o diversificat.","model-hibrid"],
-["Una fundació neix de persones i té socis.",1,"Neix d’un patrimoni i no té socis.","fundacio"],
-["Un patrocini és una col·laboració estructural que crea un model mixt.",1,"Un patrocini és una aportació puntual; el model mixt és estructural.","mixt"],
-["Una cooperativa és una associació.",1,"És una empresa cooperativa, no una associació.","cooperativa"]]},
-{id:"a7",k:"cas",h:"Cas A: una realitzadora independent",t:"Una realitzadora audiovisual treballa sola. Fa vídeos corporatius, espots i contingut per a xarxes per a diferents clients. Comença amb poc risc i poca estructura. Quina forma pot tenir sentit?",c:"autonom",o:[
-["Autònoma, perquè no cal societat separada ni mínim de capital.","És una persona física que exerceix una activitat per compte propi."],
-["SA, perquè permet repartir el risc amb accionistes.","Exigeix un capital mínim de 60.000 € i és per a projectes grans."],
-["Fundació, perquè permet destinar el patrimoni a una finalitat.","Requereix dotació i finalitat d’interès general."]],k0:0},
-{id:"a8",k:"cas",h:"Cas B: una productora de graduats",t:"Quatre graduats creen una productora. Volen treballar conjuntament, contractar professionals, assumir produccions i reinvertir beneficis. Volen separar patrimoni personal i empresarial. Quina forma pot tenir sentit?",c:"sl",o:[
-["SL, perquè té personalitat pròpia i separa patrimoni, amb 1 € de capital mínim.","Societat mercantil amb responsabilitat limitada, com a principi general."],
-["Autònom, perquè permet treballar conjuntament sense capital.","No crea una societat separada del patrimoni personal."],
-["Associació, perquè els resultats es reparteixen entre associats.","No distribueix resultats com a propietaris."]],k0:0},
-{id:"a9",k:"cas",h:"Cas C i D: cooperativa o associació",t:"Sis professionals volen compartir propietat, treball i decisions de l’empresa. Un altre grup crea un festival comunitari sense finalitat lucrativa i vol tenir socis i demanar subvencions. Quina és la parella correcta?",c:"cooperativa",o:[
-["Els primers, cooperativa; els segons, associació.","Propietat i treball compartits són cooperativa; finalitat no lucrativa amb socis és associació."],
-["Els primers, associació; els segons, cooperativa.","Inverteix les formes."],
-["Els primers, SA; els segons, fundació.","Ni la SA ni la fundació encaixen amb aquestes situacions."]],k0:0},
-{id:"a10",k:"obert",h:"Un festival que depèn d’una subvenció",ctx:"Un festival costa 300.000 euros i 240.000 provenen d’una subvenció.",pre:["Quin percentatge del cost depèn de la subvenció?","Quin risc comporta dependre d’una única font?","Quines altres fonts podria combinar per diversificar?"],mod:"Orientació: 240.000 de 300.000 és el 80% del cost. Dependre d’una única font incrementa la vulnerabilitat del projecte. Es podria diversificar amb ingressos de mercat (entrades, inscripcions), finançament privat (patrocini, col·laboracions) i altres contractes o aportacions. Una resposta ben argumentada lliga la diversificació amb la viabilitat.",cri:["Calcula o identifica la dependència.","Relaciona la dependència amb la vulnerabilitat.","Proposa fonts diverses i diferents."],c:"model-hibrid"},
-{id:"a11",k:"obert",h:"Tres conceptes, tres decisions",ctx:"Un equip diu: «Som privats, vivim d’entrades i patrocinadors i serem una SL».",pre:["Quin tros correspon al model de gestió?","Quin al model de negoci?","Quin a la forma jurídica?"],mod:"Orientació: «som privats» és el model de gestió; «vivim d’entrades i patrocinadors» és el model de negoci; «serem una SL» és la forma jurídica. Són tres decisions diferents que cal justificar per separat.",cri:["Assigna cada part al concepte correcte.","Justifica per què són tres decisions diferents.","No confon la font de recursos amb la forma legal."],c:"model-gestio"},
-{id:"a12",k:"obert",h:"Triar una forma jurídica",ctx:"Un grup de tres persones vol crear un projecte audiovisual, assumir encàrrecs, contractar col·laboradors i reinvertir els resultats.",pre:["Quins criteris faries servir per triar la forma jurídica?","Quines formes descartaries i per què?","Quina proposaries i amb quin argument?"],mod:"Orientació: els criteris són personalitat, responsabilitat, capital, governança, propietat, resultats i fiscalitat. Una SL pot tenir sentit si volen separar patrimoni personal i empresarial i reinvertir beneficis; una cooperativa si volen compartir propietat i decisions en igualtat; una associació si no hi ha finalitat lucrativa. La resposta ha de justificar-ho amb criteris.",cri:["Utilitza els criteris de la sessió.","Descarta almenys una forma amb argument.","Justifica la forma proposada."],c:"forma-juridica"}
-],
-
 test:[
 {id:"s7q01",c:"model-gestio",niv:1,q:"Quina pregunta respon el model de gestió?",o:["Qui impulsa, governa i assumeix la responsabilitat","Com crea valor i obté recursos per sostenir-se","Quina estructura legal adopta per operar","Quin pressupost necessita per executar el projecte"],k:0,e:"El model de gestió defineix com s’articula institucionalment un projecte."},
 {id:"s7q02",c:"model-negoci",niv:1,q:"Quina pregunta respon el model de negoci?",o:["Com crea valor i obté els recursos per sostenir-se","Qui impulsa, governa i assumeix la responsabilitat","Quina estructura legal adopta per poder operar","Quin és l’equip que executarà el projecte"],k:0,e:"Respon què ofereix, a qui, qui paga i com es manté."},

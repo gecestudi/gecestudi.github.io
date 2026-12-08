@@ -90,44 +90,6 @@ concepts:[
 {id:"coherencia",t:"Coherència",cat:"coh",sec:"coherencia",d:"Justificació que els continguts, els formats i les línies escollits responen als objectius, als destinataris i a la diagnosi.",ex:"Explicar per què un contingut i un format encaixen amb un destinatari i un objectiu.",no:"Una llista de decisions sense justificació.",r:["contingut","linia-estrategica"]}
 ],
 
-act:[
-{id:"a1",k:"class",h:"Contingut o format?",t:"Classifica cada element com a contingut (el què) o format (el com).",o:["Contingut","Format"],r:[
-["Allò que el destinatari rep, descobreix, aprèn o experimenta.",0,"El contingut és la matèria substantiva de la proposta.","contingut"],
-["La forma concreta que adopta la proposta perquè el destinatari la pugui experimentar.",1,"Descriu el com.","format"],
-["Allò que el projecte selecciona, produeix o posa en circulació.",0,"És la definició de contingut.","contingut"],
-["Una activitat, un servei o una plataforma.",1,"Són formes possibles que adopta el contingut.","format"],
-["Una peça audiovisual o una experiència.",1,"Són formes possibles que adopta el contingut.","format"]]},
-{id:"a2",k:"class",h:"Quina pregunta respon cada peça?",t:"Relaciona cada peça amb la pregunta que respon.",o:["Contingut","Format","Línia estratègica","Coherència"],r:[
-["Què oferim?",0,"Pregunta pel que s’ofereix.","contingut"],
-["Com ho oferim?",1,"Pregunta per la forma.","format"],
-["Com ordenem el projecte?",2,"Pregunta per l’organització en grans eixos.","linia-estrategica"],
-["Per què ho fem així?",3,"Pregunta per la justificació de les decisions.","coherencia"]]},
-{id:"a3",k:"class",h:"Detecta l’error conceptual",t:"Indica si cada afirmació és correcta o conté un error.",o:["Correcta","Conté un error"],r:[
-["El contingut i el format són el mateix.",1,"El contingut és el què; el format, el com.","que-com"],
-["Una línia estratègica és un gran eix d’actuació que agrupa continguts i accions.",0,"Aquesta és la definició.","linia-estrategica"],
-["Una línia estratègica és una activitat aïllada.",1,"Agrupa continguts i accions coherents orientats cap als objectius.","linia-estrategica"],
-["La guia del treball demana organitzar la proposta en 2 a 4 línies.",0,"Són 2 a 4 grans eixos coherents.","nombre-linies"],
-["La coherència consisteix només a descriure què s’ofereix.",1,"Cal justificar per què respon als objectius, destinataris i diagnosi.","coherencia"],
-["El format és la forma concreta que adopta el contingut.",0,"Aquesta és la definició.","format"]]},
-{id:"a3b",k:"class",h:"Quina peça il·lustra cada festival?",t:"Classifica cada descripció com a contingut, format o línia estratègica.",o:["Contingut","Format","Línia estratègica"],r:[
-["Kaboom Animation Festival: cinema, experimentació, nous formats i públics diversos.",0,"Descriu allò que s’ofereix.","contingut"],
-["Llum BCN: la llum, l’espai urbà, l’arquitectura i l’audiovisual es converteixen en experiència pública.",1,"Descriu la forma d’experiència que adopta l’oferta.","format"],
-["Cannes Immersive Competition: realitat virtual, videojoc, instal·lació d’IA i experiències multisensorials.",1,"Són formes que adopta el contingut.","format"],
-["DocsBarcelona Pro: pitch, desenvolupament, mercat, reunions professionals, formació i connexió amb la indústria.",2,"Agrupa actuacions en un eix orientat a la indústria.","linia-estrategica"],
-["DocsBarcelona: un festival documental que ofereix molt més que projeccions.",0,"Mostra l’amplitud del contingut.","contingut"]]},
-{id:"a4",k:"cas",h:"Cas: contingut o format?",t:"Un equip escriu: «El nostre contingut és una plataforma digital». Quina valoració és correcta?",c:"que-com",o:[
-["Confon el contingut amb el format: una plataforma és una forma; cal definir quin contingut s’hi ofereix.","Distingeix el què del com."],
-["És correcte: una plataforma és el contingut del projecte.","Una plataforma és una forma que adopta el contingut."],
-["Només cal escollir una plataforma i el contingut ja queda definit.","El contingut és una decisió diferent del format."]],k0:0},
-{id:"a5",k:"cas",h:"Cas: quantes línies?",t:"Un equip presenta set actuacions soltes, sense ordenar. Quina és la resposta més coherent amb la sessió?",c:"linia-estrategica",o:[
-["Agrupar-les en 2 a 4 grans eixos que orientin cap als objectius.","Una línia estratègica agrupa continguts i accions coherents."],
-["Mantenir les set actuacions com a set línies independents.","Una línia no és una actuació aïllada."],
-["Eliminar totes les actuacions fins que quedi una de sola.","No es demana reduir a una sola actuació, sinó ordenar en eixos."]],k0:0},
-{id:"a6",k:"obert",h:"Què hi ha darrere de «fer un festival»?",ctx:"Un equip diu que el seu contingut és «un festival».",pre:["Aquesta resposta defineix el contingut o el format?","Què podria oferir el projecte dins del festival?","Quines formes podrien adoptar aquests continguts?"],mod:"Orientació: «festival» descriu sobretot una forma. El contingut és allò que es posa en circulació: què rep, veu, aprèn o experimenta el destinatari. Una resposta ben argumentada separa el què del com i recorda que un projecte pot oferir molt més que projeccions.",cri:["Distingeix contingut i format.","Defineix què s’ofereix.","Proposa almenys dues formes possibles."],c:"que-com"},
-{id:"a7",k:"obert",h:"Agrupar en línies estratègiques",ctx:"Un projecte té aquestes actuacions: formació, mercat, pitch, projeccions, col·loquis i un servei d’informació.",pre:["Com les agruparies en 2 a 4 línies?","Quin nom donaries a cada eix?","Cada línia, a quin objectiu respon?"],mod:"Orientació: una línia estratègica agrupa actuacions coherents cap als objectius. Per exemple, es pot reunir formació, mercat i pitch en un eix professional, i projeccions i col·loquis en un altre eix. La resposta ha de lligar cada línia amb un objectiu.",cri:["Agrupa en 2 a 4 eixos.","Posa nom o criteri a cada eix.","Relaciona cada línia amb un objectiu."],c:"linia-estrategica"},
-{id:"a8",k:"obert",h:"Justificar la coherència",ctx:"Un equip ha definit continguts, formats i tres línies per a un destinatari principal concret.",pre:["Amb què ha de ser coherent cada decisió?","Quina pregunta faries per comprovar-ho?","Quin dels tres elements justificaries primer i per què?"],mod:"Orientació: continguts, formats i línies han de respondre als objectius, als destinataris i a la diagnosi. Una resposta ben argumentada explica per a cada decisió quin objectiu i quin destinatari la justifiquen.",cri:["Esmenta objectius, destinataris i diagnosi.","Justifica almenys una decisió concreta.","No es limita a descriure."],c:"coherencia"}
-],
-
 test:[
 {id:"s6q01",c:"contingut",niv:1,q:"Què és el contingut d’un projecte?",o:["La matèria substantiva de la proposta: allò que es posa en circulació","La forma concreta que adopta la proposta per arribar al destinatari","Un gran eix d’actuació que agrupa accions coherents amb els objectius","La justificació que les decisions responen als objectius i destinataris"],k:0,e:"El contingut respon a la pregunta què oferim?"},
 {id:"s6q02",c:"format",niv:1,q:"Què és el format d’un projecte?",o:["La forma concreta que adopta el contingut","La matèria substantiva que es posa en circulació","Un gran eix que agrupa continguts i actuacions","El conjunt de recursos necessaris per executar l’oferta"],k:0,e:"El format respon a la pregunta com ho oferim?"},

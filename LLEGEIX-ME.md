@@ -5,7 +5,7 @@ Recurs docent d'estudi autònom per a l'assignatura Gestió d'Empreses de Comuni
 ## Estructura
 - `index.html`: pàgina única; la navegació va per #/ (inici, sessions, glossari, simulacre, progrés).
 - `css/style.css`: estils.
-- `js/app.js`: motor (lectura, targetes, exercicis, tests, progrés).
+- `js/app.js`: motor (lectura, targetes, tests, progrés).
 - `data/curs.js`: blocs i títols de sessions.
 - `data/sNN.js`: contingut de cada sessió (un fitxer per sessió).
 

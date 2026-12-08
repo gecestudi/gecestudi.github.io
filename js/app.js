@@ -19,16 +19,16 @@ if(a.length>=2&&f>=0.8&&a[a.length-1]===1)return{s:"ok",t:"Dominat"};if(f>=0.5)r
 function sesStats(n){var c={ok:0,pr:0,rp:0,no:0};SS[n].concepts.forEach(function(k){c[dom(n,k.id).s]++});return c}
 function pct(n){var c=sesStats(n),t=SS[n].concepts.length;return Math.round(100*c.ok/t)}
 /* ---------- estructura de pàgines de sessió ---------- */
-var T=[["estudia","Estudia"],["conceptes","Conceptes clau"],["aplica","Aplica"],["avalua","Avalua’t"]];
+var T=[["estudia","Estudia"],["conceptes","Conceptes clau"],["avalua","Avalua’t"]];
 function shell(tab,body){
 return '<div class="sess t-'+tab+'"><aside><span class="tag">'+esc(D.bloc)+'</span><b class="n" aria-hidden="true">S'+D.n+'</b><nav aria-label="Apartats de la sessió '+D.n+'">'+T.map(function(t){return '<a href="#/s'+D.n+'/'+t[0]+'"'+(t[0]===tab?' aria-current="page"':'')+'>'+t[1]+'</a>'}).join("")+'</nav></aside><div class="body"><h2>'+esc(D.title)+'</h2><p class="lead">'+esc(D.lead)+'</p>'+body+'</div></div>'}
 /* ---------- inici ---------- */
 function home(){var p=P();
-function row(n,t){var on=!!SS[n],v=on?pct(n):null,vis=on&&p.v[n]?Object.keys(p.v[n]).length:0,g=on?'a href="#/s'+n+'/estudia"':'div';
-return '<'+g+' class="row'+(on?'':' off')+'"><b class="n">S'+n+'</b><span class="t">'+esc(t)+'</span><span class="pr mono">'+(on?'<span class="bar" style="--v:'+v+'%" aria-hidden="true"></span>Domini '+v+'% de conceptes. Apartats consultats: '+vis+' de 4.':'Properament')+'</span></'+g.split(" ")[0]+'>'}
+function row(n,t){var on=!!SS[n],v=on?pct(n):null,vis=on&&p.v[n]?Object.keys(p.v[n]).filter(function(k){return k!=="aplica"}).length:0,g=on?'a href="#/s'+n+'/estudia"':'div';
+return '<'+g+' class="row'+(on?'':' off')+'"><b class="n">S'+n+'</b><span class="t">'+esc(t)+'</span><span class="pr mono">'+(on?'<span class="bar" style="--v:'+v+'%" aria-hidden="true"></span>Domini '+v+'% de conceptes. Apartats consultats: '+vis+' de 3.':'Properament')+'</span></'+g.split(" ")[0]+'>'}
 var bl=C.blocs.map(function(b,i){return '<section class="band b'+(i+1)+'" aria-labelledby="h'+b.id+'"><h2 id="h'+b.id+'">'+esc(b.t)+'</h2><p>'+esc(b.s)+'</p>'+b.ses.map(function(s){return row(s[0],s[1])}).join("")+'</section>'}).join("");
-M.innerHTML='<section class="hero"><b class="giant" aria-hidden="true">GEC</b><div class="hi"><h1>Gestió d’Empreses de Comunicació</h1><p>Manual digital d’estudi autònom per a l’assignatura. Estudia, repassa conceptes, aplica’ls a casos i comprova què domines.</p></div></section>'+
-'<section class="ident pad" aria-label="Identificació del recurs"><dl class="idl"><div><dt>Assignatura</dt><dd>Gestió d’Empreses de Comunicació</dd></div><div><dt>Titulació</dt><dd>Grau en Comunicació i Periodisme Audiovisuals, tercer curs</dd></div><div><dt>Universitat</dt><dd>Universitat de Lleida</dd></div><div><dt>Curs</dt><dd>2026/2027</dd></div><div><dt>Docent</dt><dd>Maria Domènech Nadal</dd></div><div><dt>Naturalesa</dt><dd>Recurs docent complementari, que no és una plataforma oficial de la Universitat</dd></div></dl></section>'+bl+
+M.innerHTML='<section class="hero"><b class="giant" aria-hidden="true">GEC</b><div class="hi"><h1>Gestió d’Empreses de Comunicació</h1><p>Manual digital d’estudi autònom per a l’assignatura. Estudia, repassa conceptes i comprova què domines.</p></div></section>'+
+'<section class="ident pad" aria-label="Identificació del recurs"><dl class="idl"><div><dt>Assignatura</dt><dd>Gestió d’Empreses de Comunicació</dd></div><div><dt>Titulació</dt><dd>Grau en Comunicació i Periodisme Audiovisuals, tercer curs</dd></div><div><dt>Universitat</dt><dd>Universitat de Lleida</dd></div><div><dt>Curs</dt><dd>2026/2027</dd></div><div><dt>Docent</dt><dd>Maria Domènech Nadal</dd></div><div><dt>Naturalesa</dt><dd>Material docent de suport a l’assignatura, elaborat per la professora. No és una plataforma oficial de la Universitat</dd></div></dl></section>'+bl+
 '<section class="res" aria-label="Recursos generals"><a href="#/glossari">Glossari</a><a href="#/simulacre">Simulacre</a></section>'}
 /* ---------- Estudia ---------- */
 function tbl(n,id){var t=null;D.taules.forEach(function(x){if(x.id===id)t=x});
@@ -57,35 +57,9 @@ return '<div class="cw" id="w-'+c.id+'" data-cat="'+c.cat+'"><button class="cd" 
 function conceptes(){
 var cats=Object.keys(D.cats);
 var f='<fieldset class="fl"><legend>Filtra per àmbit</legend><label><input type="radio" name="cf" value="tot"'+(cf==="tot"?' checked':'')+'>Tots</label>'+cats.map(function(k){return '<label><input type="radio" name="cf" value="'+k+'"'+(cf===k?' checked':'')+'>'+esc(D.cats[k])+'</label>'}).join("")+'</fieldset>';
-return shell("conceptes",'<p>Activa una targeta per veure’n la definició, un exemple i el que no s’ha de confondre. L’estat de domini surt dels teus resultats a Aplica i Avalua’t; la teva valoració és independent.</p>'+f+'<div class="cards" id="cds">'+D.concepts.map(cardHtml).join("")+'</div>')}
+return shell("conceptes",'<p>Activa una targeta per veure’n la definició, un exemple i el que no s’ha de confondre. L’estat de domini surt dels teus resultats a Avalua’t; la teva valoració és independent.</p>'+f+'<div class="cards" id="cds">'+D.concepts.map(cardHtml).join("")+'</div>')}
 function openCard(id){var b=document.getElementById("c-"+id);if(!b)return;var w=b.parentNode;if(w.hidden){cf="tot";[].forEach.call(document.querySelectorAll(".cw"),function(x){x.hidden=false})}
 b.setAttribute("aria-expanded","true");document.getElementById("d-"+id).hidden=false;b.scrollIntoView({block:"center"});b.focus()}
-/* ---------- Aplica ---------- */
-function liveSet(el,html){el.innerHTML=html}
-function actClass(el,a){
-var h='<fieldset><legend>'+esc(a.h)+'</legend><p>'+esc(a.t)+'</p>'+a.r.map(function(r,i){return '<div class="rw"><label for="'+a.id+'-'+i+'">'+esc(r[0])+'</label><select id="'+a.id+'-'+i+'"><option value="">Tria una opció</option>'+a.o.map(function(o,j){return '<option value="'+j+'">'+esc(o)+'</option>'}).join("")+'</select><p class="fb" role="status"></p></div>'}).join("")+'<button class="go" type="button">Corregeix</button> <span class="rs" role="status"></span></fieldset>';
-el.innerHTML=h;
-el.querySelector("button").onclick=function(){var ok=0,res={},all=true;
-a.r.forEach(function(r,i){var s=document.getElementById(a.id+'-'+i);if(s.value===""){all=false}});
-if(!all){el.querySelector(".rs").textContent="Respon totes les files abans de corregir.";return}
-a.r.forEach(function(r,i){var s=document.getElementById(a.id+'-'+i),f=s.parentNode.querySelector(".fb"),g=+s.value===r[1];if(g)ok++;
-s.className=g?"ok":"ko";f.innerHTML='<strong>'+(g?"Correcte. ":"Incorrecte. ")+'</strong>'+(g?"":"Resposta: "+esc(a.o[r[1]])+". ")+esc(r[2]);
-(res[r[3]]=res[r[3]]||[]).push(g?1:0)});
-recMany(D.n,res);el.querySelector(".rs").textContent=ok+" de "+a.r.length+" correctes. El domini s’ha actualitzat."}}
-function actCas(el,a){
-el.innerHTML='<fieldset><legend>'+esc(a.h)+'</legend><p>'+esc(a.t)+'</p>'+a.o.map(function(o,j){return '<label><input type="radio" name="'+a.id+'" value="'+j+'">'+esc(o[0])+'</label>'}).join("")+'<p class="fb" role="status"></p></fieldset>';
-el.onchange=function(e){var j=+e.target.value,g=j===a.k0,f=el.querySelector(".fb");
-f.innerHTML='<strong>'+(g?"Decisió ben argumentada. ":"Decisió discutible. ")+'</strong>'+esc(a.o[j][1])+(g?"":' Opció més sòlida: '+esc(a.o[a.k0][0])+' '+esc(a.o[a.k0][1]));
-if(!el.dataset.d){el.dataset.d=1;rec(D.n,a.c,g)}}}
-function actObert(el,a){
-el.innerHTML='<fieldset><legend>'+esc(a.h)+'</legend><p>'+esc(a.ctx)+'</p><p><b>Pensa-hi.</b></p><ul>'+a.pre.map(function(q){return '<li>'+esc(q)+'</li>'}).join("")+'</ul><label for="'+a.id+'-t">El teu raonament (no es desa)</label><textarea id="'+a.id+'-t" rows="5"></textarea><p><button class="go" type="button">Mostra l’orientació</button></p><div class="ori" hidden><p>'+esc(a.mod)+'</p><fieldset class="cri"><legend>Autoavalua’t: el teu raonament compleix aquests criteris?</legend>'+a.cri.map(function(c,i){return '<label><input type="checkbox" value="'+i+'">'+esc(c)+'</label>'}).join("")+'<button class="go sm" type="button">Registra l’autoavaluació</button> <span class="rs" role="status"></span></fieldset></div></fieldset>';
-el.querySelector(".go").onclick=function(){el.querySelector(".ori").hidden=false};
-el.querySelector(".sm").onclick=function(){var n=el.querySelectorAll("input:checked").length,g=n===a.cri.length;if(!el.dataset.d){el.dataset.d=1;rec(D.n,a.c,g)}el.querySelector(".rs").textContent=n+" de "+a.cri.length+" criteris. Registrat."}}
-function aplica(){
-var intro={class:"Classificació, relació i detecció d’errors",cas:"Casos professionals i presa de decisions",obert:"Anàlisi, comparació i reflexió crítica"},g={},o=[];
-D.act.forEach(function(a){(g[a.k]=g[a.k]||[]).push(a)});
-["class","cas","obert"].forEach(function(k){if(g[k])o.push('<section class="ag" aria-labelledby="g-'+k+'"><h3 id="g-'+k+'">'+intro[k]+'</h3>'+g[k].map(function(a){return '<div id="'+a.id+'" class="act"></div>'}).join("")+'</section>')});
-return shell("aplica",'<p>Pràctica amb correcció argumentada. Cada resposta actualitza el domini del concepte treballat.</p>'+o.join(""))}
 /* ---------- Avalua't i simulacre (motor de test) ---------- */
 function prep(pool){return pool.map(function(q){var o=q.o.map(function(t,i){return{t:t,ok:i===q.k}});return{id:q.id,s:q.s,c:q.c,q:q.q,e:q.e,o:sh(o)}})}
 function quiz(root,pool,opt){
@@ -140,7 +114,7 @@ var root=document.getElementById("qz");function go(){quiz(root,simPool(),{again:
 /* ---------- Progrés ---------- */
 function prog(){
 var rows=pub().map(function(n){var c=sesStats(n),t=SS[n].concepts.length,v=P().v[n]||{};
-return '<tr><th scope="row"><a href="#/s'+n+'/estudia">Sessió '+n+'</a> '+esc(sesTitle(n))+'</th><td>'+Object.keys(v).length+' de 4</td><td>'+c.ok+'</td><td>'+c.pr+'</td><td>'+c.rp+'</td><td>'+c.no+'</td></tr>'}).join("");
+return '<tr><th scope="row"><a href="#/s'+n+'/estudia">Sessió '+n+'</a> '+esc(sesTitle(n))+'</th><td>'+Object.keys(v).filter(function(k){return k!=="aplica"}).length+' de 3</td><td>'+c.ok+'</td><td>'+c.pr+'</td><td>'+c.rp+'</td><td>'+c.no+'</td></tr>'}).join("");
 var rp=[];pub().forEach(function(n){SS[n].concepts.forEach(function(c){var d=dom(n,c.id);if(d.s==="rp")rp.push('<li><a class="cl" href="#/s'+n+'/conceptes/c-'+c.id+'">'+esc(c.t)+'</a> (sessió '+n+')</li>')})});
 M.innerHTML='<div class="pad pg"><h1>El meu progrés</h1><p>Les dades només es guarden en aquest navegador. No hi ha registre ni dades personals.</p><div class="tw" tabindex="0" role="region" aria-label="Progrés per sessions"><table><caption>Estat per sessions</caption><thead><tr><th scope="col">Sessió</th><th scope="col">Apartats consultats</th><th scope="col">Dominats</th><th scope="col">En procés</th><th scope="col">A repassar</th><th scope="col">Sense avaluar</th></tr></thead><tbody>'+rows+'</tbody></table></div><p>Un concepte es considera dominat quan els darrers resultats són majoritàriament correctes i l’últim ho és. Consultar un apartat no el fa dominat.</p><h2 class="h3">Conceptes a repassar</h2>'+(rp.length?'<ul>'+rp.join("")+'</ul>':'<p>De moment no n’hi ha cap.</p>')+
 '<h2 class="h3">Còpia de seguretat</h2><p><button class="go" id="ex" type="button">Exporta el progrés</button> <label class="fl2" for="im">Importa un fitxer de progrés</label><input id="im" type="file" accept="application/json"> <button class="go" id="rs" type="button">Esborra el progrés</button></p><p class="rs" id="pm" role="status"></p></div>';
@@ -151,12 +125,12 @@ document.getElementById("rs").onclick=function(){if(confirm("Vols esborrar tot e
 function route(){
 var h=location.hash.replace(/^#\/?/,"").split("/"),m=/^s(\d+)$/.exec(h[0]),tt="";D=m?SS[+m[1]]:null;
 document.body.classList.toggle("audit",/audit/.test(location.search));
-if(m&&D){var t=h[1]||"estudia";if(!/^(estudia|conceptes|aplica|avalua)$/.test(t))t="estudia";
-M.innerHTML=({estudia:estudia,conceptes:conceptes,aplica:aplica,avalua:avalua}[t])();
+if(m&&D){var t=h[1]||"estudia";if(!/^(estudia|conceptes|avalua)$/.test(t))t="estudia";
+M.innerHTML=({estudia:estudia,conceptes:conceptes,avalua:avalua}[t])();
 var p=P();p.v[D.n]=p.v[D.n]||{};p.v[D.n][t]=1;W(p);
 tt="Sessió "+D.n+", "+T.filter(function(x){return x[0]===t})[0][1]+" | ";
 if(t==="avalua")startAvalua();
-if(t==="aplica")D.act.forEach(function(a){var el=document.getElementById(a.id);({class:actClass,cas:actCas,obert:actObert}[a.k])(el,a)})}
+}
 else if(m){M.innerHTML='<div class="pad"><h1>Sessió '+m[1]+'</h1><p>Aquesta sessió encara no és disponible.</p><p><a href="#/">Torna a l’inici</a></p></div>'}
 else if(h[0]==="glossari"){glos();tt="Glossari | "}
 else if(h[0]==="simulacre"){sim();tt="Simulacre | "}
