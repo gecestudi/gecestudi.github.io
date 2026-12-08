@@ -117,4 +117,4 @@ article{grid-template-columns:minmax(0,3fr) minmax(0,8fr)}
 .off{opacity:1}.off .n{opacity:.55}.off .pr{font-style:normal}
 
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.gantt{min-width:40rem}.gantt .gw{text-align:center;padding:.5rem .3rem}.gantt td{padding:0;height:2.2rem;min-width:2.4rem}.gantt td.gb{background:var(--au)}.gantt tr.gg th{background:var(--ink);color:var(--al)}
+.gantt{min-width:32rem}.gantt .gw{text-align:center;padding:.5rem .3rem}.gantt td{padding:0;height:2.2rem;min-width:1.8rem}.gantt td.gb{background:var(--au)}.gantt tr.gg th{background:var(--ink);color:var(--al)}
