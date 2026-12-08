@@ -16,8 +16,8 @@ function rec(n,id,ok){var p=P(),k=n+":"+id;p.m[k]=(p.m[k]||[]).concat(ok?1:0).sl
 function recMany(n,res){var p=P();Object.keys(res).forEach(function(id){var k=n+":"+id;res[id].forEach(function(o){p.m[k]=(p.m[k]||[]).concat(o).slice(-5)})});W(p)}
 function dom(n,id){var a=P().m[n+":"+id];if(!a||!a.length)return{s:"no",t:"Sense avaluar"};var f=a.reduce(function(x,y){return x+y},0)/a.length;
 if(a.length>=2&&f>=0.8&&a[a.length-1]===1)return{s:"ok",t:"Dominat"};if(f>=0.5)return{s:"pr",t:"En procés"};return{s:"rp",t:"A repassar"}}
-function sesStats(n){var c={ok:0,pr:0,rp:0,no:0};SS[n].concepts.forEach(function(k){c[dom(n,k.id).s]++});return c}
-function pct(n){var c=sesStats(n),t=SS[n].concepts.length;return Math.round(100*c.ok/t)}
+function sesStats(n){var c={ok:0,pr:0,rp:0,no:0};SS[n].concepts.forEach(function(k){if(!k.ref)c[dom(n,k.id).s]++});return c}
+function pct(n){var c=sesStats(n),t=SS[n].concepts.filter(function(k){return !k.ref}).length;return Math.round(100*c.ok/t)}
 /* ---------- estructura de pàgines de sessió ---------- */
 var T=[["estudia","Estudia"],["conceptes","Conceptes clau"],["avalua","Avalua’t"]];
 function shell(tab,body){
@@ -54,7 +54,7 @@ return shell("estudia",'<p class="mono">Consultar no és dominar: el domini s’
 '<p class="nx"><a class="go" href="#/s'+D.n+'/conceptes">Passa als conceptes clau</a></p>')}
 /* ---------- Conceptes ---------- */
 var cf="tot";
-function cardHtml(c,gn){var N=gn||D.n;if(c.ref){var d0=dom(N,c.id);return '<div class="cw" id="w-'+c.id+'" data-cat="'+c.cat+'"><button class="cd" id="c-'+c.id+'" aria-expanded="false" aria-controls="d-'+c.id+'"><strong>'+esc(c.t)+'</strong><span class="mono st st-'+d0.s+'">'+d0.t+'</span></button><div class="cdt" id="d-'+c.id+'" hidden><p>Aquest concepte es defineix i es treballa a fons a la <a class="cl" href="#/s'+c.ref+'/conceptes/c-'+c.id+'">sessió '+c.ref+'</a>.</p><p><a href="#/s'+N+'/estudia/sec-'+c.sec+'">Torna a l’apartat d’estudi</a></p></div></div>'}
+function cardHtml(c,gn){var N=gn||D.n;if(c.ref){var d0=dom(SS[c.ref]?c.ref:N,c.id);return '<div class="cw" id="w-'+c.id+'" data-cat="'+c.cat+'"><button class="cd" id="c-'+c.id+'" aria-expanded="false" aria-controls="d-'+c.id+'"><strong>'+esc(c.t)+'</strong><span class="mono st st-'+d0.s+'">'+d0.t+'</span></button><div class="cdt" id="d-'+c.id+'" hidden><p>Aquest concepte es defineix i es treballa a fons a la <a class="cl" href="#/s'+c.ref+'/conceptes/c-'+c.id+'">sessió '+c.ref+'</a>.</p><p><a href="#/s'+N+'/estudia/sec-'+c.sec+'">Torna a l’apartat d’estudi</a></p></div></div>'}
 var d=dom(N,c.id),a=P().a[N+":"+c.id]||"",rel=(c.r||[]).map(function(r){var k=conc(N,r);return k?'<a class="cl" href="#/s'+N+'/conceptes/c-'+r+'">'+esc(k.t)+'</a>':""}).join(", ");
 return '<div class="cw" id="w-'+c.id+'" data-cat="'+c.cat+'"><button class="cd" id="c-'+c.id+'" aria-expanded="false" aria-controls="d-'+c.id+'"><strong>'+esc(c.t)+'</strong>'+(gn?'':'<span class="mono st st-'+d.s+'">'+d.t+'</span>')+'</button>'+
 '<div class="cdt" id="d-'+c.id+'" hidden><p><b>Definició.</b> '+esc(c.d)+'</p><p><b>Exemple.</b> '+esc(c.ex)+'</p><p><b>No s’ha de confondre amb.</b> '+esc(c.no)+'</p>'+(rel?'<p><b>Relacionats.</b> '+rel+'</p>':'')+
@@ -92,11 +92,11 @@ if(mode==="i"){f.dataset.d=1;mark(f,qs[i],+e.target.value);done++;document.getEl
 else{if(!f.dataset.a){f.dataset.a=1;done++}document.getElementById("pg").textContent=done+" de "+qs.length+" respostes"}};
 if(mode==="f")root.querySelector("#fin").onclick=function(){if(done<qs.length&&!confirm("Hi ha "+(qs.length-done)+" preguntes sense respondre. Vols corregir igualment?"))return;this.disabled=true;finish()}}
 function avalua(){
-var weak=D.concepts.filter(function(c){var s=dom(D.n,c.id).s;return s==="rp"||s==="pr"}).length;
-return shell("avalua",'<p>'+D.test.length+' preguntes de comprensió, aplicació, anàlisi i decisió. A cada intent, l’ordre de les preguntes i de les opcions és aleatori. Si repeteixes, es valoren els darrers cinc intents de cada concepte.</p><div id="qz"></div>'+(weak?'<p><button class="go" id="prc" type="button">Practica només els conceptes a repassar o en procés ('+weak+')</button></p>':''))}
+var weak=D.concepts.filter(function(c){if(c.ref)return false;var s=dom(D.n,c.id).s;return s==="rp"||s==="pr"}).length;
+return shell("avalua",'<p>'+D.test.length+' preguntes de reconeixement i comprensió dels conceptes. A cada intent, l’ordre de les preguntes i de les opcions és aleatori. Si repeteixes, es valoren els darrers cinc intents de cada concepte.</p><div id="qz"></div>'+(weak?'<p><button class="go" id="prc" type="button">Practica només els conceptes a repassar o en procés ('+weak+')</button></p>':''))}
 function startAvalua(){var root=document.getElementById("qz"),pool=D.test.map(function(q){q=Object.assign({},q);q.s=D.n;return q});
 function go(p){quiz(root,p,{again:function(){go(p)}})}go(pool);
-var b=document.getElementById("prc");if(b)b.onclick=function(){var ids=D.concepts.filter(function(c){var s=dom(D.n,c.id).s;return s==="rp"||s==="pr"}).map(function(c){return c.id});var sub=pool.filter(function(q){return ids.indexOf(q.c)>-1});go(sub.length?sub:pool);root.scrollIntoView()}}
+var b=document.getElementById("prc");if(b)b.onclick=function(){var ids=D.concepts.filter(function(c){if(c.ref)return false;var s=dom(D.n,c.id).s;return s==="rp"||s==="pr"}).map(function(c){return c.id});var sub=pool.filter(function(q){return ids.indexOf(q.c)>-1});go(sub.length?sub:pool);root.scrollIntoView()}}
 /* ---------- Glossari ---------- */
 function glos(){
 var all=[];pub().forEach(function(n){SS[n].concepts.forEach(function(c){if(!c.ref)all.push({n:n,c:c})})});
@@ -119,9 +119,9 @@ M.innerHTML='<div class="pad ps"><h1>Simulacre d’examen</h1><p>Format de l’e
 var root=document.getElementById("qz");function go(){quiz(root,simPool(),{again:go})}go()}
 /* ---------- Progrés ---------- */
 function prog(){
-var rows=pub().map(function(n){var c=sesStats(n),t=SS[n].concepts.length,v=P().v[n]||{};
+var rows=pub().map(function(n){var c=sesStats(n),t=SS[n].concepts.filter(function(k){return !k.ref}).length,v=P().v[n]||{};
 return '<tr><th scope="row"><a href="#/s'+n+'/estudia">Sessió '+n+'</a> '+esc(sesTitle(n))+'</th><td>'+Object.keys(v).filter(function(k){return k!=="aplica"}).length+' de 3</td><td>'+c.ok+'</td><td>'+c.pr+'</td><td>'+c.rp+'</td><td>'+c.no+'</td></tr>'}).join("");
-var rp=[];pub().forEach(function(n){SS[n].concepts.forEach(function(c){var d=dom(n,c.id);if(d.s==="rp")rp.push('<li><a class="cl" href="#/s'+n+'/conceptes/c-'+c.id+'">'+esc(c.t)+'</a> (sessió '+n+')</li>')})});
+var rp=[];pub().forEach(function(n){SS[n].concepts.forEach(function(c){if(c.ref)return;var d=dom(n,c.id);if(d.s==="rp")rp.push('<li><a class="cl" href="#/s'+n+'/conceptes/c-'+c.id+'">'+esc(c.t)+'</a> (sessió '+n+')</li>')})});
 M.innerHTML='<div class="pad pg"><h1>El meu progrés</h1><p>Les dades només es guarden en aquest navegador. No hi ha registre ni dades personals.</p><div class="tw" tabindex="0" role="region" aria-label="Progrés per sessions"><table><caption>Estat per sessions</caption><thead><tr><th scope="col">Sessió</th><th scope="col">Apartats consultats</th><th scope="col">Dominats</th><th scope="col">En procés</th><th scope="col">A repassar</th><th scope="col">Sense avaluar</th></tr></thead><tbody>'+rows+'</tbody></table></div><p>Un concepte es considera dominat quan els darrers resultats són majoritàriament correctes i l’últim ho és. Consultar un apartat no el fa dominat.</p><h2 class="h3">Conceptes a repassar</h2>'+(rp.length?'<ul>'+rp.join("")+'</ul>':'<p>De moment no n’hi ha cap.</p>')+
 '<h2 class="h3">Còpia de seguretat</h2><p><button class="go" id="ex" type="button">Exporta el progrés</button> <label class="fl2" for="im">Importa un fitxer de progrés</label><input id="im" type="file" accept="application/json"> <button class="go" id="rs" type="button">Esborra el progrés</button></p><p class="rs" id="pm" role="status"></p></div>';
 document.getElementById("ex").onclick=function(){var b=new Blob([JSON.stringify(P())],{type:"application/json"}),a=document.createElement("a");a.href=URL.createObjectURL(b);a.download="progres-gec.json";a.click()};

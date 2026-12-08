@@ -59,7 +59,7 @@ fieldset{border:3px solid currentColor;margin:0 0 1rem;padding:1rem;min-width:0}
 legend{font-weight:900;padding:0 .4rem;font-size:1.2rem;letter-spacing:-.03em}
 label{display:block;padding:.35rem .3rem;cursor:pointer}
 label:hover{text-decoration:underline}
-input[type=radio]{accent-color:var(--pk);width:1.1rem;height:1.1rem;margin-right:.6rem}
+input[type=radio]{accent-color:var(--pk);width:1.5rem;height:1.5rem;margin-right:.6rem}
 .ok{background:var(--al);color:var(--ink)}.ko{background:var(--pk);color:var(--ink);text-decoration:line-through}
 .fb{margin:.8rem 0 0;padding:.7rem;border:3px solid var(--ink);background:var(--pa);color:var(--ink)}
 .go{font:inherit;font-weight:900;background:var(--ink);color:var(--al);border:3px solid var(--ink);padding:.8rem 1.4rem;cursor:pointer}
