@@ -4,11 +4,10 @@ lead:"Quant costa el projecte i amb quins recursos es pagarà?",
 cats:{pre:"Pressupost i partides",des:"Despeses i càlcul",fin:"Finançament i ingressos",via:"Viabilitat i control"},
 
 taules:[
-{id:"t-parts",h:"Les quatre parts de la sessió",cols:["Part","Contingut"],rows:[
+{id:"t-parts",h:"Les tres parts de la sessió",cols:["Part","Contingut"],rows:[
 ["1. El pressupost","Concepte, partides pressupostàries, despeses i càlcul de costos."],
 ["2. Els ingressos i el finançament","Fonts de finançament i previsió d’ingressos."],
-["3. Viabilitat i control econòmic","Equilibri pressupostari, tresoreria i desviacions."],
-["4. Aplicació professional","Anàlisi del pressupost."]]},
+["3. Viabilitat i control econòmic","Equilibri pressupostari, tresoreria, desviacions i anàlisi del pressupost."]]},
 {id:"t-desp-ing",h:"Despeses i ingressos",cols:["","Despeses","Ingressos"],rows:[
 ["Què són","Valor econòmic dels recursos, béns i serveis necessaris per desenvolupar i executar el projecte.","Recursos econòmics que es preveu obtenir per finançar el projecte, procedents de diferents fonts pròpies o externes."],
 ["Exemples","Personal, serveis professionals, equipament tècnic, lloguer d’espais, drets d’exhibició.","Venda d’entrades, venda de merchandising, aportacions pròpies, subvencions, patrocinis."]]},
@@ -126,7 +125,7 @@ objectius:[
 
 estudia:[
 {id:"lloc",h:"De la planificació als diners",b:[
-{p:"El Bloc 3 s’acaba de construir amb una pregunta econòmica. La sessió 8 va identificar els recursos necessaris i la sessió 9 va ordenar el projecte en el temps. Aquesta sessió transforma el projecte en una proposta econòmicament viable: quant costa i amb quins recursos es pagarà. Té quatre parts."},
+{p:"El Bloc 3 s’acaba de construir amb una pregunta econòmica. La sessió 8 va identificar els recursos necessaris i la sessió 9 va ordenar el projecte en el temps. Aquesta sessió transforma el projecte en una proposta econòmicament viable: quant costa i amb quins recursos es pagarà. Té tres parts."},
 {t:"t-parts"},
 {p:"A la sessió 8 només s’identificaven els recursos; ara se’ls dona un cost. Una llista de recursos sense preus és encara una identificació, no un pressupost."},
 {llista:{h:"Objectius d’aprenentatge de la sessió",ref:"objectius"}}]},

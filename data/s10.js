@@ -1,5 +1,5 @@
 (function(SS){
-var S={n:10,bloc:"Bloc 3",title:"Comunicació",
+var S={n:10,bloc:"Bloc 3",title:"Comunicació: identitat de marca i eines de difusió",
 lead:"Com es construeix identitat, relació i visibilitat?",
 cats:{mar:"Marca i identitat",pla:"Pla i campanya",can:"Canals i visibilitat",gra:"Suports gràfics i exteriors",dig:"Audiovisuals i digitals",pre:"Premsa i aliances"},
 
@@ -165,7 +165,7 @@ estudia:[
 {p:"Són els suports físics o impresos que fan visible el projecte: el [[cartell]], els [[opi-mupi|OPI i MUPI]], les [[banderoles]], les [[grans-formats|tanques i els grans formats]], els [[fullets|fullets i díptics]], el [[programa]], el [[cataleg|catàleg]] i l’[[anunci-premsa|anunci en premsa]]."},
 {t:"t-grafics"},
 {p:"El [[deposit-legal|dipòsit legal]] és el sistema de recollida i conservació de publicacions que permet preservar el patrimoni bibliogràfic, sonor, audiovisual i digital. És una obligació en la producció cultural: les publicacions porten un número de dipòsit legal, com DL L i un número seguit de l’any."},
-{p:"La sessió inclou també el merchandising i altres elements identificatius com a eines de comunicació."}]},
+{p:"El [[merchandising]] i altres elements identificatius també són eines de comunicació: porten la identitat del projecte als objectes que el públic s’emporta."}]},
 
 {id:"audiovisuals",h:"Peces audiovisuals",b:[
 {p:"Les peces audiovisuals i sonores són la [[falca]] de ràdio, l’[[espot]], el [[teaser]], el [[trailer|tràiler]], els [[reels-clips|reels i clips]] i el [[making-off]]."},
@@ -217,6 +217,7 @@ concepts:[
 {id:"programa",t:"Programa (suport de difusió)",cat:"gra",sec:"grafics",d:"Document de consulta que recull horaris, activitats, espais i informació pràctica. El públic el necessita per orientar-se durant l’esdeveniment; ha de ser clar, llegible i fàcil de consultar.",ex:"El programa de mà d’un festival.",no:"Un catàleg amb textos crítics i valor de referència.",r:["cataleg","fullets"]},
 {id:"cataleg",t:"Catàleg (suport de difusió)",cat:"gra",sec:"grafics",d:"Documentació més completa sobre les obres, els artistes o els continguts. Sovint té valor com a document de referència sectorial més enllà de l’esdeveniment i pot incloure textos crítics i imatges.",ex:"Un catàleg amb textos i imatges de les obres programades.",no:"Un programa de consulta ràpida durant l’esdeveniment.",r:["programa","deposit-legal"]},
 {id:"deposit-legal",t:"Dipòsit legal",cat:"gra",sec:"grafics",d:"Sistema de recollida i conservació de publicacions que permet preservar el patrimoni bibliogràfic, sonor, audiovisual i digital. És una obligació en la producció cultural.",ex:"Un número de dipòsit legal imprès en una publicació, per exemple DL L seguit d’un número i de l’any.",no:"Un tràmit opcional per a les publicacions culturals.",r:["cataleg"]},
+{id:"merchandising",t:"Merchandising",cat:"gra",sec:"grafics",d:"Conjunt de productes amb la marca o la imatge del projecte que s’ofereixen al públic i reforcen la identitat i la difusió.",ex:"Samarretes, bosses o xapes amb el logotip d’un festival.",no:"Un suport d’informació com el programa o el catàleg.",r:["cartell","identitat-visual"]},
 {id:"anunci-premsa",t:"Anunci en premsa",cat:"gra",sec:"grafics",d:"Espai publicitari contractat en diaris o revistes, en format imprès o digital. Permet controlar el missatge, el format i el moment de la publicació.",ex:"Un anunci contractat en un diari el cap de setmana de l’estrena.",no:"Una notícia publicada pel mitjà per decisió pròpia.",r:["canals-pagats","nota-premsa"]},
 {id:"falca",t:"Falca de ràdio",cat:"dig",sec:"audiovisuals",d:"Anunci sonor breu, habitualment entre 20 i 30 segons, pensat per a una emissora o plataforma d’àudio.",ex:"Una falca de 30 segons anunciant el festival.",no:"Una entrevista en profunditat.",r:["espot"]},
 {id:"espot",t:"Espot",cat:"dig",sec:"audiovisuals",d:"Peça publicitària audiovisual de durada curta i missatge directe. El seu objectiu principal és la promoció. Es pensa per a televisió, plataformes o xarxes socials.",ex:"Un espot de pocs segons que anuncia les dates d’un festival.",no:"Un teaser, que crea intriga amb informació limitada.",r:["teaser","trailer"]},
@@ -294,7 +295,8 @@ test:[
 {id:"s10h02",c:"xarxes-socials",niv:1,q:"Quina xarxa és adequada per a vídeo llarg, com tràilers i entrevistes?",o:["YouTube o Vimeo", "TikTok", "Instagram", "LinkedIn"],k:0,e:"YouTube i Vimeo són xarxes de vídeo llarg."},
 {id:"s10h03",c:"reels-clips",niv:1,q:"Quina durada de referència tenen els reels i clips?",o:["D’uns 15 a 60 segons", "D’uns 20 a 30 minuts", "De més de dues hores", "D’uns 5 minuts"],k:0,e:"Són formats breus pensats per al consum mòbil."},
 {id:"s10h04",c:"dossier-premsa",niv:1,q:"Quin document recull context, programació i dades per facilitar la feina periodística?",o:["El dossier de premsa", "La nota de premsa", "El cartell", "La falca de ràdio"],k:0,e:"La nota de premsa és un comunicat més breu."},
-{id:"s10h05",c:"aliances",niv:1,q:"Quin avantatge tenen les aliances amb altres organitzacions?",o:["Amplien l’abast sense pujar proporcionalment el cost", "Garanteixen cobertura editorial en els mitjans", "Eliminen la necessitat de tenir canals propis", "Substitueixen el pla de comunicació del projecte"],k:0,e:"Cada soci aporta els seus canals i la seva comunitat."}
+{id:"s10h05",c:"aliances",niv:1,q:"Quin avantatge tenen les aliances amb altres organitzacions?",o:["Amplien l’abast sense pujar proporcionalment el cost", "Garanteixen cobertura editorial en els mitjans", "Eliminen la necessitat de tenir canals propis", "Substitueixen el pla de comunicació del projecte"],k:0,e:"Cada soci aporta els seus canals i la seva comunitat."},
+{id:"s10h06",c:"merchandising",niv:1,q:"Quina descripció correspon al concepte «Merchandising»?",o:["Productes amb la marca del projecte que s’ofereixen al públic","Un anunci sonor breu per a una emissora de ràdio","Un document amb horaris, activitats i espais","Un comunicat adreçat als mitjans sobre una novetat"],k:0,e:"Reforça la identitat i la difusió del projecte."}
 ]};
 SS[10]=S;
 })(window.SESS);
