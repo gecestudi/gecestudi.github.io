@@ -88,8 +88,10 @@ article p,article li{line-height:1.7}
 a.cl{font-weight:700;text-decoration-thickness:2px;text-underline-offset:3px}
 .nx{margin-top:2rem}
 .cw{display:contents}.cw[hidden]{display:none}
+main.focus .cw:not(.op){display:none}
+main.focus .op .cd{grid-column:1/-1;min-height:0}
+main.focus .gh{display:none}
 .cw .cdt{grid-column:1/-1;border:3px solid var(--ink);background:var(--pa);color:var(--ink);padding:1rem;margin:3px 0 .5rem}
-.cdh{font-size:1.5rem;font-weight:900;letter-spacing:-.02em;line-height:1.1;margin:0 0 .9rem;padding-bottom:.6rem;border-bottom:3px solid currentColor}
 .cd .st{display:block;margin-top:.6rem;font-weight:700}
 .fl,.md,.ar,.cri{margin:0 0 1rem}.fl label,.md label{display:inline-block;margin-right:1rem}.md label{display:block}
 .resq{border:3px solid currentColor;padding:1rem;margin-top:1.5rem}.resq:empty{display:none}.resq:focus{outline:3px solid var(--al)}
