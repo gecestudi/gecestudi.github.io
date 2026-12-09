@@ -75,7 +75,7 @@ root.innerHTML='<fieldset class="md"><legend>Tipus de correcció</legend><label>
 root.querySelector("#st").onclick=function(){run(root,qs,root.querySelector("input[name=md]:checked").value,opt)}}
 function run(root,qs,mode,opt){
 var done=0;
-root.innerHTML='<p class="mono" role="status" id="pg">0 de '+qs.length+' respostes</p>'+qs.map(function(q,i){return '<fieldset data-i="'+i+'"><legend>'+(i+1)+'. '+esc(q.q)+'</legend>'+q.o.map(function(o,j){return '<label><input type="radio" name="q'+i+'" value="'+j+'">'+esc(o.t)+'</label>'}).join("")+'<p class="fb" role="status"></p></fieldset>'}).join("")+(mode==="f"?'<p><button class="go" id="fin" type="button">Corregeix l’examen</button></p>':'')+'<div id="res" tabindex="-1" class="resq"></div>';
+root.innerHTML='<p class="mono" role="status" id="pg">0 de '+qs.length+' respostes</p>'+qs.map(function(q,i){return '<fieldset data-i="'+i+'"><legend>'+(opt.sess&&q.s?'<span class="mono qsn">Sessió '+q.s+'</span>':'')+(i+1)+'. '+esc(q.q)+'</legend>'+q.o.map(function(o,j){return '<label><input type="radio" name="q'+i+'" value="'+j+'">'+esc(o.t)+'</label>'}).join("")+'<p class="fb" role="status"></p></fieldset>'}).join("")+(mode==="f"?'<p><button class="go" id="fin" type="button">Corregeix l’examen</button></p>':'')+'<div id="res" tabindex="-1" class="resq"></div>';
 function mark(f,q,j,fin){var g=q.o[j]&&q.o[j].ok;
 [].forEach.call(f.querySelectorAll("input"),function(x){x.disabled=true;if(q.o[x.value].ok)x.parentNode.className="ok"});
 if(j!==null&&!g)f.querySelector("input:checked").parentNode.className="ko";
@@ -117,7 +117,7 @@ var o=sh(ns.slice()),i=0,g=0;while(used<N&&g<5000){var n=o[i%o.length];if(alloc[
 var r=[];ns.forEach(function(n){r=r.concat(sh(SS[n].test).slice(0,alloc[n]).map(function(q){q=Object.assign({},q);q.s=n;return q}))});return sh(r)}
 function sim(){var ns=pub(),tot=ns.reduce(function(a,n){return a+SS[n].test.length},0);
 M.innerHTML='<div class="pad ps"><h1>Simulacre d’examen</h1><p>Format de l’examen: 40 preguntes de quatre opcions. Les preguntes són originals de pràctica, no les de l’examen real.</p><div id="qz"></div></div>';
-var root=document.getElementById("qz");function go(){quiz(root,simPool(),{again:go})}go()}
+var root=document.getElementById("qz");function go(){quiz(root,simPool(),{again:go,sess:true})}go()}
 /* ---------- Progrés ---------- */
 function prog(){
 var rows=pub().map(function(n){var c=sesStats(n),t=SS[n].concepts.filter(function(k){return !k.ref}).length,v=P().v[n]||{};
