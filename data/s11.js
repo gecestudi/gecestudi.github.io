@@ -198,8 +198,7 @@ estudia:[
 {id:"desviacions",h:"Previsió, execució i desviacions",b:[
 {p:"El [[previst|pressupost previst]] s’elabora abans de l’execució. El [[executat|pressupost executat]] recull el que realment s’ha ingressat i gastat. La [[desviacio|desviació pressupostària]] és la diferència entre tots dos."},
 {t:"t-prev-exec"},
-{t:"t-desv"},
-{impl:"La desviació es calcula restant el previst a l’executat. En una despesa, un valor positiu vol dir que s’ha gastat més del previst; en un ingrés, un valor negatiu vol dir que s’ha obtingut menys del previst."}]},
+{t:"t-desv"}]},
 
 {id:"cas-reajust",h:"Cas: reajustar un pressupost",b:[
 {p:"Un equip organitza un festival audiovisual amb un pressupost inicial de 20.000 €. Una de les subvencions previstes es redueix i finalment només hi ha 17.000 € disponibles."},
@@ -267,7 +266,7 @@ test:[
 {id:"s11q14",c:"superavit",niv:1,q:"Què indica un superàvit?",o:["Que els ingressos superen les despeses","Que les despeses superen els ingressos","Que ingressos i despeses coincideixen","Que el projecte no té partides"],k:0,e:"El superàvit és un saldo positiu."},
 {id:"s11q15",c:"cash-flow",niv:2,q:"Com es calcula el cash flow net?",o:["Cobraments menys pagaments","Despeses menys ingressos","Ingressos més despeses","Pagaments dividits pels cobraments"],k:0,e:"Cash flow net = cobraments − pagaments."},
 {id:"s11q16",c:"riscos-financament",niv:2,q:"Quina mesura serveix davant d’un retard en el cobrament?",o:["Elaborar un pla de tresoreria","Reduir l’import de les partides de personal","Esperar que el finançament arribi sol","Eliminar el pressupost d’ingressos"],k:0,e:"El pla de tresoreria anticipa les necessitats de liquiditat."},
-{id:"s11q17",c:"desviacio",niv:2,q:"Si es preveien 800 € de disseny i se’n gasten 950, quina és la desviació?",o:["+150 €","−150 €","+800 €","+950 €"],k:0,e:"Desviació = executat − previst: 950 − 800 = +150 €."},
+{id:"s11q17",c:"desviacio",niv:2,q:"Què és una desviació pressupostària?",o:["La diferència entre l’import executat i el previst", "La previsió de cobraments i de pagaments d’un període", "El total de les despeses previstes del projecte", "El valor de mercat d’una aportació en espècie"],k:0,e:"Es pot calcular per partida, per concepte o per al conjunt del pressupost."},
 {id:"s11q18",c:"errors-pressupost",niv:2,q:"Com s’ha de tractar una subvenció només sol·licitada?",o:["Com un ingrés incert, marcat com a pendent","Com un ingrés ja confirmat i cobrat","Com una despesa fixa del projecte","Com una aportació en espècie del promotor"],k:0,e:"Cal indicar-ne l’estat: pendent o confirmat."},
 {id:"s11q19",c:"equilibri",niv:2,q:"L’equilibri pressupostari garanteix tenir diners per pagar a temps?",o:["No: indica viabilitat, però no garanteix liquiditat","Sí: assegura que els pagaments es faran a temps","Sí: el superàvit cobreix els retards de cobrament","No: només depèn dels ingressos confirmats"],k:0,e:"Per això cal un pla de tresoreria."},
 {id:"s11q20",c:"pressupost-realista",niv:2,q:"Quina és una font per estimar les despeses?",o:["Els pressupostos de proveïdors","Les previsions de demanda i vendes","Els preus de comercialització","Els imports de finançament confirmats"],k:0,e:"Les altres tres serveixen per estimar els ingressos."},
