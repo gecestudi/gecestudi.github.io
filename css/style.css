@@ -85,7 +85,7 @@ article p,article li{line-height:1.7}
 .cad ol{list-style:none;margin:0;padding:0;counter-reset:s}.cad li{counter-increment:s;display:grid;grid-template-columns:2rem 11rem 1fr;gap:.5rem;padding:.4rem 0;border-top:2px solid currentColor}
 .cad li:first-child{border-top:0}.cad li::before{content:counter(s);font-weight:900}.cad li b{font-weight:900}
 .box{border-left:8px solid var(--ink);background:rgba(255,255,255,.55);padding:.7rem 1rem;margin:0 0 1.2rem}.box h4{margin:0 0 .3rem;font-size:1rem}.box p{margin:0}.box ul{margin:0;padding-left:1.2rem}
-.cs{border-left-color:var(--pk)}.im{border-left-color:var(--au)}.ob{border-left-color:var(--al)}
+.cs{border-left-color:var(--pk)}.ob{border-left-color:var(--al)}
 a.cl{font-weight:700;text-decoration-thickness:2px;text-underline-offset:3px}
 .nx{margin-top:2rem}
 .cw{display:contents}.cw[hidden]{display:none}

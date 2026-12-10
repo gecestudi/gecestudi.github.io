@@ -90,7 +90,7 @@ estudia:[
 {id:"lloc",h:"De la finalitat a la diagnosi",b:[
 {p:"Aquesta sessió és la segona i darrera etapa del Bloc 1. A la sessió 2 es van formular l’organització promotora, la missió, la visió, els valors, la finalitat i la funció social del projecte. Ara cal verificar què passa realment en la realitat sobre la qual es vol intervenir: comprendre el context en què es treballa i construir la diagnosi que orientarà les decisions següents."},
 {cad:{h:"El camí del Bloc 1",passos:[["Finalitats","Sessió 2: es formula el sentit del projecte."],["Context i anàlisi","Sessió 3: es contrasta aquest sentit amb la realitat."],["Diagnosi","Sessió 3: es conclou què és rellevant i quins reptes en deriven."]]}},
-{p:"La relació entre els tres moments es resumeix així: finalitat, més context, més anàlisi, donen la [[diagnosi]]. La finalitat marca cap on es vol anar; el context i l’anàlisi mostren des d’on es parteix; la diagnosi n’extreu les conclusions que alimentaran el Bloc 2."},
+{p:"La relació entre els tres moments es resumeix així: finalitat, més context, més anàlisi, donen la [[diagnosi|diagnosi]]. La finalitat marca cap on es vol anar; el context i l’anàlisi mostren des d’on es parteix; la diagnosi n’extreu les conclusions que alimentaran el Bloc 2."},
 {llista:{h:"Objectius d’aprenentatge de la sessió",ref:"objectius"}}]},
 
 {id:"contextualitzar",h:"Contextualitzar",b:[
@@ -99,14 +99,14 @@ estudia:[
 {ex:{h:"Animac en el seu context",p:"Un festival d’animació com Animac existeix en un context territorial, sectorial i institucional específic, que determina les seves possibilitats reals d’actuació."}}]},
 
 {id:"entorn",h:"L’entorn: general i específic",b:[
-{p:"L’[[entorn]] és el conjunt de factors externs que envolten una organització o un projecte i que en poden condicionar el desenvolupament. Se’n distingeixen dos nivells, que no s’han de confondre: l’[[entorn-general|entorn general]] i l’[[entorn-especific|entorn específic]]."},
+{p:"L’[[entorn|entorn]] és el conjunt de factors externs que envolten una organització o un projecte i que en poden condicionar el desenvolupament. Se’n distingeixen dos nivells, que no s’han de confondre: l’[[entorn-general|entorn general]] i l’[[entorn-especific|entorn específic]]."},
 {t:"t-entorn"},
 {p:""},
 {cas:{h:"Cas Animac",p:"Animac es veu condicionat per factors amplis (polítiques culturals públiques, digitalització dels formats, accessibilitat, sostenibilitat i competència creixent per l’atenció dels públics) i per agents directes del seu ecosistema (festivals d’animació, escoles i universitats, estudis de creació, creadors independents, equipaments de Lleida, proveïdors, mitjans i administracions locals i autonòmiques). Identificar-los permet entendre des d’on opera el festival i quines oportunitats i restriccions reals té."}},
 {impl:"Per classificar un factor, convé preguntar-se si afecta tota la societat i, per extensió, qualsevol projecte (entorn general), o si afecta directament el projecte i els seus agents (entorn específic)."}]},
 
 {id:"territori",h:"El territori i la dinàmica territorial",b:[
-{p:"El [[territori]] és l’espai social on interactuen persones, identitats, recursos, equipaments, institucions i pràctiques culturals. Pot ser un barri, una ciutat, una comarca, un país o una xarxa transnacional. El territori condiciona públics, aliances, recursos, llenguatges i escala. Comprendre’l és indispensable per dissenyar intervencions realistes i pertinents, i no simples còpies d’experiències alienes."},
+{p:"El [[territori|territori]] és l’espai social on interactuen persones, identitats, recursos, equipaments, institucions i pràctiques culturals. Pot ser un barri, una ciutat, una comarca, un país o una xarxa transnacional. El territori condiciona públics, aliances, recursos, llenguatges i escala. Comprendre’l és indispensable per dissenyar intervencions realistes i pertinents, i no simples còpies d’experiències alienes."},
 {p:"La [[dinamica-territorial|dinàmica territorial]] és l’anàlisi de les característiques i relacions pròpies del territori que poden condicionar el projecte. El criteri per seleccionar és identificar allò que pot canviar una decisió del projecte. La presentació l’organitza en quatre dimensions."},
 {t:"t-territori"},
 {p:"Un mateix projecte no funciona igual a tot arreu. Lleida, Barcelona, Estocolm o Ciutat de Mèxic impliquen escales radicalment diferents: canvien la mobilitat, l’oferta cultural, la competència, les xarxes professionals, els recursos disponibles, els costos operatius i les identitats culturals dominants. Una mateixa finalitat pot exigir dissenys completament diferents segons el territori on s’aplica. El territori condiciona el disseny: no és un factor decoratiu, sinó estructural."},
@@ -114,27 +114,27 @@ estudia:[
 {t:"t-lleida"}]},
 
 {id:"sector",h:"El sector i la indústria",b:[
-{p:"Un [[sector]] és un conjunt d’activitats, organitzacions i professionals que comparteixen un àmbit de producció, distribució, exhibició o servei. La delimitació ha de ser prou precisa per permetre una anàlisi útil i comparativa. La presentació en cita sis exemples: audiovisual, editorial, publicitat, videojocs, música i arts escèniques."},
+{p:"Un [[sector|sector]] és un conjunt d’activitats, organitzacions i professionals que comparteixen un àmbit de producció, distribució, exhibició o servei. La delimitació ha de ser prou precisa per permetre una anàlisi útil i comparativa. La presentació en cita sis exemples: audiovisual, editorial, publicitat, videojocs, música i arts escèniques."},
 {p:"Es parla d’[[industria-audiovisual|indústria]] quan s’observa el sistema econòmic i productiu que permet crear, produir, distribuir i explotar béns o serveis de manera sostinguda i escalable. En l’àmbit audiovisual, la [[cadena-valor|cadena de valor]] inclou organitzacions de creació, desenvolupament, producció, distribució i exhibició, cadascuna amb lògiques i interessos propis."},
 {t:"t-cadena"},
 {p:"La [[dinamica-sectorial|dinàmica sectorial]] consisteix a entendre com evoluciona el sector en temps real. S’hi arriba responent quatre preguntes."},
 {t:"t-dinsect"}]},
 
 {id:"antecedents",h:"Origen i antecedents",b:[
-{p:"Els [[antecedents]] són els fets, projectes, experiències o processos anteriors que ajuden a explicar l’origen o l’evolució de la situació actual. Conèixer-los permet identificar aprenentatges i trajectòries, mostra decisions acumulades, legitimitats i conflictes, i també pot revelar inèrcies o dependències que condicionen el present."},
+{p:"Els [[antecedents|antecedents]] són els fets, projectes, experiències o processos anteriors que ajuden a explicar l’origen o l’evolució de la situació actual. Conèixer-los permet identificar aprenentatges i trajectòries, mostra decisions acumulades, legitimitats i conflictes, i també pot revelar inèrcies o dependències que condicionen el present."},
 {cas:{h:"Cas Animac",p:"Animac neix el 1996, en el context del centenari del cinema, amb el nom Cinemàgic 96, i posteriorment consolida una trajectòria pròpia fins a convertir-se en la Mostra Internacional de Cinema d’Animació de Catalunya. Aquesta trajectòria aporta marca, experiència, xarxa professional, memòria col·lectiva i legitimitat sectorial acumulada. Però també pot generar inèrcies organitzatives, dependències institucionals o resistència interna al canvi."}},
 {impl:"Els antecedents tenen una doble lectura: expliquen allò que el projecte ja té (marca, xarxa, legitimitat) i allò que pot frenar-lo (inèrcies, dependències). Una bona anàlisi n’identifica les dues cares."}]},
 
 {id:"agents",h:"L’ecosistema d’agents",b:[
-{p:"Un [[agent]] és una persona, organització o institució que pot influir en el projecte o veure’s afectada per aquest. L’[[ecosistema-agents|ecosistema d’agents]] és la xarxa d’agents, recursos i relacions que fan possible o dificulten el funcionament d’un projecte: ecosistema és igual a agents, més relacions, més dependències."},
+{p:"Un [[agent|agent]] és una persona, organització o institució que pot influir en el projecte o veure’s afectada per aquest. L’[[ecosistema-agents|ecosistema d’agents]] és la xarxa d’agents, recursos i relacions que fan possible o dificulten el funcionament d’un projecte: ecosistema és igual a agents, més relacions, més dependències."},
 {t:"t-agents"},
 {p:"La tercera pregunta introdueix la [[dependencia-critica|dependència crítica]]: un node de la xarxa on una ruptura podria comprometre el projecte sencer. Detectar-la permet anticipar riscos que una simple llista d’agents no mostra."},
 {cas:{h:"Cas Animac",p:"El festival opera gràcies a una xarxa complexa d’agents amb funcions i graus d’influència molt diversos. Conèixer-los és imprescindible per gestionar el projecte amb eficàcia."}},
 {t:"t-animac-agents"}]},
 
 {id:"mercat",h:"El mercat cultural",b:[
-{p:"En cultura i comunicació, el [[mercat]] és l’espai on coincideixen oferta, demanda, agents, recursos i condicions d’accés. Analitzar-lo serveix per saber on pot aportar valor el projecte i com es posiciona respecte d’altres iniciatives. Els projectes culturals competeixen alhora per diversos recursos: diners, temps, atenció del públic, talent, visibilitat, finançament, estrenes, espais i legitimitat sectorial."},
-{p:"Tres conceptes fonamentals permeten analitzar qualsevol mercat cultural: l’[[oferta]], la [[demanda]] i la [[tendencia|tendència]]."},
+{p:"En cultura i comunicació, el [[mercat|mercat]] és l’espai on coincideixen oferta, demanda, agents, recursos i condicions d’accés. Analitzar-lo serveix per saber on pot aportar valor el projecte i com es posiciona respecte d’altres iniciatives. Els projectes culturals competeixen alhora per diversos recursos: diners, temps, atenció del públic, talent, visibilitat, finançament, estrenes, espais i legitimitat sectorial."},
+{p:"Tres conceptes fonamentals permeten analitzar qualsevol mercat cultural: l’[[oferta|oferta]], la [[demanda|demanda]] i la [[tendencia|tendència]]."},
 {t:"t-mercat"},
 {impl:"Per no confondre moda i tendència, cal buscar evidències que el canvi és sostingut. Una moda puntual no és necessàriament una tendència."}]},
 
@@ -145,7 +145,7 @@ estudia:[
 {impl:"Per distingir directa i indirecta, cal preguntar-se si el projecte comparteix amb l’altre una oferta i una necessitat molt similars, o només alguns públics o recursos. Cada classificació s’ha d’argumentar amb evidències."}]},
 
 {id:"benchmarking",h:"El benchmarking",b:[
-{p:"El [[benchmarking]] és un procés sistemàtic de comparació amb projectes o organitzacions de referència per identificar pràctiques, criteris o processos dels quals es pot aprendre i, si escau, adaptar-los al context propi. No es tracta de copiar, sinó d’entendre per transferir."},
+{p:"El [[benchmarking|benchmarking]] és un procés sistemàtic de comparació amb projectes o organitzacions de referència per identificar pràctiques, criteris o processos dels quals es pot aprendre i, si escau, adaptar-los al context propi. No es tracta de copiar, sinó d’entendre per transferir."},
 {t:"t-bench"},
 {cas:{h:"Cas pràctic: Annecy",p:"El Festival d’Animació d’Annecy (França) permet observar la connexió entre festival, mercat professional, talent, formació i ciutat. L’objectiu és comprendre quins principis organitzatius podrien ser transferibles al context de Lleida."}},
 {t:"t-annecy"},
@@ -158,7 +158,7 @@ estudia:[
 {t:"t-dafo-animac"}]},
 
 {id:"diagnosi",h:"La diagnosi",b:[
-{p:"La [[diagnosi]] és la conclusió argumentada de l’anàlisi i el resultat final del Bloc 1. No torna a descriure el context ni repeteix el DAFO: selecciona i interpreta allò que és realment rellevant per al projecte i en deriva els reptes prioritaris que hauran d’orientar les decisions del Bloc 2."},
+{p:"La [[diagnosi|diagnosi]] és la conclusió argumentada de l’anàlisi i el resultat final del Bloc 1. No torna a descriure el context ni repeteix el DAFO: selecciona i interpreta allò que és realment rellevant per al projecte i en deriva els reptes prioritaris que hauran d’orientar les decisions del Bloc 2."},
 {t:"t-diag"},
 {p:"La presentació ho resumeix amb una fórmula: analitzar és entendre, diagnosticar és concloure. Una bona diagnosi té quatre qualitats."},
 {t:"t-qualitats"},

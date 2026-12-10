@@ -45,7 +45,7 @@ if(b.g){var gg=null;D.gantts.forEach(function(x){if(x.id===b.g)gg=x});return gan
 if(b.cad)return '<figure class="cad"><figcaption>'+esc(b.cad.h)+'</figcaption><ol>'+b.cad.passos.map(function(s){return '<li><b>'+rt(s[0],n)+'</b><span>'+rt(s[1],n)+'</span></li>'}).join("")+'</ol></figure>';
 if(b.ex)return '<aside class="box ex" aria-label="'+esc(b.ex.h)+'"><h4>'+esc(b.ex.h)+'</h4><p>'+rt(b.ex.p,n)+'</p></aside>';
 if(b.cas)return '<aside class="box cs" aria-label="'+esc(b.cas.h)+'"><h4>'+esc(b.cas.h)+'</h4><p>'+rt(b.cas.p,n)+'</p></aside>';
-if(b.impl)return '<aside class="box im"><h4>Per a la pràctica professional</h4><p>'+rt(b.impl,n)+'</p></aside>';
+if(b.impl)return '<p>'+rt(b.impl,n)+'</p>';
 if(b.llista)return '<aside class="box ob"><h4>'+esc(b.llista.h)+'</h4><ul>'+D[b.llista.ref].map(function(o){return '<li>'+esc(o)+'</li>'}).join("")+'</ul></aside>';
 return ""}
 function estudia(){

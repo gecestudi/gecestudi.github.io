@@ -131,7 +131,7 @@ estudia:[
 {llista:{h:"Objectius d’aprenentatge de la sessió",ref:"objectius"}}]},
 
 {id:"pressupost",h:"Què és un pressupost?",b:[
-{p:"El [[pressupost]] és la previsió ordenada dels diners que caldrà gastar i dels recursos econòmics amb què es comptarà per dur a terme el projecte. Té dues cares: les [[despeses]] i els [[ingressos]]."},
+{p:"El [[pressupost|pressupost]] és la previsió ordenada dels diners que caldrà gastar i dels recursos econòmics amb què es comptarà per dur a terme el projecte. Té dues cares: les [[despeses|despeses]] i els [[ingressos|ingressos]]."},
 {t:"t-desp-ing"}]},
 
 {id:"eina",h:"El pressupost com a eina de gestió",b:[
@@ -140,7 +140,7 @@ estudia:[
 {impl:"El pressupost ha de ser coherent amb els objectius, les activitats i els recursos definits en les fases anteriors del projecte."}]},
 
 {id:"partides",h:"Partides i conceptes",b:[
-{p:"Una [[partida]] pressupostària és una unitat de classificació del pressupost que agrupa un o diversos conceptes de despesa segons la seva naturalesa o finalitat. Permet estructurar, quantificar i controlar els recursos econòmics del projecte. Dins d’una partida hi ha els [[concepte-despesa|conceptes de despesa]]."},
+{p:"Una [[partida|partida]] pressupostària és una unitat de classificació del pressupost que agrupa un o diversos conceptes de despesa segons la seva naturalesa o finalitat. Permet estructurar, quantificar i controlar els recursos econòmics del projecte. Dins d’una partida hi ha els [[concepte-despesa|conceptes de despesa]]."},
 {t:"t-partida-concepte"},
 {p:"Així s’organitzen les despeses per partides en un exemple:"},
 {t:"t-ex-partides"}]},
@@ -186,7 +186,7 @@ estudia:[
 {cas:{h:"Una subvenció que baixa",p:"Un festival audiovisual preveu obtenir una subvenció de 20.000 €, però finalment només se li concedeixen 12.000 €. L’organització ha de decidir si busca finançament alternatiu, redueix despeses o redimensiona el projecte."}}]},
 
 {id:"equilibri",h:"L’equilibri pressupostari",b:[
-{p:"L’[[equilibri]] pressupostari és la situació en què el total dels ingressos previstos és igual al total de les despeses previstes. Quan els ingressos superen les despeses hi ha [[superavit|superàvit]]; quan les despeses superen els ingressos, [[deficit|dèficit]]."},
+{p:"L’[[equilibri|equilibri]] pressupostari és la situació en què el total dels ingressos previstos és igual al total de les despeses previstes. Quan els ingressos superen les despeses hi ha [[superavit|superàvit]]; quan les despeses superen els ingressos, [[deficit|dèficit]]."},
 {t:"t-equilibri"},
 {impl:"L’equilibri pressupostari és un indicador de viabilitat econòmica, però no garanteix la disponibilitat de liquiditat per afrontar els pagaments."}]},
 

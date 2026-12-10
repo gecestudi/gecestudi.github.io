@@ -201,7 +201,7 @@ estudia:[
 {impl:"Per distingir-les: SL és participacions i 1 € de mínim legal; SA és accions i 60.000 € de mínim."}]},
 
 {id:"cooperativa-entitats",h:"Cooperativa, associació i fundació",b:[
-{p:"La [[cooperativa]] és una empresa formada per persones que s’associen voluntàriament per treballar conjuntament i gestionar democràticament l’activitat. Té personalitat pròpia, es constitueix amb 2 socis inicialment i un capital mínim de 3.000 €. La governança correspon a l’assemblea general i al consell rector. És una empresa cooperativa, no una associació."},
+{p:"La [[cooperativa|cooperativa]] és una empresa formada per persones que s’associen voluntàriament per treballar conjuntament i gestionar democràticament l’activitat. Té personalitat pròpia, es constitueix amb 2 socis inicialment i un capital mínim de 3.000 €. La governança correspon a l’assemblea general i al consell rector. És una empresa cooperativa, no una associació."},
 {p:"L’[[associacio|associació]] és una entitat privada de persones unides per una finalitat comuna lícita. Requereix un mínim de 3 persones i no té mínim de capital. És sense ànim de lucre: els resultats no es distribueixen entre els associats com a propietaris, però pot desenvolupar activitat econòmica vinculada o subordinada a les finalitats i destinar-hi els rendiments. La governança és associativa: assemblea i òrgan de govern."},
 {p:"La [[fundacio|fundació]] té personalitat jurídica pròpia, una o més persones fundadores, una finalitat d’interès general i una dotació inicial mínima general de 30.000 €. El patrimoni queda afectat a aquesta finalitat i l’òrgan de govern és el patronat. Les fundacions són de durada indefinida."},
 {t:"t-assoc-fund"},

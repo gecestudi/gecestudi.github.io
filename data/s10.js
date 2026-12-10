@@ -126,7 +126,7 @@ estudia:[
 {p:"Una marca ha de ser reconeixible en tots els seus punts de contacte: web, cartell, acreditació, vídeo, xarxes socials. La [[coherencia-marca|coherència]] no vol dir uniformitat: una marca coherent no repeteix sempre el mateix disseny, sinó que manté una identitat reconeixible adaptant-se a cada canal i format."}]},
 
 {id:"posicionament",h:"El posicionament",b:[
-{p:"El [[posicionament]] de marca és el lloc distintiu que un projecte vol ocupar en la ment dels seus públics, en comparació amb altres projectes o alternatives, a partir d’uns atributs i una proposta de valor que el fan diferent. És un concepte estratègic."},
+{p:"El [[posicionament|posicionament]] de marca és el lloc distintiu que un projecte vol ocupar en la ment dels seus públics, en comparació amb altres projectes o alternatives, a partir d’uns atributs i una proposta de valor que el fan diferent. És un concepte estratègic."},
 {t:"t-id-pos"},
 {impl:"El posicionament desitjat no sempre coincideix amb la percepció real del públic."}]},
 
@@ -144,7 +144,7 @@ estudia:[
 {t:"t-pla"}]},
 
 {id:"campanya",h:"La campanya",b:[
-{p:"Una [[campanya]] de comunicació és una acció coordinada integrada en un pla de comunicació, que coordina diferents accions, missatges i canals durant un període determinat per assolir un objectiu concret davant d’uns públics definits. El pla de comunicació defineix l’estratègia general; la campanya concreta una part d’aquesta estratègia."},
+{p:"Una [[campanya|campanya]] de comunicació és una acció coordinada integrada en un pla de comunicació, que coordina diferents accions, missatges i canals durant un període determinat per assolir un objectiu concret davant d’uns públics definits. El pla de comunicació defineix l’estratègia general; la campanya concreta una part d’aquesta estratègia."},
 {t:"t-camp"}]},
 
 {id:"canals",h:"Canals propis, pagats i guanyats",b:[
@@ -162,25 +162,25 @@ estudia:[
 {p:"A partir d’aquí s’analitzen les eines i els suports de difusió més habituals en projectes culturals i de comunicació. El format de cada peça es decideix en funció de la informació que cal transmetre i del tipus de públic al qual s’adreça."}]},
 
 {id:"grafics",h:"Suports gràfics i exteriors",b:[
-{p:"Són els suports físics o impresos que fan visible el projecte: el [[cartell]], els [[opi-mupi|OPI i MUPI]], les [[banderoles]], les [[grans-formats|tanques i els grans formats]], els [[fullets|fullets i díptics]], el [[programa]], el [[cataleg|catàleg]] i l’[[anunci-premsa|anunci en premsa]]."},
+{p:"Són els suports físics o impresos que fan visible el projecte: el [[cartell|cartell]], els [[opi-mupi|OPI i MUPI]], les [[banderoles|banderoles]], les [[grans-formats|tanques i els grans formats]], els [[fullets|fullets i díptics]], el [[programa|programa]], el [[cataleg|catàleg]] i l’[[anunci-premsa|anunci en premsa]]."},
 {t:"t-grafics"},
 {p:"El [[deposit-legal|dipòsit legal]] és el sistema de recollida i conservació de publicacions que permet preservar el patrimoni bibliogràfic, sonor, audiovisual i digital. És una obligació en la producció cultural: les publicacions porten un número de dipòsit legal, com DL L i un número seguit de l’any."}]},
 
 {id:"audiovisuals",h:"Peces audiovisuals",b:[
-{p:"Les peces audiovisuals i sonores són la [[falca]] de ràdio, l’[[espot]], el [[teaser]], el [[trailer|tràiler]], els [[reels-clips|reels i clips]] i el [[making-off]]."},
+{p:"Les peces audiovisuals i sonores són la [[falca|falca]] de ràdio, l’[[espot|espot]], el [[teaser|teaser]], el [[trailer|tràiler]], els [[reels-clips|reels i clips]] i el [[making-off|making off]]."},
 {t:"t-audiovisuals"}]},
 
 {id:"digitals",h:"Newsletter i xarxes socials",b:[
-{p:"La [[newsletter]] és un butlletí enviat per correu electrònic a una llista de subscripció construïda amb el consentiment explícit de les persones receptores, d’acord amb la normativa de protecció de dades (LOPDGDD, Llei orgànica 3/2018, de 5 de desembre). Arriba directament a la safata d’entrada del subscriptor, menys exposada als algorismes de les plataformes, però sotmesa a filtres de correu i lliurabilitat. Permet una relació directa, periòdica i personalitzada amb la comunitat més fidel."},
+{p:"La [[newsletter|newsletter]] és un butlletí enviat per correu electrònic a una llista de subscripció construïda amb el consentiment explícit de les persones receptores, d’acord amb la normativa de protecció de dades (LOPDGDD, Llei orgànica 3/2018, de 5 de desembre). Arriba directament a la safata d’entrada del subscriptor, menys exposada als algorismes de les plataformes, però sotmesa a filtres de correu i lliurabilitat. Permet una relació directa, periòdica i personalitzada amb la comunitat més fidel."},
 {p:"Les [[xarxes-socials|xarxes socials]] són plataformes digitals que permeten crear i compartir continguts, interactuar amb altres usuaris i construir comunitats al voltant d’interessos, persones, marques o projectes."},
 {t:"t-xarxes"}]},
 
 {id:"premsa",h:"Premsa i relacions públiques",b:[
-{p:"Les relacions públiques són el conjunt d’estratègies que inclouen eines de comunicació directa amb els mitjans i els professionals del sector. Les eines són la [[nota-premsa|nota de premsa]], el [[dossier-premsa|dossier de premsa]], el [[press-kit]], la [[roda-premsa|roda de premsa]] i l’[[entrevista]]."},
+{p:"Les relacions públiques són el conjunt d’estratègies que inclouen eines de comunicació directa amb els mitjans i els professionals del sector. Les eines són la [[nota-premsa|nota de premsa]], el [[dossier-premsa|dossier de premsa]], el [[press-kit|press kit]], la [[roda-premsa|roda de premsa]] i l’[[entrevista|entrevista]]."},
 {t:"t-premsa"}]},
 
 {id:"aliances",h:"Aliances i col·laboracions",b:[
-{p:"Les [[aliances]] amb altres organitzacions, equipaments o creadors permeten ampliar l’abast de la comunicació sense incrementar proporcionalment el pressupost. Cada soci aporta els seus canals i la seva comunitat."},
+{p:"Les [[aliances|aliances]] amb altres organitzacions, equipaments o creadors permeten ampliar l’abast de la comunicació sense incrementar proporcionalment el pressupost. Cada soci aporta els seus canals i la seva comunitat."},
 {t:"t-aliances"},
 {impl:"Un acord amb un mitjà col·laborador és de caràcter promocional: no garanteix cobertura editorial, que decideix el mitjà."}]},
 
