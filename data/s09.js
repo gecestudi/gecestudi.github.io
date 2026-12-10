@@ -181,7 +181,7 @@ estudia:[
 {impl:"La data inamovible és el punt de partida de la planificació: s’hi arriba des d’ella, no des de l’inici."}]},
 
 {id:"cronograma",h:"El cronograma i els seus sis elements",b:[
-{p:"Un [[cronograma]] és la representació temporal del projecte: mostra quan es realitzen les tasques, qui n’és responsable i quan s’han d’assolir les fites. Una llista de tasques no és suficient: cal visualitzar com s’articulen en el temps, quines coincideixen i quines en bloquegen d’altres."},
+{p:"Un [[cronograma|cronograma]] és la representació temporal del projecte: mostra quan es realitzen les tasques, qui n’és responsable i quan s’han d’assolir les fites. Una llista de tasques no és suficient: cal visualitzar com s’articulen en el temps, quines coincideixen i quines en bloquegen d’altres."},
 {t:"t-sis"}]},
 
 {id:"fases",h:"Les fases: no hi ha un únic model",b:[
@@ -204,7 +204,7 @@ estudia:[
 {p:"Identificar aquestes relacions permet establir les [[dependencia-tasques|dependències]] del cronograma: quines tasques han d’anar abans i quines poden coincidir."}]},
 
 {id:"fites",h:"Les fites del projecte",b:[
-{p:"Una [[fita]] (milestone) és el que s’ha assolit: un resultat verificable o una decisió. No és una data límit i no té durada. Per exemple, una fita és «programa validat per direcció», prevista per al 30 de gener. Validar no és el final: després encara cal preparar els arts finals i lliurar-los."}]},
+{p:"Una [[fita|fita]] (milestone) és el que s’ha assolit: un resultat verificable o una decisió. No és una data límit i no té durada. Per exemple, una fita és «programa validat per direcció», prevista per al 30 de gener. Validar no és el final: després encara cal preparar els arts finals i lliurar-los."}]},
 
 {id:"responsable",h:"Incorporar el responsable",b:[
 {p:"Cada tasca ha de tenir un [[responsable-tasca|responsable]] del seu seguiment i del compliment del termini. Sense un nom concret assignat, la tasca no s’executarà de manera fiable. El responsable coordina, pren decisions i respon del resultat davant l’equip."},
@@ -213,11 +213,11 @@ estudia:[
 {impl:"Els responsables s’assignen d’acord amb l’estructura organitzativa definida a la sessió 8."}]},
 
 {id:"deadline",h:"El deadline",b:[
-{p:"Un [[deadline]] és el límit màxim per complir una tasca o un lliurament: una data. Per exemple, si la roda de premsa del programa és el 9 de febrer i la impremta necessita els arxius 7 dies abans, el 2 de febrer és el deadline de lliurament dels arxius. Si l’equip no els envia aquell dia, posa en risc la distribució del programa."},
+{p:"Un [[deadline|deadline]] és el límit màxim per complir una tasca o un lliurament: una data. Per exemple, si la roda de premsa del programa és el 9 de febrer i la impremta necessita els arxius 7 dies abans, el 2 de febrer és el deadline de lliurament dels arxius. Si l’equip no els envia aquell dia, posa en risc la distribució del programa."},
 {t:"t-fita-deadline"}]},
 
 {id:"retrotiming",h:"La planificació retrospectiva",b:[
-{p:"El [[retrotiming]] és una tècnica de planificació que parteix de la data final d’un projecte i organitza les tasques cap enrere, establint els terminis necessaris per arribar-hi a temps. Es parteix sempre de la data inamovible i es planifica cap enrere, tasca a tasca, fins a determinar quan cal començar."},
+{p:"El [[retrotiming|retrotiming]] és una tècnica de planificació que parteix de la data final d’un projecte i organitza les tasques cap enrere, establint els terminis necessaris per arribar-hi a temps. Es parteix sempre de la data inamovible i es planifica cap enrere, tasca a tasca, fins a determinar quan cal començar."},
 {t:"t-retro"},
 {p:"Exemple: el programa imprès d’un festival. Es parteix de la roda de premsa del 9 de febrer i es planifica cap enrere. La impremta necessita 7 dies des de la recepció dels arxius fins al lliurament dels exemplars."},
 {t:"t-retro-ex"},

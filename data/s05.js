@@ -83,11 +83,11 @@ estudia:[
 {llista:{h:"Objectius d’aprenentatge de la sessió",ref:"objectius"}}]},
 
 {id:"finalitat-objectiu",h:"Finalitat, objectiu i activitat",b:[
-{p:"Abans de definir objectius cal tenir clara la [[finalitat]]. Marca el sentit general del projecte i expressa el valor o la contribució que vol generar. No és un objectiu ni una activitat: és el per a què existeix el projecte. És àmplia, no concreta resultats observables ni activitats, és estable (no canvia a cada edició o fase) i orienta les decisions estratègiques."},
-{p:"Un [[objectiu]] expressa allò que el projecte vol aconseguir en un període determinat, en coherència amb la diagnosi, la finalitat i els destinataris. És la declaració del canvi que es vol produir. Orienta decisions, ajuda a triar entre opcions i a prioritzar recursos, i permet comprovar la direcció: indica si es va pel bon camí o cal corregir el rumb. No és una tasca, perquè no descriu allò que es fa sinó allò que es vol aconseguir."},
+{p:"Abans de definir objectius cal tenir clara la [[finalitat|finalitat]]. Marca el sentit general del projecte i expressa el valor o la contribució que vol generar. No és un objectiu ni una activitat: és el per a què existeix el projecte. És àmplia, no concreta resultats observables ni activitats, és estable (no canvia a cada edició o fase) i orienta les decisions estratègiques."},
+{p:"Un [[objectiu|objectiu]] expressa allò que el projecte vol aconseguir en un període determinat, en coherència amb la diagnosi, la finalitat i els destinataris. És la declaració del canvi que es vol produir. Orienta decisions, ajuda a triar entre opcions i a prioritzar recursos, i permet comprovar la direcció: indica si es va pel bon camí o cal corregir el rumb. No és una tasca, perquè no descriu allò que es fa sinó allò que es vol aconseguir."},
 {t:"t-tres"},
 {impl:"La confusió entre finalitat i objectiu és un dels errors més habituals. Totes dues peces són necessàries, però ocupen llocs diferents en la jerarquia del projecte."},
-{p:"Una [[activitat]] descriu què es fa. Un objectiu descriu què es vol aconseguir gràcies al que es fa."},
+{p:"Una [[activitat|activitat]] descriu què es fa. Un objectiu descriu què es vol aconseguir gràcies al que es fa."},
 {t:"t-act-obj"},
 {p:"Aquest és un error recurrent: presentar les activitats com si fossin objectius. «Organitzar 10 tallers» o «publicar vídeos» són activitats planificades. La pregunta correcta és què es vol aconseguir gràcies a aquestes accions."}]},
 
@@ -118,9 +118,9 @@ estudia:[
 {p:"La cadena objectiu, resultat i [[evidencia|evidència]] és el nucli de qualsevol previsió d’avaluació. Sense evidències concretes no se sap si el projecte ha funcionat o ha tingut sort. No n’hi ha prou amb executar activitats: cal observar què passa amb els destinataris."}]},
 
 {id:"indicadors",h:"Indicadors i metes",b:[
-{p:"Un [[indicador]] és una variable o evidència que permet observar o mesurar l’evolució d’un objectiu o d’un resultat. Els projectes culturals necessiten combinar [[ind-quantitatiu|indicadors quantitatius]] i [[ind-qualitatiu|qualitatius]]: els números expliquen què passa; la qualitat ajuda a entendre com i per què. Tots dos aporten informació complementària i necessària."},
+{p:"Un [[indicador|indicador]] és una variable o evidència que permet observar o mesurar l’evolució d’un objectiu o d’un resultat. Els projectes culturals necessiten combinar [[ind-quantitatiu|indicadors quantitatius]] i [[ind-qualitatiu|qualitatius]]: els números expliquen què passa; la qualitat ajuda a entendre com i per què. Tots dos aporten informació complementària i necessària."},
 {t:"t-ind"},
-{p:"La [[meta]] és el valor concret que s’espera assolir en un indicador. L’indicador és la variable que s’observa; la meta, el valor esperat. No sempre hi ha base per fixar una meta, però quan n’hi ha, cal expressar-la clarament i de forma defensable."},
+{p:"La [[meta|meta]] és el valor concret que s’espera assolir en un indicador. L’indicador és la variable que s’observa; la meta, el valor esperat. No sempre hi ha base per fixar una meta, però quan n’hi ha, cal expressar-la clarament i de forma defensable."},
 {t:"t-meta"},
 {p:"En avaluació també es distingeix entre [[ind-proces|indicadors de procés]], que mesuren com s’ha dut a terme el projecte, i [[ind-resultat|indicadors de resultat]], que mesuren si ha produït el canvi esperat."},
 {t:"t-proc-res"}]},

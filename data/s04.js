@@ -89,7 +89,7 @@ estudia:[
 {llista:{h:"Objectius d’aprenentatge de la sessió",ref:"objectius"}}]},
 
 {id:"rols",h:"Els rols al voltant del projecte",b:[
-{p:"Al voltant d’un projecte hi ha moltes persones i organitzacions, i no totes hi tenen la mateixa relació. La sessió distingeix cinc rols, que no són intercanviables. Una mateixa persona en pot tenir més d’un, i descriuen relacions molt diferents amb el projecte: el [[destinatari]], el [[public-usuari|públic o usuari]], el [[participant]] el [[beneficiari]] i el [[client|client o comprador]]."},
+{p:"Al voltant d’un projecte hi ha moltes persones i organitzacions, i no totes hi tenen la mateixa relació. La sessió distingeix cinc rols, que no són intercanviables. Una mateixa persona en pot tenir més d’un, i descriuen relacions molt diferents amb el projecte: el [[destinatari|destinatari]], el [[public-usuari|públic o usuari]], el [[participant|participant]] el [[beneficiari|beneficiari]] i el [[client|client o comprador]]."},
 {t:"t-rols"},
 {impl:"Per identificar un rol, convé fer la pregunta que li correspon: per a qui dissenyem, qui hi accedeix, qui hi participa, qui en treu un benefici i qui paga."},
 {p:"Un exemple de la sessió és un programa de cinema escolar. Hi intervenen alumnat, professorat, famílies, centres educatius, ajuntament i sales de cinema, i la pregunta és quin d’ells és el destinatari principal. No tots els qui hi intervenen són destinataris, i això obliga a decidir."}]},
@@ -135,7 +135,7 @@ estudia:[
 {id:"informacio",h:"Com es coneixen els destinataris",b:[
 {p:"La definició dels destinataris s’ha de fonamentar en evidències, no en suposicions no verificades. La sessió proposa sis [[fonts-informacio|fonts d’informació]]."},
 {t:"t-fonts"},
-{p:"Per fer operatiu un segment, es pot sintetitzar en una [[persona]]: un perfil representatiu que facilita decisions de disseny. No és una persona real, sinó una síntesi de les característiques més rellevants d’un grup."},
+{p:"Per fer operatiu un segment, es pot sintetitzar en una [[persona|persona]]: un perfil representatiu que facilita decisions de disseny. No és una persona real, sinó una síntesi de les característiques més rellevants d’un grup."},
 {t:"t-persona"},
 {impl:"Una persona ajuda a pensar què necessita el destinatari perquè el projecte li ofereixi un valor real, i quines barreres o quin paper hi tindria."}]},
 

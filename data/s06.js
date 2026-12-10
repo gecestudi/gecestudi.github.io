@@ -45,12 +45,12 @@ estudia:[
 {llista:{h:"Objectius d’aprenentatge de la sessió",ref:"objectius"}}]},
 
 {id:"contingut",h:"Què oferim? El contingut",b:[
-{p:"El [[contingut]] és la matèria substantiva de la proposta: allò que el projecte selecciona, produeix, articula o posa en circulació. Per identificar-lo, es pot fer la pregunta des del destinatari: què rep, descobreix, aprèn, veu, escolta o experimenta?"},
+{p:"El [[contingut|contingut]] és la matèria substantiva de la proposta: allò que el projecte selecciona, produeix, articula o posa en circulació. Per identificar-lo, es pot fer la pregunta des del destinatari: què rep, descobreix, aprèn, veu, escolta o experimenta?"},
 {p:"Dos festivals mostren com d’ampli pot ser el contingut. El Kaboom Animation Festival combina cinema, experimentació, nous formats i públics diversos. DocsBarcelona (2025) mostra que un festival documental pot oferir molt més que projeccions."},
 {impl:"La definició de contingut és àmplia: inclou tot allò que el projecte posa a disposició dels destinataris."}]},
 
 {id:"format",h:"Com ho oferim? El format",b:[
-{p:"El [[format]] és la forma concreta que adopta el contingut. Els continguts poden prendre formes diverses: producte, servei, peça audiovisual, activitat, experiència o plataforma. Aquestes són les formes que pot adoptar l’oferta."},
+{p:"El [[format|format]] és la forma concreta que adopta el contingut. Els continguts poden prendre formes diverses: producte, servei, peça audiovisual, activitat, experiència o plataforma. Aquestes són les formes que pot adoptar l’oferta."},
 {t:"t-formats"},
 {p:"Dos casos il·lustren com el mateix tipus de contingut es pot convertir en formes molt diferents. A Llum BCN, la llum, l’espai urbà, l’arquitectura i l’audiovisual es converteixen en experiència pública. La competició Cannes Immersive (2025) reuneix realitat virtual, videojoc, instal·lació d’IA, vídeo instal·lació i experiències multisensorials."},
 {p:"Escollir un format és decidir com es converteix el contingut en una proposta accessible i experimentable per al destinatari."}]},
@@ -68,7 +68,7 @@ estudia:[
 {t:"t-casos"}]},
 
 {id:"coherencia",h:"Per què ho fem així? La coherència",b:[
-{p:"La [[coherencia]] és la justificació de les decisions. No n’hi ha prou amb dir què s’ofereix, en quin format i amb quines línies: cal justificar per què aquestes decisions responen als objectius i als destinataris."},
+{p:"La [[coherencia|coherència]] és la justificació de les decisions. No n’hi ha prou amb dir què s’ofereix, en quin format i amb quines línies: cal justificar per què aquestes decisions responen als objectius i als destinataris."},
 
 {impl:"Quatre preguntes resumeixen la sessió: què s’ofereix, en quin o quins formats, quines 2 a 4 línies estructuren el projecte i per què aquestes decisions són coherents amb els objectius i els destinataris."}]},
 

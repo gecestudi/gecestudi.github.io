@@ -100,7 +100,7 @@ estudia:[
 {t:"t-final"}]},
 
 {id:"indicadors",h:"Els indicadors",b:[
-{p:"Un [[indicador]] és una variable o evidència observable que permet valorar el grau d’assoliment d’un objectiu o el desenvolupament d’un projecte. Pot ser [[ind-quantitatiu|quantitatiu]] o [[ind-qualitatiu|qualitatiu]]. Aquests conceptes es van treballar a la sessió 5, quan es va preveure l’avaluació en formular els objectius."},
+{p:"Un [[indicador|indicador]] és una variable o evidència observable que permet valorar el grau d’assoliment d’un objectiu o el desenvolupament d’un projecte. Pot ser [[ind-quantitatiu|quantitatiu]] o [[ind-qualitatiu|qualitatiu]]. Aquests conceptes es van treballar a la sessió 5, quan es va preveure l’avaluació en formular els objectius."},
 {t:"t-indicadors"}]},
 
 {id:"instruments-quant",h:"Instruments per als indicadors quantitatius",b:[

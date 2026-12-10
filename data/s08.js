@@ -119,13 +119,13 @@ estudia:[
 
 {id:"estructura",h:"L’estructura organitzativa",b:[
 {p:"L’[[estructura-org|estructura organitzativa]] és la manera com es distribueixen les funcions, les responsabilitats, la presa de decisions i la coordinació dins d’un projecte o d’una organització. Respon a com s’organitza el projecte."},
-{p:"Per entendre-la cal distingir quatre nivells que no s’han de confondre: la persona, el [[rol]], la [[funcio-org|funció]] i la [[tasca]]."},
+{p:"Per entendre-la cal distingir quatre nivells que no s’han de confondre: la persona, el [[rol|rol]], la [[funcio-org|funció]] i la [[tasca|tasca]]."},
 {t:"t-pfrt"},
 {impl:"Una mateixa persona pot assumir diversos rols. Cada rol comporta unes funcions i cada funció es concreta en múltiples tasques."},
 {cad:{h:"Del rol a la tasca",passos:[["Persona","Qui és."],["Rol","El paper que assumeix al projecte."],["Funció","La responsabilitat que cal cobrir."],["Tasca","L’acció concreta que es fa."]]}}]},
 
 {id:"organigrama",h:"L’organigrama",b:[
-{p:"Un [[organigrama]] és la representació gràfica de l’estructura d’una organització o projecte. Mostra les àrees, els rols, les relacions de dependència i com es distribueixen les responsabilitats i la presa de decisions."},
+{p:"Un [[organigrama|organigrama]] és la representació gràfica de l’estructura d’una organització o projecte. Mostra les àrees, els rols, les relacions de dependència i com es distribueixen les responsabilitats i la presa de decisions."},
 {t:"t-org-gen"},
 {impl:"Un organigrama no és una llista de persones: mostra com s’organitzen les funcions, les responsabilitats i les relacions de coordinació."}]},
 
@@ -151,7 +151,7 @@ estudia:[
 {impl:"Una productora pot tenir 6 persones en plantilla i mobilitzar-ne 50 per a una producció."}]},
 
 {id:"equip",h:"De l’estructura a l’equip",b:[
-{p:"L’[[equip]] és el conjunt de persones que assumeixen els rols necessaris per executar el projecte. Concreta quines persones i perfils professionals faran possible l’estructura."},
+{p:"L’[[equip|equip]] és el conjunt de persones que assumeixen els rols necessaris per executar el projecte. Concreta quines persones i perfils professionals faran possible l’estructura."},
 {cad:{h:"De la funció a la persona",passos:[["Funcions","Quines responsabilitats hem de cobrir?"],["Rols o perfils professionals","Quines competències necessitem?"],["Equip","Quines persones assumiran els rols?"]]}}]},
 
 {id:"modalitats",h:"Com podem construir l’equip",b:[
@@ -170,7 +170,7 @@ estudia:[
 {t:"t-pellicula"}]},
 
 {id:"produccio",h:"Producció: rols que sovint es confonen",b:[
-{p:"Dins de la producció hi ha cinc rols amb funcions diferents: el [[productor]], el [[productor-executiu]], el [[director-produccio]], el [[cap-produccio]] i els [[ajudants-produccio|ajudants o auxiliars]]."},
+{p:"Dins de la producció hi ha cinc rols amb funcions diferents: el [[productor|productor]], el [[productor-executiu|productor executiu]], el [[director-produccio|director de producció]], el [[cap-produccio|cap de producció]] i els [[ajudants-produccio|ajudants o auxiliars]]."},
 {t:"t-produccio-rols"},
 {impl:"La direcció crea i dirigeix l’obra, i la producció fa possible que es pugui executar."}]},
 
@@ -184,7 +184,7 @@ estudia:[
 {impl:"No totes les produccions necessiten aquests perfils. Apareixen quan el projecte genera una necessitat específica."}]},
 
 {id:"recursos",h:"Els recursos",b:[
-{p:"Els [[recursos]] responen a la pregunta «amb què executarem el projecte?». Es classifiquen en sis tipus: humans, [[rec-tecnics|tècnics]], [[rec-materials|materials]], [[rec-tecnologics|tecnològics]], [[infraestructures]] i espais, i [[serveis-externs|serveis externs]]."},
+{p:"Els [[recursos|recursos]] responen a la pregunta «amb què executarem el projecte?». Es classifiquen en sis tipus: humans, [[rec-tecnics|tècnics]], [[rec-materials|materials]], [[rec-tecnologics|tecnològics]], [[infraestructures|infraestructures]] i espais, i [[serveis-externs|serveis externs]]."},
 {t:"t-tipus-rec"},
 {impl:"Per a cada recurs cal preguntar-se: quins en necessitem, quins en tenim disponibles i quins haurem de contractar?"}]},
 
