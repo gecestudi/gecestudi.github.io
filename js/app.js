@@ -71,7 +71,7 @@ function prep(pool){return pool.map(function(q){var o=q.o.map(function(t,i){retu
 function quiz(root,pool,opt){
 /* pool: [{s,c,q,o,k,e,id}] ; opt.n, opt.title */
 var qs=prep(pool);if(opt.n)qs=qs.slice(0,opt.n);
-root.innerHTML='<fieldset class="md"><legend>Tipus de correcció</legend><label><input type="radio" name="md" value="i" checked>Immediata: cada resposta es corregeix a l’instant</label><label><input type="radio" name="md" value="f">Final: es corregeix tot en acabar, com a l’examen</label></fieldset><p><button class="go" id="st" type="button">Comença ('+qs.length+' preguntes)</button></p>';
+root.innerHTML='<fieldset class="md"><legend>Tipus de correcció</legend><label><input type="radio" name="md" value="i" checked>Immediata: cada resposta es corregeix a l’instant</label><label><input type="radio" name="md" value="f">Final: es corregeix tot en acabar</label></fieldset><p><button class="go" id="st" type="button">Comença ('+qs.length+' preguntes)</button></p>';
 root.querySelector("#st").onclick=function(){run(root,qs,root.querySelector("input[name=md]:checked").value,opt)}}
 function run(root,qs,mode,opt){
 var done=0;
