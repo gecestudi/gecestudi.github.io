@@ -3,9 +3,9 @@
 Recurs docent d'estudi autònom per a l'assignatura Gestió d'Empreses de Comunicació.
 
 ## Estructura
-- `index.html`: pàgina única; la navegació va per #/ (inici, sessions, glossari, simulacre, progrés).
+- `index.html`: pàgina única; la navegació va per #/ (inici, sessions, glossari, simulacre).
 - `css/style.css`: estils.
-- `js/app.js`: motor (lectura, targetes, tests, progrés).
+- `js/app.js`: motor (lectura, targetes, tests).
 - `data/curs.js`: blocs i títols de sessions.
 - `data/sNN.js`: contingut de cada sessió (un fitxer per sessió).
 
@@ -15,7 +15,7 @@ Recurs docent d'estudi autònom per a l'assignatura Gestió d'Empreses de Comuni
 3. Executar el validador (privat, fora d'aquest repositori) abans de publicar.
 
 ## Privacitat
-El progrés es guarda només al navegador (localStorage). No hi ha registre, comptes, cookies de seguiment ni serveis externs.
+El web no desa cap dada de l'usuari. No hi ha registre, comptes, cookies de seguiment ni serveis externs.
 
 ## Publicació
 Repositori `gecestudi/gecestudi.github.io`, branca principal, arrel. No pujar-hi la carpeta privada de traçabilitat ni el validador.
