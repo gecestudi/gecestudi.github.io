@@ -89,7 +89,7 @@ estudia:[
 {llista:{h:"Objectius d’aprenentatge de la sessió",ref:"objectius"}}]},
 
 {id:"rols",h:"Els rols al voltant del projecte",b:[
-{p:"Al voltant d’un projecte hi ha moltes persones i organitzacions, i no totes hi tenen la mateixa relació. La sessió distingeix cinc rols, que no són intercanviables. Una mateixa persona en pot tenir més d’un, i descriuen relacions molt diferents amb el projecte: el [[destinatari|destinatari]], el [[public-usuari|públic o usuari]], el [[participant|participant]] el [[beneficiari|beneficiari]] i el [[client|client o comprador]]."},
+{p:"Al voltant d’un projecte hi ha moltes persones i organitzacions, i no totes hi tenen la mateixa relació. La sessió distingeix cinc rols, que no són intercanviables. Una mateixa persona en pot tenir més d’un, i descriuen relacions molt diferents amb el projecte: el [[destinatari|destinatari]], el [[public-usuari|públic o usuari]], el [[participant|participant]], el [[beneficiari|beneficiari]] i el [[client|client o comprador]]."},
 {t:"t-rols"},
 {impl:"Per identificar un rol, convé fer la pregunta que li correspon: per a qui dissenyem, qui hi accedeix, qui hi participa, qui en treu un benefici i qui paga."},
 {p:"Un exemple de la sessió és un programa de cinema escolar. Hi intervenen alumnat, professorat, famílies, centres educatius, ajuntament i sales de cinema, i la pregunta és quin d’ells és el destinatari principal. No tots els qui hi intervenen són destinataris, i això obliga a decidir."}]},
