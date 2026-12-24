@@ -93,7 +93,7 @@ main.focus .op .cd{grid-column:1/-1;min-height:0}
 main.focus .gh{display:none}
 .cw .cdt{grid-column:1/-1;border:3px solid var(--ink);background:var(--pa);color:var(--ink);padding:1rem;margin:3px 0 .5rem}
 .cd .st{display:block;margin-top:.6rem;font-weight:700}
-.fl,.md,.ar,.cri{margin:0 0 1rem}.fl label,.md label{display:inline-block;margin-right:1rem}.md label{display:block}
+.fl,.md,.cri{margin:0 0 1rem}.fl label,.md label{display:inline-block;margin-right:1rem}.md label{display:block}
 .resq{border:3px solid currentColor;padding:1rem;margin-top:1.5rem}.resq:empty{display:none}.resq:focus{outline:3px solid var(--al)}
 .gf{display:flex;gap:1.5rem;flex-wrap:wrap;margin-bottom:1rem}.gh{font-size:3rem;margin:2rem 0 0}#gl a{display:inline-block;padding:.2rem .5rem;border:2px solid currentColor;margin:0 .2rem .3rem 0;text-decoration:none}
 .h3{font-size:1.8rem;letter-spacing:-.03em;margin-top:2rem}.fl2{display:inline-block}
