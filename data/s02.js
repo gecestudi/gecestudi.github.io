@@ -5,41 +5,41 @@ cats:{org:"Organització promotora",sentit:"Formulació del sentit",marc:"Marc e
 
 taules:[
 {id:"t-naturaleses",h:"Les cinc naturaleses d’organització",cols:["Naturalesa","Com es defineix","Pista per reconèixer-la"],rows:[
-["Administració pública","Sector públic, amb competències i interessos col·lectius.","Competències públiques i rendició de comptes ciutadana."],
-["Empresa privada","Titularitat privada i activitat econòmica; pot tenir ànim de lucre.","Titularitat privada i activitat econòmica."],
-["Associació","Agrupació voluntària amb una finalitat comuna, habitualment sense ànim de lucre.","Voluntat d’agrupar-se al voltant d’una finalitat comuna."],
-["Fundació","Patrimoni destinat de manera estable a finalitats d’interès general.","Un patrimoni afectat de manera estable."],
-["Cooperativa","Empresa de propietat i govern compartits pels socis.","Propietat i govern compartits."]]},
+["Administració pública","Sector públic, amb competències i interessos col·lectius","Competències públiques i rendició de comptes ciutadana"],
+["Empresa privada","Titularitat privada i activitat econòmica; pot tenir ànim de lucre","Titularitat privada i activitat econòmica"],
+["Associació","Agrupació voluntària amb una finalitat comuna, habitualment sense ànim de lucre","Voluntat d’agrupar-se al voltant d’una finalitat comuna"],
+["Fundació","Patrimoni destinat de manera estable a finalitats d’interès general","Un patrimoni afectat de manera estable"],
+["Cooperativa","Empresa de propietat i govern compartits pels socis","Propietat i govern compartits"]]},
 {id:"t-promotors",h:"La mateixa idea, quatre promotors",cols:["Promotor","Lògica que el defineix","Què en queda condicionat"],rows:[
-["Ajuntament","Interès col·lectiu, pressupost públic i rendició de comptes ciutadana.","Responsabilitat pública i origen públic dels recursos."],
-["Netflix","Lògica de mercat, audiències massives, model de subscripció i rendibilitat.","Criteris de valoració lligats a l’audiència i a la rendibilitat."],
-["Associació ecologista","Missió activista i militant, amb recursos limitats però alta coherència de valors.","Prioritats guiades per la missió i pels valors."],
-["Cooperativa de creadors","Govern compartit, autonomia creativa i propietat col·lectiva.","Presa de decisions compartida i autonomia creativa."]]},
+["Ajuntament","Interès col·lectiu, pressupost públic i rendició de comptes ciutadana","Responsabilitat pública i origen públic dels recursos"],
+["Netflix","Lògica de mercat, audiències massives, model de subscripció i rendibilitat","Criteris de valoració lligats a l’audiència i a la rendibilitat"],
+["Associació ecologista","Missió activista i militant, amb recursos limitats però alta coherència de valors","Prioritats guiades per la missió i pels valors"],
+["Cooperativa de creadors","Govern compartit, autonomia creativa i propietat col·lectiva","Presa de decisions compartida i autonomia creativa"]]},
 {id:"t-gestio",h:"Naturalesa i model de gestió",cols:["","Naturalesa","Model de gestió"],rows:[
 ["Pregunta que respon","Quin tipus d’organització impulsa el projecte?","Qui impulsa, governa i assumeix la responsabilitat? Com s’articula institucionalment?"],
-["Opcions","Administració pública, empresa privada, associació, fundació o cooperativa.","Públic, privat, tercer sector o mixt o col·laboratiu."],
-["Sessió on es treballa","Sessió 2.","Sessió 7."]]},
+["Opcions","Administració pública, empresa privada, associació, fundació o cooperativa","Públic, privat, tercer sector o mixt o col·laboratiu"],
+["Sessió on es treballa","Sessió 2","Sessió 7"]]},
 {id:"t-nivells",h:"Finalitat, objectiu i activitat",cols:["","Finalitat","Objectiu","Activitat"],rows:[
 ["Nivell","Sentit","Resultat","Acció"],
-["Què fa","Marca el sentit general del projecte.","Concreta un resultat mesurable que es vol assolir.","És allò que es fa."],
-["Quan es treballa","Sessió 2.","Sessió 5.","Al llarg del projecte."],
-["Exemple","Afavorir l’accés a la cultura audiovisual contemporània.","Es concretarà a la sessió 5.","Projeccions, tallers, conferències o accions digitals."]]},
+["Què fa","Marca el sentit general del projecte","Concreta un resultat mesurable que es vol assolir","És allò que es fa"],
+["Quan es treballa","Sessió 2","Sessió 5","Al llarg del projecte"],
+["Exemple","Afavorir l’accés a la cultura audiovisual contemporània","Es concretarà a la sessió 5","Projeccions, tallers, conferències o accions digitals"]]},
 {id:"t-justificacio",h:"Justificació i finalitat",cols:["","Justificació","Finalitat"],rows:[
 ["Pregunta","Per quin motiu?","Per a què?"],
-["Direcció","Mira el punt de partida.","Marca el rumb."],
-["Què explica","Quina necessitat, problema o oportunitat es detecta i per què cal actuar.","Quin canvi es vol afavorir i quin valor general dona sentit al projecte."],
-["A la sessió 2","Hipòtesi provisional que la sessió 3 ha de sostenir amb evidències.","Marc estable d’orientació."]]},
+["Direcció","Mira el punt de partida","Marca el rumb"],
+["Què explica","Quina necessitat, problema o oportunitat es detecta i per què cal actuar","Quin canvi es vol afavorir i quin valor general dona sentit al projecte"],
+["A la sessió 2","Hipòtesi provisional que la sessió 3 ha de sostenir amb evidències","Marc estable d’orientació"]]},
 {id:"t-marc",h:"Missió, visió i valors",cols:["","Missió","Visió","Valors"],rows:[
 ["Pregunta","Per què existim?","On volem arribar?","Com decidim i actuem?"],
-["Temps","Funció estable i present.","Horitzó de futur desitjat.","Criteri que orienta les decisions."],
-["Característiques","Delimita l’àmbit d’actuació i genera coherència.","Aspiració real que orienta l’evolució a mitjà i llarg termini.","Impliquen renúncies i han de modificar decisions reals."],
-["Error freqüent","Convertir-la en la finalitat de cada projecte.","Reduir-la a un eslògan o a una activitat.","Reduir-los a una llista decorativa."]]},
+["Temps","Funció estable i present","Horitzó de futur desitjat","Criteri que orienta les decisions"],
+["Característiques","Delimita l’àmbit d’actuació i genera coherència","Aspiració real que orienta l’evolució a mitjà i llarg termini","Impliquen renúncies i han de modificar decisions reals"],
+["Error freqüent","Convertir-la en la finalitat de cada projecte","Reduir-la a un eslògan o a una activitat","Reduir-los a una llista decorativa"]]},
 {id:"t-dimensions",h:"Les cinc dimensions de la funció social d’Animac",cols:["Dimensió","Decisions que la fan real"],rows:[
-["Educació","Sessions escolars i materials pedagògics adaptats per etapes."],
-["Accés","Formats i propostes per a públics diversos i col·lectius vulnerables."],
-["Creació","Visibilitat per al talent emergent i suport a la producció independent."],
-["Desenvolupament professional","Campus, Incubator i contacte amb figures referents del sector."],
-["Pensament crític","Programació que aborda qüestions socials, polítiques i humanes."]]},
+["Educació","Sessions escolars i materials pedagògics adaptats per etapes"],
+["Accés","Formats i propostes per a públics diversos i col·lectius vulnerables"],
+["Creació","Visibilitat per al talent emergent i suport a la producció independent"],
+["Desenvolupament professional","Campus, Incubator i contacte amb figures referents del sector"],
+["Pensament crític","Programació que aborda qüestions socials, polítiques i humanes"]]},
 {id:"t-resum",h:"Mapa de conceptes de la sessió",cols:["Concepte","Pregunta que respon","Es treballa"],rows:[
 ["Organització promotora","Qui impulsa el projecte?","Sessió 2"],
 ["Naturalesa","Quin tipus d’organització és?","Sessió 2"],
@@ -66,7 +66,7 @@ estudia:[
 {id:"sentit",h:"El Bloc 1 i els objectius de la sessió",b:[
 {p:"Aquesta és la primera sessió del Bloc 1, dedicat a les bases contextuals. Abans de decidir què es farà, cal entendre per què. El bloc respon quatre preguntes: per a què (finalitat i sentit), des d’on (context), què hi passa (agents, sector, mercat, competència i referents) i què en concloem (necessitat, problema o oportunitat)."},
 {p:"La sessió 2 construeix el sentit del projecte i només pot formular una hipòtesi de sentit. La sessió 3 la contrasta amb el context i la diagnosi. La finalitat indica cap on es vol anar; l’anàlisi del context, des d’on es parteix."},
-{cad:{h:"El camí del Bloc 1",passos:[["Finalitats","Es formula el sentit del projecte (sessió 2)."],["Contextualització","Es contrasta el sentit amb el context (sessió 3)."],["Diagnosi","Se’n conclou la necessitat, el problema o l’oportunitat (sessió 3)."],["Definició","Comença el Bloc 2, amb el projecte ja justificat."]]}},
+{cad:{h:"El camí del Bloc 1",passos:[["Finalitats","Es formula el sentit del projecte (sessió 2)"],["Contextualització","Es contrasta el sentit amb el context (sessió 3)"],["Diagnosi","Se’n conclou la necessitat, el problema o l’oportunitat (sessió 3)"],["Definició","Comença el Bloc 2, amb el projecte ja justificat"]]}},
 {p:"Per això el Bloc 1 no dissenya, sinó que argumenta: construeix els arguments que permetran decidir al Bloc 2."},
 {llista:{h:"Objectius d’aprenentatge de la sessió",ref:"objectius"}}]},
 
@@ -78,7 +78,7 @@ estudia:[
 {id:"naturalesa",h:"La naturalesa de l’organització",b:[
 {p:"La [[naturalesa|naturalesa]] jurídica de l’organització que impulsa un projecte en condiciona el funcionament, el finançament i les responsabilitats. La sessió en distingeix cinc: l’[[adm-publica|administració pública]], l’[[empresa-privada|empresa privada]], l’[[associacio|associació]], la [[fundacio|fundació]] i la [[cooperativa|cooperativa]]."},
 {t:"t-naturaleses"},
-{cad:{h:"Com condiciona la naturalesa",passos:[["Qui impulsa","L’organització promotora i la seva naturalesa."],["Què pot fer","Els recursos disponibles i els límits legals d’actuació."],["Davant de qui respon","La responsabilitat i els criteris amb què se’l valorarà."]]}},
+{cad:{h:"Com condiciona la naturalesa",passos:[["Qui impulsa","L’organització promotora i la seva naturalesa"],["Què pot fer","Els recursos disponibles i els límits legals d’actuació"],["Davant de qui respon","La responsabilitat i els criteris amb què se’l valorarà"]]}},
 {impl:"La naturalesa no determina la qualitat cultural o comunicativa del projecte: diu qui respon i amb quins límits actua, no si el projecte és bo."}]},
 
 {id:"promotors",h:"La mateixa idea, quatre promotors",b:[
@@ -109,13 +109,13 @@ estudia:[
 {id:"missio-visio",h:"Marc estratègic: missió i visió",b:[
 {p:"La [[missio|missió]] expressa la raó de ser estable d’una organització. Respon «per què existim?», delimita l’àmbit d’actuació i genera coherència: tots els projectes que impulsa l’organització han de ser coherents amb la missió."},
 {p:"La finalitat d’un projecte ha de ser coherent amb la missió, però no necessita reproduir-la literalment: cada projecte té la seva contribució específica."},
-{cad:{h:"De l’organització al projecte",passos:[["Organització","L’agent que impulsa i té una missió estable."],["Missió","La raó de ser de l’organització."],["Projecte","Una part concreta de la seva activitat."],["Finalitat","La contribució específica del projecte, coherent amb la missió."]]}},
+{cad:{h:"De l’organització al projecte",passos:[["Organització","L’agent que impulsa i té una missió estable"],["Missió","La raó de ser de l’organització"],["Projecte","Una part concreta de la seva activitat"],["Finalitat","La contribució específica del projecte, coherent amb la missió"]]}},
 {p:"La [[visio|visió]] descriu l’horitzó de futur que l’organització vol assolir. Respon «on volem arribar?». És una aspiració real, no un eslògan ni una activitat."},
 {t:"t-marc"}]},
 
 {id:"valors",h:"Marc estratègic: valors",b:[
 {p:"Els [[valors|valors]] són principis que orienten com una organització o un projecte pren decisions i actua. No són una llista decorativa: han de servir per triar entre opcions i impliquen renúncies."},
-{cad:{h:"Del valor a la decisió",passos:[["Valor","El principi declarat."],["Criteri","La regla que se’n deriva per triar."],["Decisió","L’acció concreta que en resulta."]]}},
+{cad:{h:"Del valor a la decisió",passos:[["Valor","El principi declarat"],["Criteri","La regla que se’n deriva per triar"],["Decisió","L’acció concreta que en resulta"]]}},
 {p:"Aquesta cadena distingeix un [[valor-operatiu|valor operatiu]] d’un valor decoratiu. Si un projecte declara l’accessibilitat com a valor, la coherència exigeix decisions concretes: revisar barreres físiques i digitals, subtitular o audiodescriure, i fer coherents preus, horaris i reserves."},
 {impl:"Un valor és creïble quan modifica decisions."}]},
 
@@ -127,7 +127,7 @@ estudia:[
 
 {id:"politica",h:"Política cultural: del marc públic al projecte",b:[
 {p:"La [[politica-cultural|política cultural]] és el conjunt d’orientacions, prioritats, decisions i recursos amb què una administració o organització intervé en la vida cultural d’una comunitat. Decideix prioritats, reconeix agents i dona marc i justificació als projectes públics. Es concreta en projectes, dins d’una cadena de responsabilitats."},
-{cad:{h:"De l’administració a l’activitat",passos:[["Administració","Subjecte amb competències i responsabilitats culturals."],["Política cultural","Prioritats i criteris generals d’intervenció."],["Programes o línies","Orientacions organitzades per àmbits o sectors."],["Projectes","Intervencions concretes i delimitades."],["Activitats","Accions que materialitzen el projecte."]]}}]},
+{cad:{h:"De l’administració a l’activitat",passos:[["Administració","Subjecte amb competències i responsabilitats culturals"],["Política cultural","Prioritats i criteris generals d’intervenció"],["Programes o línies","Orientacions organitzades per àmbits o sectors"],["Projectes","Intervencions concretes i delimitades"],["Activitats","Accions que materialitzen el projecte"]]}}]},
 
 {id:"animac",h:"Animac com a síntesi",b:[
 {p:"Animac és un festival, un projecte cultural públic i una intervenció cultural que actua sobre l’exhibició, l’educació, el talent, la indústria i la projecció territorial. Per això avaluar-lo només pel nombre d’entrades venudes no n’abastaria la dimensió real."},

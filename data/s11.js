@@ -5,19 +5,19 @@ cats:{pre:"Pressupost i partides",des:"Despeses i càlcul",fin:"Finançament i i
 
 taules:[
 {id:"t-parts",h:"Les tres parts de la sessió",cols:["Part","Contingut"],rows:[
-["1. El pressupost","Concepte, partides pressupostàries, despeses i càlcul de costos."],
-["2. Els ingressos i el finançament","Fonts de finançament i previsió d’ingressos."],
-["3. Viabilitat i control econòmic","Equilibri pressupostari, tresoreria, desviacions i anàlisi del pressupost."]]},
+["1. El pressupost","Concepte, partides pressupostàries, despeses i càlcul de costos"],
+["2. Els ingressos i el finançament","Fonts de finançament i previsió d’ingressos"],
+["3. Viabilitat i control econòmic","Equilibri pressupostari, tresoreria, desviacions i anàlisi del pressupost"]]},
 {id:"t-desp-ing",h:"Despeses i ingressos",cols:["","Despeses","Ingressos"],rows:[
-["Què són","Valor econòmic dels recursos, béns i serveis necessaris per desenvolupar i executar el projecte.","Recursos econòmics que es preveu obtenir per finançar el projecte, procedents de diferents fonts pròpies o externes."],
-["Exemples","Personal, serveis professionals, equipament tècnic, lloguer d’espais, drets d’exhibició.","Venda d’entrades, venda de merchandising, aportacions pròpies, subvencions, patrocinis."]]},
+["Què són","Valor econòmic dels recursos, béns i serveis necessaris per desenvolupar i executar el projecte","Recursos econòmics que es preveu obtenir per finançar el projecte, procedents de diferents fonts pròpies o externes"],
+["Exemples","Personal, serveis professionals, equipament tècnic, lloguer d’espais, drets d’exhibició","Venda d’entrades, venda de merchandising, aportacions pròpies, subvencions, patrocinis"]]},
 {id:"t-eina",h:"El pressupost com a eina de gestió",cols:["Funció","Què permet"],rows:[
-["Planificació","Anticipar les necessitats econòmiques i assignar recursos a les activitats previstes."],
-["Viabilitat","Valorar si el projecte es pot executar amb els recursos econòmics disponibles o previstos."],
-["Presa de decisions","Prioritzar activitats, assignar recursos i adaptar el projecte a les limitacions econòmiques."],
-["Seguiment i control","Comparar les previsions amb l’execució real, detectar desviacions i adoptar mesures correctores."]]},
+["Planificació","Anticipar les necessitats econòmiques i assignar recursos a les activitats previstes"],
+["Viabilitat","Valorar si el projecte es pot executar amb els recursos econòmics disponibles o previstos"],
+["Presa de decisions","Prioritzar activitats, assignar recursos i adaptar el projecte a les limitacions econòmiques"],
+["Seguiment i control","Comparar les previsions amb l’execució real, detectar desviacions i adoptar mesures correctores"]]},
 {id:"t-partida-concepte",h:"Partida i concepte",cols:["Partida","Concepte"],rows:[
-["Agrupació econòmica de diferents conceptes.","Despesa específica."]]},
+["Agrupació econòmica de diferents conceptes","Despesa específica"]]},
 {id:"t-ex-partides",h:"Despeses organitzades per partides",cols:["Partida","Concepte","Import"],rows:[
 ["Personal i serveis professionals","Coordinació","1.500 €"],
 ["","Disseny gràfic","800 €"],
@@ -39,11 +39,11 @@ taules:[
 ["","Subtotal Comunicació","","110 €"],
 ["Total despeses","","","810 €"]]},
 {id:"t-fix-var",h:"Despeses fixes i variables",cols:["","Despeses fixes","Despeses variables"],rows:[
-["Què són","Es mantenen constants durant un període determinat i dins d’un interval d’activitat, independentment de les variacions del volum d’activitat.","Augmenten o disminueixen en funció del volum d’activitat del projecte."],
-["Exemples","Retribució fixa de la coordinació, lloguer de les oficines de producció, assegurança amb prima fixa.","Impressió de programes per unitat, contractació de viatges, dietes segons el nombre de convidats."]]},
+["Què són","Es mantenen constants durant un període determinat i dins d’un interval d’activitat, independentment de les variacions del volum d’activitat","Augmenten o disminueixen en funció del volum d’activitat del projecte"],
+["Exemples","Retribució fixa de la coordinació, lloguer de les oficines de producció, assegurança amb prima fixa","Impressió de programes per unitat, contractació de viatges, dietes segons el nombre de convidats"]]},
 {id:"t-dir-ind",h:"Despeses directes i indirectes",cols:["","Despeses directes","Despeses indirectes"],rows:[
-["Què són","Es poden identificar i atribuir directament a un projecte o activitat concreta, sense criteris de repartiment.","Són necessàries per al funcionament de l’organització i no es poden atribuir exclusivament a un únic projecte. La imputació requereix criteris de repartiment."],
-["Exemples","Disseny del cartell d’un festival, personal tècnic d’un rodatge, drets d’exhibició de pel·lícules.","Serveis generals d’administració i gestoria, lloguer d’oficines compartides entre projectes, subministraments generals de l’empresa."]]},
+["Què són","Es poden identificar i atribuir directament a un projecte o activitat concreta, sense criteris de repartiment","Són necessàries per al funcionament de l’organització i no es poden atribuir exclusivament a un únic projecte. La imputació requereix criteris de repartiment."],
+["Exemples","Disseny del cartell d’un festival, personal tècnic d’un rodatge, drets d’exhibició de pel·lícules","Serveis generals d’administració i gestoria, lloguer d’oficines compartides entre projectes, subministraments generals de l’empresa"]]},
 {id:"t-estimar",h:"Com estimar els imports",cols:["Estimació de les despeses","Estimació dels ingressos"],rows:[
 ["Pressupostos de proveïdors","Previsions de demanda i vendes"],
 ["Tarifes professionals","Preus de comercialització"],
@@ -51,45 +51,45 @@ taules:[
 ["Despeses de projectes anteriors","Referències econòmiques de projectes similars"],
 ["Quantificació dels recursos necessaris","Estimacions prudents dels ingressos pendents"]]},
 {id:"t-especie",h:"Exemples d’aportacions en espècie",cols:["Exemple"],rows:[
-["Cessió gratuïta d’un espai per a una projecció."],
-["Préstec d’equipament audiovisual."],
-["Prestació gratuïta de serveis professionals."],
-["Cessió d’espais publicitaris."],
-["Col·laboració de personal voluntari."]]},
+["Cessió gratuïta d’un espai per a una projecció"],
+["Préstec d’equipament audiovisual"],
+["Prestació gratuïta de serveis professionals"],
+["Cessió d’espais publicitaris"],
+["Col·laboració de personal voluntari"]]},
 {id:"t-incr-zero",h:"Pressupost incremental i de base zero",cols:["","Pressupost incremental","Pressupost de base zero"],rows:[
-["Punt de partida","El pressupost anterior.","Les necessitats actuals del projecte."],
-["Mètode","Ajusta els imports existents.","Revisa i justifica cada despesa."],
-["Avantatge","Facilita la continuïtat.","Facilita l’optimització dels recursos."],
-["Limitació","Pot perpetuar despeses innecessàries.","Requereix més temps d’anàlisi i planificació."]]},
+["Punt de partida","El pressupost anterior","Les necessitats actuals del projecte"],
+["Mètode","Ajusta els imports existents","Revisa i justifica cada despesa"],
+["Avantatge","Facilita la continuïtat","Facilita l’optimització dels recursos"],
+["Limitació","Pot perpetuar despeses innecessàries","Requereix més temps d’anàlisi i planificació"]]},
 {id:"t-fonts",h:"Les quatre fonts de finançament",cols:["Font","Què és","Exemple"],rows:[
-["Aportacions pròpies","Recursos econòmics aportats per l’empresa, l’entitat promotora o l’equip impulsor del projecte.","Aportació econòmica de l’entitat organitzadora d’un festival."],
-["Finançament públic","Recursos econòmics procedents de les administracions públiques.","Subvencions de l’ICEC o de l’ICAA."],
-["Finançament privat","Aportacions econòmiques d’empreses, fundacions o particulars.","Patrocinis, mecenatge i donacions."],
-["Ingressos generats per l’activitat","Recursos econòmics obtinguts mitjançant la comercialització de productes o serveis del projecte.","Venda d’entrades, inscripcions o drets de distribució audiovisual."]]},
+["Aportacions pròpies","Recursos econòmics aportats per l’empresa, l’entitat promotora o l’equip impulsor del projecte","Aportació econòmica de l’entitat organitzadora d’un festival"],
+["Finançament públic","Recursos econòmics procedents de les administracions públiques","Subvencions de l’ICEC o de l’ICAA"],
+["Finançament privat","Aportacions econòmiques d’empreses, fundacions o particulars","Patrocinis, mecenatge i donacions"],
+["Ingressos generats per l’activitat","Recursos econòmics obtinguts mitjançant la comercialització de productes o serveis del projecte","Venda d’entrades, inscripcions o drets de distribució audiovisual"]]},
 {id:"t-ing-ex",h:"Exemple de pressupost d’ingressos",cols:["Font d’ingrés","Import previst"],rows:[
 ["Aportació pròpia","400 €"],
 ["Patrocini d’una empresa local","300 €"],
 ["Subvenció pública","110 €"],
 ["Total ingressos","810 €"]]},
 {id:"t-riscos",h:"Riscos del finançament i mesures preventives",cols:["Risc","Mesura preventiva"],rows:[
-["Denegació del finançament: no obtenir una subvenció o un patrocini previst.","Identificar fonts de finançament alternatives."],
-["Reducció de l’import: obtenir menys recursos dels previstos.","Prioritzar les despeses i definir escenaris pressupostaris alternatius."],
-["Retard en el cobrament: haver d’afrontar pagaments abans de rebre els ingressos.","Elaborar un pla de tresoreria."],
-["Incompliment de les condicions: perdre totalment o parcialment el finançament concedit.","Conèixer les obligacions i els terminis de justificació."]]},
+["Denegació del finançament: no obtenir una subvenció o un patrocini previst","Identificar fonts de finançament alternatives"],
+["Reducció de l’import: obtenir menys recursos dels previstos","Prioritzar les despeses i definir escenaris pressupostaris alternatius"],
+["Retard en el cobrament: haver d’afrontar pagaments abans de rebre els ingressos","Elaborar un pla de tresoreria"],
+["Incompliment de les condicions: perdre totalment o parcialment el finançament concedit","Conèixer les obligacions i els terminis de justificació"]]},
 {id:"t-equilibri",h:"Equilibri, superàvit i dèficit",cols:["Situació","Què vol dir"],rows:[
-["Equilibri","Els ingressos igualen les despeses."],
-["Superàvit","Saldo positiu: els ingressos superen les despeses."],
-["Dèficit","Saldo negatiu: les despeses superen els ingressos."]]},
+["Equilibri","Els ingressos igualen les despeses"],
+["Superàvit","Saldo positiu: els ingressos superen les despeses"],
+["Dèficit","Saldo negatiu: les despeses superen els ingressos"]]},
 {id:"t-tresoreria",h:"Pla de tresoreria i cash flow",cols:["","Pla de tresoreria","Cash flow (flux de caixa)"],rows:[
-["Què és","Eina de planificació financera que permet preveure cobraments i pagaments al llarg d’un període, anticipar les necessitats de liquiditat i planificar-ne la cobertura.","Flux de diners que entren i surten d’una empresa o projecte durant un període determinat."],
-["Fórmula","","Cash flow net = cobraments − pagaments."]]},
+["Què és","Eina de planificació financera que permet preveure cobraments i pagaments al llarg d’un període, anticipar les necessitats de liquiditat i planificar-ne la cobertura","Flux de diners que entren i surten d’una empresa o projecte durant un període determinat"],
+["Fórmula","","Cash flow net = cobraments − pagaments"]]},
 {id:"t-cash-ex",h:"Exemple hipotètic de cash flow (saldo inicial 0 €)",cols:["Mes","Cobraments","Pagaments","Cash flow net","Saldo acumulat"],rows:[
 ["Gener","0 €","300 €","−300 €","−300 €"],
 ["Febrer","0 €","150 €","−150 €","−450 €"],
 ["Març","450 €","0 €","+450 €","0 €"],
 ["Total","450 €","450 €","0 €","0 €"]]},
 {id:"t-prev-exec",h:"Previst, executat i desviació",cols:["Pressupost previst","Pressupost executat","Desviació pressupostària"],rows:[
-["Previsió quantificada dels ingressos i les despeses necessaris durant un període. S’elabora abans de l’execució.","Registre dels ingressos i les despeses efectivament realitzats. Permet conèixer el resultat econòmic real.","Diferència entre l’import executat i l’import previst d’una partida, un concepte o el conjunt del pressupost."]]},
+["Previsió quantificada dels ingressos i les despeses necessaris durant un període. S’elabora abans de l’execució.","Registre dels ingressos i les despeses efectivament realitzats. Permet conèixer el resultat econòmic real.","Diferència entre l’import executat i l’import previst d’una partida, un concepte o el conjunt del pressupost"]]},
 {id:"t-desv",h:"Exemple de desviacions",cols:["Concepte","Previst","Executat","Desviació"],rows:[
 ["Disseny gràfic","800 €","950 €","+150 €"],
 ["Lloguer d’equipament","500 €","400 €","−100 €"],
@@ -102,10 +102,10 @@ taules:[
 ["Viatges i allotjaments","2.000 €"],
 ["Total","20.000 €"]]},
 {id:"t-errors",h:"Errors habituals",cols:["Error","Per què és un error"],rows:[
-["Oblidar el cost del treball propi","Si un membre de l’equip edita vídeo o dissenya, aquell temps té un valor econòmic real que cal reflectir."],
-["Imports sense justificació","Cada xifra ha de tenir un origen clar: una tarifa, un pressupost de proveïdor o una referència contrastable."],
+["Oblidar el cost del treball propi","Si un membre de l’equip edita vídeo o dissenya, aquell temps té un valor econòmic real que cal reflectir"],
+["Imports sense justificació","Cada xifra ha de tenir un origen clar: una tarifa, un pressupost de proveïdor o una referència contrastable"],
 ["Subvencions com si fossin confirmades","Un ajut sol·licitat és un ingrés incert. Cal indicar-ne l’estat: pendent o confirmat."],
-["Pressupost desconnectat de les activitats","Si el pla d’activitats inclou un acte públic i el pressupost no preveu cap despesa d’espai o comunicació, no és coherent."]]},
+["Pressupost desconnectat de les activitats","Si el pla d’activitats inclou un acte públic i el pressupost no preveu cap despesa d’espai o comunicació, no és coherent"]]},
 {id:"t-resum",h:"Mapa de conceptes de la sessió",cols:["Concepte","Pregunta que respon"],rows:[
 ["Pressupost","Quant costa el projecte i amb què es pagarà?"],
 ["Partides i conceptes","Com s’organitzen i es calculen les despeses?"],

@@ -5,51 +5,51 @@ cats:{ctx:"Context i entorn",ter:"Territori i sector",agt:"Antecedents i agents"
 
 taules:[
 {id:"t-entorn",h:"Entorn general i entorn específic",cols:["","Entorn general","Entorn específic"],rows:[
-["Què és","Factors amplis que afecten el conjunt de la realitat social, econòmica i cultural.","Factors que incideixen directament sobre el projecte concret i els seus agents."],
-["Relació amb el projecte","Afecten qualsevol projecte, per extensió de la societat.","Relació més directa i immediata; és on el projecte negocia recursos, construeix relacions i es posiciona."],
-["Exemples a Animac","Polítiques culturals públiques, digitalització dels formats, accessibilitat, sostenibilitat i competència creixent per l’atenció dels públics.","Festivals d’animació, escoles i universitats, estudis de creació, creadors independents, equipaments de Lleida, proveïdors, mitjans i administracions locals i autonòmiques."]]},
+["Què és","Factors amplis que afecten el conjunt de la realitat social, econòmica i cultural","Factors que incideixen directament sobre el projecte concret i els seus agents"],
+["Relació amb el projecte","Afecten qualsevol projecte, per extensió de la societat","Relació més directa i immediata; és on el projecte negocia recursos, construeix relacions i es posiciona"],
+["Exemples a Animac","Polítiques culturals públiques, digitalització dels formats, accessibilitat, sostenibilitat i competència creixent per l’atenció dels públics","Festivals d’animació, escoles i universitats, estudis de creació, creadors independents, equipaments de Lleida, proveïdors, mitjans i administracions locals i autonòmiques"]]},
 {id:"t-territori",h:"Les quatre dimensions de la dinàmica territorial",cols:["Dimensió","Què s’hi analitza"],rows:[
-["Població","Estructura social, mobilitat i demografia dels públics potencials."],
-["Equipaments","Oferta cultural existent i patrons de consum al territori."],
-["Creadors","Associacions, xarxes professionals i agents culturals actius."],
-["Identitat","Patrimoni, recursos específics, mancances i oportunitats locals."]]},
+["Població","Estructura social, mobilitat i demografia dels públics potencials"],
+["Equipaments","Oferta cultural existent i patrons de consum al territori"],
+["Creadors","Associacions, xarxes professionals i agents culturals actius"],
+["Identitat","Patrimoni, recursos específics, mancances i oportunitats locals"]]},
 {id:"t-lleida",h:"Lleida: possible fortalesa o possible debilitat",cols:["Possible fortalesa","Possible debilitat"],rows:[
-["Escala humana i gestionable.","Menor massa crítica industrial."],
-["Proximitat entre professionals i públic.","Connectivitat i accessibilitat limitades."],
-["Identitat diferenciada respecte dels grans centres.","Mercat potencial més reduït."],
-["Menys soroll competitiu.","Distància respecte de grans centres audiovisuals com Barcelona o Madrid."]]},
+["Escala humana i gestionable","Menor massa crítica industrial"],
+["Proximitat entre professionals i públic","Connectivitat i accessibilitat limitades"],
+["Identitat diferenciada respecte dels grans centres","Mercat potencial més reduït"],
+["Menys soroll competitiu","Distància respecte de grans centres audiovisuals com Barcelona o Madrid"]]},
 {id:"t-cadena",h:"La cadena de valor audiovisual",cols:["Fase","Què fa"],rows:[
-["Creació","Fase inicial d’ideació i desenvolupament del concepte."],
-["Producció","Procés de filmació i muntatge del contingut."],
-["Distribució","Venda de drets per a l’exhibició."],
-["Exhibició","Presentació del contingut al públic final."]]},
+["Creació","Fase inicial d’ideació i desenvolupament del concepte"],
+["Producció","Procés de filmació i muntatge del contingut"],
+["Distribució","Venda de drets per a l’exhibició"],
+["Exhibició","Presentació del contingut al públic final"]]},
 {id:"t-dinsect",h:"Les quatre preguntes de la dinàmica sectorial",cols:["Pregunta","Què cal identificar"],rows:[
-["Qui hi actua?","Els agents principals: empreses, creadors, institucions, plataformes i intermediaris."],
-["Com circulen les obres?","Els models de distribució i exhibició dominants i emergents."],
-["Quines tecnologies transformen el sector?","IA, streaming, noves plataformes i formats interactius, que reconfiguren la cadena de valor."],
-["Quines tendències ens afecten?","Internacionalització, concentració industrial, sostenibilitat i nous models de finançament."]]},
+["Qui hi actua?","Els agents principals: empreses, creadors, institucions, plataformes i intermediaris"],
+["Com circulen les obres?","Els models de distribució i exhibició dominants i emergents"],
+["Quines tecnologies transformen el sector?","IA, streaming, noves plataformes i formats interactius, que reconfiguren la cadena de valor"],
+["Quines tendències ens afecten?","Internacionalització, concentració industrial, sostenibilitat i nous models de finançament"]]},
 {id:"t-agents",h:"Tres preguntes per analitzar un ecosistema d’agents",cols:["Pregunta","Què es pretén detectar"],rows:[
-["Qui depèn de qui?","Relacions de dependència mútua o asimètrica entre agents."],
-["Qui aporta què?","Recursos econòmics, legitimitat, talent, espais, visibilitat o xarxes."],
-["On hi ha una dependència crítica?","Els nodes on una ruptura podria comprometre el projecte sencer."]]},
+["Qui depèn de qui?","Relacions de dependència mútua o asimètrica entre agents"],
+["Qui aporta què?","Recursos econòmics, legitimitat, talent, espais, visibilitat o xarxes"],
+["On hi ha una dependència crítica?","Els nodes on una ruptura podria comprometre el projecte sencer"]]},
 {id:"t-animac-agents",h:"Els agents d’Animac",cols:["Agents","Funció"],rows:[
-["Ajuntament de Lleida i institucions","Organització, responsabilitat pública i suport institucional principal."],
-["Escoles i universitats","Educació, mediació cultural, formació de talent emergent i noves audiències."],
-["Professionals i creadors","Contingut, coneixement sectorial i connexió amb la indústria de l’animació."],
-["Proveïdors, empreses i mitjans","Serveis de producció, logística, visibilitat i comunicació del festival."]]},
+["Ajuntament de Lleida i institucions","Organització, responsabilitat pública i suport institucional principal"],
+["Escoles i universitats","Educació, mediació cultural, formació de talent emergent i noves audiències"],
+["Professionals i creadors","Contingut, coneixement sectorial i connexió amb la indústria de l’animació"],
+["Proveïdors, empreses i mitjans","Serveis de producció, logística, visibilitat i comunicació del festival"]]},
 {id:"t-mercat",h:"Oferta, demanda i tendència",cols:["Concepte","Definició"],rows:[
-["Oferta","Conjunt de productes, serveis, continguts o experiències disponibles en un mercat donat en un moment concret."],
-["Demanda","Necessitats, interessos o disposició real dels públics per accedir-hi, participar-hi o adquirir-los."],
+["Oferta","Conjunt de productes, serveis, continguts o experiències disponibles en un mercat donat en un moment concret"],
+["Demanda","Necessitats, interessos o disposició real dels públics per accedir-hi, participar-hi o adquirir-los"],
 ["Tendència","Patró de canvi sostingut que pot modificar comportaments, necessitats, tecnologies o models. Una moda puntual no és necessàriament una tendència."]]},
 {id:"t-comp",h:"Tipologies de competència i exemples per a un festival d’animació",cols:["Tipologia","Definició","Exemple"],rows:[
-["Competència directa","Projectes amb oferta i necessitat coberta molt similars; comparteixen públic objectiu i recursos de manera equivalent.","Altres festivals especialitzats en animació com Annecy, Sitges o Fantoche, que disputen les mateixes estrenes i talent."],
-["Competència indirecta","Propostes diferents que competeixen per alguns dels mateixos públics o recursos, però no de forma central.","Altres festivals audiovisuals o culturals de Catalunya, que competeixen per finançament institucional i públic."]]},
+["Competència directa","Projectes amb oferta i necessitat coberta molt similars; comparteixen públic objectiu i recursos de manera equivalent","Altres festivals especialitzats en animació com Annecy, Sitges o Fantoche, que disputen les mateixes estrenes i talent"],
+["Competència indirecta","Propostes diferents que competeixen per alguns dels mateixos públics o recursos, però no de forma central","Altres festivals audiovisuals o culturals de Catalunya, que competeixen per finançament institucional i públic"]]},
 {id:"t-bench",h:"Els tres passos del benchmarking",cols:["Pas","Què es fa"],rows:[
-["1. Descripció","Descriure la pràctica o model que s’analitza en el referent."],
-["2. Per què funciona?","Comprendre les condicions que expliquen l’èxit o l’eficàcia d’aquella pràctica."],
-["3. Què podem adaptar?","Identificar el principi transferible al nostre context i descartar allò que no s’aplica."]]},
+["1. Descripció","Descriure la pràctica o model que s’analitza en el referent"],
+["2. Per què funciona?","Comprendre les condicions que expliquen l’èxit o l’eficàcia d’aquella pràctica"],
+["3. Què podem adaptar?","Identificar el principi transferible al nostre context i descartar allò que no s’aplica"]]},
 {id:"t-annecy",h:"Benchmark d’Annecy aplicat a Lleida",cols:["Transferible","No transferible"],rows:[
-["Articulació entre programa cultural, formació i sector professional en un mateix espai i temps.","Recursos, ecosistema industrial, escala internacional, calendari i infraestructura acumulada durant dècades."]]},
+["Articulació entre programa cultural, formació i sector professional en un mateix espai i temps","Recursos, ecosistema industrial, escala internacional, calendari i infraestructura acumulada durant dècades"]]},
 {id:"t-dafo",h:"Estructura del DAFO",cols:["","Positiu","Negatiu"],rows:[
 ["Intern al projecte","Fortaleses","Debilitats"],
 ["Extern al projecte","Oportunitats","Amenaces"]]},
@@ -59,14 +59,14 @@ taules:[
 ["Projecció internacional consolidada","Menor escala industrial a Lleida","Aliances professionals i xarxes","Augment de costos de producció"],
 ["Articulació d’exhibició, educació i sector","Fragilitat davant de canvis polítics","Nous formats i tecnologies (IA, VR)","Concentració creixent de la indústria"]]},
 {id:"t-diag",h:"Les tres preguntes de la diagnosi",cols:["Pregunta","Què es respon"],rows:[
-["Quina situació hem detectat?","Descripció precisa de la realitat identificada a través de l’anàlisi."],
-["Per què és rellevant?","Argumentació de per què aquest fet o situació importa per al projecte concret."],
-["Quin repte se’n deriva?","Identificació del problema, necessitat, oportunitat o repte que requereix una resposta en el disseny."]]},
+["Quina situació hem detectat?","Descripció precisa de la realitat identificada a través de l’anàlisi"],
+["Per què és rellevant?","Argumentació de per què aquest fet o situació importa per al projecte concret"],
+["Quin repte se’n deriva?","Identificació del problema, necessitat, oportunitat o repte que requereix una resposta en el disseny"]]},
 {id:"t-qualitats",h:"Què fa una bona diagnosi",cols:["Qualitat","Què implica"],rows:[
-["Selecciona","No tot el que s’ha analitzat és igual d’important: tria allò que realment condiciona el projecte."],
-["Interpreta","Explica què significa la realitat detectada per al projecte concret, en el seu context específic."],
-["Relaciona","Connecta factors interns i externs per revelar tensions i oportunitats que no serien visibles per separat."],
-["Prioritza i orienta","Identifica els reptes que requereixen una resposta i prepara les decisions que es prendran al Bloc 2."]]},
+["Selecciona","No tot el que s’ha analitzat és igual d’important: tria allò que realment condiciona el projecte"],
+["Interpreta","Explica què significa la realitat detectada per al projecte concret, en el seu context específic"],
+["Relaciona","Connecta factors interns i externs per revelar tensions i oportunitats que no serien visibles per separat"],
+["Prioritza i orienta","Identifica els reptes que requereixen una resposta i prepara les decisions que es prendran al Bloc 2"]]},
 {id:"t-resum",h:"Mapa de conceptes de la sessió",cols:["Concepte","Pregunta que respon"],rows:[
 ["Context","En quina realitat haurà d’actuar el projecte?"],
 ["Entorn","Quins factors externs el condicionen?"],
@@ -89,7 +89,7 @@ objectius:[
 estudia:[
 {id:"lloc",h:"De la finalitat a la diagnosi",b:[
 {p:"Aquesta sessió és la segona i darrera etapa del Bloc 1. A la sessió 2 es van formular l’organització promotora, la missió, la visió, els valors, la finalitat i la funció social del projecte. Ara cal verificar què passa realment en la realitat sobre la qual es vol intervenir: comprendre el context en què es treballa i construir la diagnosi que orientarà les decisions següents."},
-{cad:{h:"El camí del Bloc 1",passos:[["Finalitats","Sessió 2: es formula el sentit del projecte."],["Context i anàlisi","Sessió 3: es contrasta aquest sentit amb la realitat."],["Diagnosi","Sessió 3: es conclou què és rellevant i quins reptes en deriven."]]}},
+{cad:{h:"El camí del Bloc 1",passos:[["Finalitats","Sessió 2: es formula el sentit del projecte"],["Context i anàlisi","Sessió 3: es contrasta aquest sentit amb la realitat"],["Diagnosi","Sessió 3: es conclou què és rellevant i quins reptes en deriven"]]}},
 {p:"La relació entre els tres moments es resumeix així: finalitat, més context, més anàlisi, donen la [[diagnosi|diagnosi]]. La finalitat marca cap on es vol anar; el context i l’anàlisi mostren des d’on es parteix; la diagnosi n’extreu les conclusions que alimentaran el Bloc 2."},
 {llista:{h:"Objectius d’aprenentatge de la sessió",ref:"objectius"}}]},
 

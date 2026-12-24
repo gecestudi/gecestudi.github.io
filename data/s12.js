@@ -5,26 +5,26 @@ cats:{ava:"Avaluació i tipus",dim:"Dimensions i moments",ind:"Indicadors i inst
 
 taules:[
 {id:"t-funcions",h:"Per a què serveix l’avaluació",cols:["Funció","Què fa"],rows:[
-["Valorar","Comprovar si s’han assolit els objectius i com s’ha desenvolupat el projecte respecte de la previsió inicial."],
-["Aprendre","Identificar què ha funcionat, què no i per quines raons."],
-["Decidir","Introduir millores, reajustar accions o valorar la continuïtat del projecte amb base en les evidències recollides."]]},
+["Valorar","Comprovar si s’han assolit els objectius i com s’ha desenvolupat el projecte respecte de la previsió inicial"],
+["Aprendre","Identificar què ha funcionat, què no i per quines raons"],
+["Decidir","Introduir millores, reajustar accions o valorar la continuïtat del projecte amb base en les evidències recollides"]]},
 {id:"t-dimensions",h:"Tres dimensions de l’avaluació",cols:["Dimensió","Què valora","Exemple"],rows:[
-["Avaluació del procés","Com s’ha desenvolupat i gestionat el projecte.","Compliment del cronograma, execució del pressupost i coordinació de l’equip."],
-["Avaluació dels resultats","El grau d’assoliment dels objectius previstos.","Augmentar el públic un 20 % respecte de l’any passat; produir cinc curtmetratges durant un any."],
-["Avaluació de l’impacte","Els canvis que el projecte ha contribuït a generar en les persones, el sector o el territori, sovint a mitjà i llarg termini.","Canvi dels hàbits de consum cultural o transformació de la percepció social sobre una problemàtica."]]},
+["Avaluació del procés","Com s’ha desenvolupat i gestionat el projecte","Compliment del cronograma, execució del pressupost i coordinació de l’equip"],
+["Avaluació dels resultats","El grau d’assoliment dels objectius previstos","Augmentar el públic un 20 % respecte de l’any passat; produir cinc curtmetratges durant un any"],
+["Avaluació de l’impacte","Els canvis que el projecte ha contribuït a generar en les persones, el sector o el territori, sovint a mitjà i llarg termini","Canvi dels hàbits de consum cultural o transformació de la percepció social sobre una problemàtica"]]},
 {id:"t-tipus",h:"Avaluació contínua i avaluació final",cols:["","Avaluació contínua","Avaluació final"],rows:[
-["Quan es fa","Durant l’execució del projecte.","En acabar el projecte o el període d’activitat."],
-["Què permet","Detectar desviacions i introduir millores a temps.","Valorar l’assoliment dels objectius i el funcionament global, i orientar decisions futures."]]},
+["Quan es fa","Durant l’execució del projecte","En acabar el projecte o el període d’activitat"],
+["Què permet","Detectar desviacions i introduir millores a temps","Valorar l’assoliment dels objectius i el funcionament global, i orientar decisions futures"]]},
 {id:"t-continua",h:"L’avaluació contínua en acció",cols:["Pregunta","Resposta"],rows:[
-["Què observem?","Inscripcions, terminis, despeses, nivell de participació o incidències operatives."],
-["Com actuem?","Comparem les dades recollides amb la previsió inicial, identifiquem desviacions significatives i decidim ajustos concrets."],
-["Què permet reorientar?","Un festival detecta poques inscripcions del públic jove i reforça la difusió a les xarxes socials i la col·laboració amb centres educatius per recuperar la meta prevista."]]},
+["Què observem?","Inscripcions, terminis, despeses, nivell de participació o incidències operatives"],
+["Com actuem?","Comparem les dades recollides amb la previsió inicial, identifiquem desviacions significatives i decidim ajustos concrets"],
+["Què permet reorientar?","Un festival detecta poques inscripcions del públic jove i reforça la difusió a les xarxes socials i la col·laboració amb centres educatius per recuperar la meta prevista"]]},
 {id:"t-final",h:"L’avaluació final en acció",cols:["Pregunta","Resposta"],rows:[
-["Què hem aconseguit?","Comparem els resultats obtinguts amb els esperats i els objectius plantejats."],
-["Com ha funcionat?","Valorem recursos, pressupost, terminis, organització interna i comunicació externa."],
-["Què farem després?","Identifiquem aprenentatges, proposem millores concretes i decidim sobre la continuïtat del projecte."]]},
+["Què hem aconseguit?","Comparem els resultats obtinguts amb els esperats i els objectius plantejats"],
+["Com ha funcionat?","Valorem recursos, pressupost, terminis, organització interna i comunicació externa"],
+["Què farem després?","Identifiquem aprenentatges, proposem millores concretes i decidim sobre la continuïtat del projecte"]]},
 {id:"t-indicadors",h:"Indicadors quantitatius i qualitatius",cols:["Indicadors quantitatius","Indicadors qualitatius"],rows:[
-["Mesuren numèricament els resultats.","Permeten valorar qualitat, percepcions i experiències."],
+["Mesuren numèricament els resultats","Permeten valorar qualitat, percepcions i experiències"],
 ["Nombre d’assistents","Interessos i preferències expressats pel públic jove"],
 ["Percentatge de públic jove","Motius pels quals els clients escullen l’empresa"],
 ["Nombre de clients nous","Opinions dels espectadors sobre els continguts"],
@@ -41,9 +41,9 @@ taules:[
 ["Actituds i comportaments del públic durant les activitats","Pauta d’observació"],
 ["Dificultats de coordinació identificades per l’equip","Reunió de valoració"]]},
 {id:"t-qui-quan",h:"Qui avalua i quan",cols:["Aspecte","Què cal decidir"],rows:[
-["1. Responsables","Qui recull i analitza les dades."],
-["2. Moments de recollida","Els moments de recollida i revisió, durant l’execució i al tancament, fixats al cronograma."],
-["3. Ús de la informació","Com s’utilitza la informació per ajustar el projecte i com es comuniquen els resultats."]]},
+["1. Responsables","Qui recull i analitza les dades"],
+["2. Moments de recollida","Els moments de recollida i revisió, durant l’execució i al tancament, fixats al cronograma"],
+["3. Ús de la informació","Com s’utilitza la informació per ajustar el projecte i com es comuniquen els resultats"]]},
 {id:"t-ex-quant",h:"Exemples d’avaluació amb indicadors quantitatius",cols:["Indicador","Instrument","Quan?","Qui?"],rows:[
 ["Nombre d’assistents","Registre d’entrades","Després de cada activitat","Regidoria d’espai"],
 ["Nombre de reproduccions d’un pòdcast","Analítica de la plataforma","Setmanalment","Responsable digital"],

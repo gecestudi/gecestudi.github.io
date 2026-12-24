@@ -10,21 +10,21 @@ taules:[
 ["Línies estratègiques","Com ordenem el projecte?"],
 ["Coherència","Per què ho fem així?"]]},
 {id:"t-que-com",h:"No confondre el què amb el com",cols:["","Contingut (el què)","Format (el com)"],rows:[
-["Què és","La matèria substantiva de la proposta.","La forma concreta que adopta el contingut."],
-["Què respon","Què volem posar en circulació o què produïm.","Com ho convertim en una proposta accessible i experimentable."],
+["Què és","La matèria substantiva de la proposta","La forma concreta que adopta el contingut"],
+["Què respon","Què volem posar en circulació o què produïm","Com ho convertim en una proposta accessible i experimentable"],
 ["Pregunta de control","Què rep, descobreix, aprèn, veu, escolta o experimenta el destinatari?","Quina forma adopta això perquè el destinatari ho pugui experimentar?"]]},
 {id:"t-formats",h:"Formes que poden adoptar els continguts",cols:["Format possible"],rows:[
 ["Producte"],["Servei"],["Peça audiovisual"],["Activitat"],["Experiència"],["Plataforma"]]},
 {id:"t-linies",h:"Contingut, format i línia estratègica",cols:["Concepte","Funció","Nivell"],rows:[
-["Contingut","Defineix el que s’ofereix.","Allò que el projecte selecciona, produeix, articula o posa en circulació."],
-["Format","Defineix la forma de l’oferta.","La manera concreta en què el destinatari accedeix al contingut."],
-["Línia estratègica","Ordena el projecte.","Un gran eix d’actuació que agrupa continguts i accions coherents orientats cap als objectius."]]},
+["Contingut","Defineix el que s’ofereix","Allò que el projecte selecciona, produeix, articula o posa en circulació"],
+["Format","Defineix la forma de l’oferta","La manera concreta en què el destinatari accedeix al contingut"],
+["Línia estratègica","Ordena el projecte","Un gran eix d’actuació que agrupa continguts i accions coherents orientats cap als objectius"]]},
 {id:"t-casos",h:"Exemples de festivals i de la seva oferta",cols:["Festival","Què mostra","Peça de la sessió"],rows:[
-["Kaboom Animation Festival","Cinema, experimentació, nous formats i públics diversos.","Contingut"],
-["DocsBarcelona (2025)","Un festival documental pot oferir molt més que projeccions.","Contingut"],
-["Llum BCN","La llum, l’espai urbà, l’arquitectura i l’audiovisual es converteixen en experiència pública.","Format"],
-["Cannes Immersive Competition (2025)","Realitat virtual, videojoc, instal·lació d’IA, vídeo instal·lació i experiències multisensorials.","Format"],
-["DocsBarcelona Pro","Pitch, desenvolupament, mercat, reunions professionals, formació i connexió amb la indústria.","Línia estratègica"]]},
+["Kaboom Animation Festival","Cinema, experimentació, nous formats i públics diversos","Contingut"],
+["DocsBarcelona (2025)","Un festival documental pot oferir molt més que projeccions","Contingut"],
+["Llum BCN","La llum, l’espai urbà, l’arquitectura i l’audiovisual es converteixen en experiència pública","Format"],
+["Cannes Immersive Competition (2025)","Realitat virtual, videojoc, instal·lació d’IA, vídeo instal·lació i experiències multisensorials","Format"],
+["DocsBarcelona Pro","Pitch, desenvolupament, mercat, reunions professionals, formació i connexió amb la indústria","Línia estratègica"]]},
 {id:"t-resum",h:"Mapa de conceptes de la sessió",cols:["Concepte","Pregunta que respon"],rows:[
 ["Contingut","Què oferim?"],
 ["Format","Com ho oferim?"],
